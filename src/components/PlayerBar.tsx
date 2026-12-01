@@ -26,6 +26,7 @@ import {
 import { flagEmoji } from "@/lib/radio-api";
 import StationLogo from "./StationLogo";
 import FavoriteButton from "./FavoriteButton";
+import Visualizer from "./Visualizer";
 
 function statusText(status: PlayerStatus, attempt: number): string {
   switch (status) {
@@ -109,18 +110,7 @@ export default function PlayerBar() {
           </p>
         </div>
 
-        {/* Animated bars: purely visual, they move only while playing */}
-        <div className="hidden h-6 items-end gap-0.5 md:flex" aria-hidden="true">
-          {[0, 0.2, 0.4, 0.1, 0.3].map((delay, i) => (
-            <span
-              key={i}
-              className={`eq-bar h-full w-1 rounded-full bg-indigo-500 ${
-                status === "playing" ? "playing" : ""
-              }`}
-              style={{ animationDelay: `${delay}s` }}
-            />
-          ))}
-        </div>
+        <Visualizer />
 
         <FavoriteButton station={current} />
 

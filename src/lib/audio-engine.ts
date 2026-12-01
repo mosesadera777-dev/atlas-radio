@@ -4,6 +4,12 @@ import { resolveStream } from "@/lib/radio-api";
 import { usePlayer, type PlayerStatus } from "@/store/player";
 import { useLibrary } from "@/store/library";
 import { initMediaSession } from "@/lib/media-session";
+import {
+  connectVisualizer,
+  disconnectVisualizer,
+  prepareVisualizer,
+  visualizerSupported,
+} from "@/lib/visualizer";
 
 export const MAX_RETRIES = 5;
 const CONNECT_TIMEOUT_MS = 15000;
@@ -15,7 +21,7 @@ const get = usePlayer.getState;
 let audio: HTMLAudioElement | null = null;
 let hls: Hls | null = null;
 let hlsRecoveries = 0;
-let loadId = 0; // identifies the latest stream load (cancels stale HLS setups)
+let loadId = 0; // identifies the latest stream load (cancels stale work)
 let wantPlaying = false; // what the listener asked for
 let retries = 0;
 let retryTimer: ReturnType<typeof setTimeout> | null = null;
@@ -24,6 +30,12 @@ let altUrl: string | null = null; // fresh URL from the Radio Browser lookup
 let ignorePause = false; // true while WE are changing the source
 let token = 0; // identifies the latest "play" request
 let recordedToken = -1; // last play request saved to Recently Played
+
+// Visualizer / CORS handling
+const noCors = new Set<string>(); // stations whose server refused CORS
+let lastUrl = ""; // URL of the load in progress
+let pendingCors = false; // a CORS-mode load that has not succeeded yet
+let loadedWithCors = false; // the current load is readable by the visualizer
 
 function clearWatchdog() {
   if (watchdog) clearTimeout(watchdog);
@@ -54,9 +66,11 @@ function destroyHls() {
 /** Stop playback AND close the network connection to the stream. */
 function halt(status: PlayerStatus) {
   wantPlaying = false;
+  pendingCors = false;
   loadId++;
   clearTimers();
   destroyHls();
+  disconnectVisualizer();
   if (audio) {
     ignorePause = true;
     audio.pause();
@@ -79,6 +93,7 @@ function startStream(url: string) {
 
   const a = getAudio();
   const mine = ++loadId;
+  lastUrl = url;
 
   destroyHls();
   hlsRecoveries = 0;
@@ -91,6 +106,11 @@ function startStream(url: string) {
   // Safari plays HLS natively. Chrome and Firefox need the hls.js library.
   const nativeHls = a.canPlayType("application/vnd.apple.mpegurl") !== "";
   if (isHlsStream(station, url) && !nativeHls) {
+    // hls.js feeds the player through the browser's own buffer, which the
+    // visualizer can read without any CORS setting on the audio element.
+    pendingCors = false;
+    loadedWithCors = true;
+    a.removeAttribute("crossorigin");
     a.removeAttribute("src");
     a.load();
 
@@ -105,7 +125,9 @@ function startStream(url: string) {
         hls = h;
 
         h.on(HlsLib.Events.MANIFEST_PARSED, () => {
-          a.play().catch(onPlayError);
+          a.play().catch((e) => {
+            if (mine === loadId) onPlayError(e);
+          });
         });
         h.on(HlsLib.Events.ERROR, (_evt, data) => {
           if (!data.fatal || mine !== loadId) return;
@@ -126,10 +148,22 @@ function startStream(url: string) {
     return;
   }
 
+  // Ask for CORS access so the visualizer can read the audio. If the server
+  // refuses, the 'error' handler retries once without it: playback always wins.
+  const useCors = visualizerSupported() && !noCors.has(station.stationuuid);
+  pendingCors = useCors;
+  loadedWithCors = useCors;
+  if (useCors) a.crossOrigin = "anonymous";
+  else a.removeAttribute("crossorigin");
+
   a.src = url;
   a.load();
   const p = a.play();
-  if (p !== undefined) p.catch(onPlayError);
+  if (p !== undefined) {
+    p.catch((e) => {
+      if (mine === loadId) onPlayError(e);
+    });
+  }
 }
 
 function onPlayError(err: unknown) {
@@ -139,6 +173,8 @@ function onPlayError(err: unknown) {
     halt("paused"); // browser blocked autoplay; the user must press play
     return;
   }
+  // A failed CORS-mode load is handled by the 'error' event handler.
+  if (pendingCors) return;
   if (wantPlaying) scheduleReconnect();
 }
 
@@ -174,7 +210,12 @@ function attach(a: HTMLAudioElement) {
   a.addEventListener("playing", () => {
     clearWatchdog();
     retries = 0;
+    pendingCors = false;
     set({ status: "playing", attempt: 0 });
+
+    // Visualizer: only streams loaded with CORS access can be analysed.
+    if (loadedWithCors) connectVisualizer(a, loadId);
+    else disconnectVisualizer();
 
     // Save to Recently Played, once per play request, only on real success.
     const cur = get().current;
@@ -192,7 +233,15 @@ function attach(a: HTMLAudioElement) {
   });
 
   a.addEventListener("error", () => {
-    if (wantPlaying) scheduleReconnect();
+    if (!wantPlaying) return;
+    const station = get().current;
+    if (pendingCors && station && lastUrl) {
+      // The server may not allow cross-origin audio. Retry once without CORS.
+      noCors.add(station.stationuuid);
+      startStream(lastUrl);
+      return;
+    }
+    scheduleReconnect();
   });
 
   a.addEventListener("ended", () => {
@@ -259,6 +308,7 @@ export function initEngine() {
 export function playStation(station: Station) {
   if (!station.url_resolved) return;
   getAudio();
+  prepareVisualizer(); // inside the click, so the browser allows it
   const mine = ++token;
   clearTimers();
   retries = 0;
@@ -283,6 +333,7 @@ export function togglePlay() {
     halt("paused");
   } else {
     // Live radio: resuming means reconnecting to "now", not old buffered audio.
+    prepareVisualizer();
     clearTimers();
     retries = 0;
     wantPlaying = true;
