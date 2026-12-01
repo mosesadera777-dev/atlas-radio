@@ -14,10 +14,14 @@ import {
 import { getCountries, getLanguages, searchStations } from "@/lib/radio-api";
 import type { CountryInfo, LanguageInfo, Station } from "@/types/station";
 import { useLibrary } from "@/store/library";
+import { usePlayer } from "@/store/player";
+import { useTeleportUi } from "@/store/teleport";
 import CountryPicker from "./CountryPicker";
 import GenreChips from "./GenreChips";
 import StationCard from "./StationCard";
 import ThemeToggle from "./ThemeToggle";
+import CulturalBanner from "./CulturalBanner";
+import TeleportButton from "./TeleportButton";
 
 const PAGE = 24;
 
@@ -50,6 +54,23 @@ export default function Explorer() {
   const recents = useLibrary((s) => s.recents);
   const hydrated = useLibrary((s) => s.hydrated);
   const clearRecents = useLibrary((s) => s.clearRecents);
+
+  // Cultural Context: the selected country, or the country of the station playing
+  const current = usePlayer((s) => s.current);
+  const bannerCode = country || current?.countrycode?.toUpperCase() || "";
+
+  // Teleport: jump to the destination country behind the arrival animation
+  const arrival = useTeleportUi((s) => s.arrival);
+  useEffect(() => {
+    if (!arrival) return;
+    setView("discover");
+    setCountry(arrival.code);
+    setTag("");
+    setLanguage("");
+    setQuery("");
+    setDebouncedQuery("");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [arrival]);
 
   const reqId = useRef(0);
 
@@ -147,7 +168,10 @@ export default function Explorer() {
             <Radio className="h-6 w-6 text-indigo-500" />
             <span className="text-lg font-bold">Atlas Radio</span>
           </div>
-          <ThemeToggle />
+          <div className="flex items-center gap-2 sm:gap-3">
+            <TeleportButton />
+            <ThemeToggle />
+          </div>
         </div>
       </header>
 
@@ -188,6 +212,10 @@ export default function Explorer() {
 
         {view === "discover" ? (
           <>
+            {bannerCode && (
+              <CulturalBanner code={bannerCode} label={country ? "Exploring" : "Tuned in to"} />
+            )}
+
             {/* Filters */}
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <CountryPicker countries={countries} selected={country} onSelect={setCountry} />

@@ -21,3 +21,21 @@ html.dark { color-scheme: dark; }
 @media (prefers-reduced-motion: reduce) {
   .eq-bar.playing { animation: none; transform: scaleY(0.6); }
 }
+
+/* teleport transition */
+@keyframes warp-ring {
+  0% { transform: scale(0.3); opacity: 0.9; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+.warp-ring { animation: warp-ring 1.6s ease-out infinite; }
+
+@keyframes pop-in {
+  0% { transform: scale(0.4); opacity: 0; }
+  70% { transform: scale(1.12); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.pop-in { animation: pop-in 0.5s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .warp-ring, .pop-in { animation: none; }
+}
