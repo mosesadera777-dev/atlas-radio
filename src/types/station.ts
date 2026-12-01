@@ -12,6 +12,7 @@ export interface Station {
   bitrate: number;
   votes: number;
   clickcount: number;
+  hls?: number; // 1 when the stream is HLS (.m3u8)
 }
 
 export interface CountryInfo {

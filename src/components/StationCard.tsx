@@ -6,6 +6,7 @@ import { flagEmoji } from "@/lib/radio-api";
 import { usePlayer } from "@/store/player";
 import { playStation, togglePlay } from "@/lib/audio-engine";
 import StationLogo from "./StationLogo";
+import FavoriteButton from "./FavoriteButton";
 
 export default function StationCard({ station }: { station: Station }) {
   // null for every card except the one that is currently loaded
@@ -34,7 +35,7 @@ export default function StationCard({ station }: { station: Station }) {
 
   return (
     <article
-      className={`flex items-center gap-3 rounded-2xl border bg-white p-3 transition-shadow hover:shadow-md dark:bg-slate-900 ${
+      className={`flex items-center gap-2 rounded-2xl border bg-white p-3 transition-shadow hover:shadow-md dark:bg-slate-900 ${
         isCurrent
           ? "border-indigo-500 ring-1 ring-indigo-500"
           : "border-slate-200 dark:border-slate-800"
@@ -46,7 +47,7 @@ export default function StationCard({ station }: { station: Station }) {
         homepage={station.homepage}
       />
 
-      <div className="min-w-0 flex-1">
+      <div className="min-w-0 flex-1 pl-1">
         <h3 className="truncate font-semibold">{station.name.trim()}</h3>
         <p className="truncate text-sm text-slate-500 dark:text-slate-400">
           {station.countrycode && (
@@ -68,6 +69,8 @@ export default function StationCard({ station }: { station: Station }) {
           </div>
         )}
       </div>
+
+      <FavoriteButton station={station} />
 
       <button
         onClick={onPlayClick}

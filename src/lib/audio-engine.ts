@@ -1,6 +1,9 @@
+import type Hls from "hls.js";
 import type { Station } from "@/types/station";
 import { resolveStream } from "@/lib/radio-api";
 import { usePlayer, type PlayerStatus } from "@/store/player";
+import { useLibrary } from "@/store/library";
+import { initMediaSession } from "@/lib/media-session";
 
 export const MAX_RETRIES = 5;
 const CONNECT_TIMEOUT_MS = 15000;
@@ -10,6 +13,9 @@ const set = usePlayer.setState;
 const get = usePlayer.getState;
 
 let audio: HTMLAudioElement | null = null;
+let hls: Hls | null = null;
+let hlsRecoveries = 0;
+let loadId = 0; // identifies the latest stream load (cancels stale HLS setups)
 let wantPlaying = false; // what the listener asked for
 let retries = 0;
 let retryTimer: ReturnType<typeof setTimeout> | null = null;
@@ -17,6 +23,7 @@ let watchdog: ReturnType<typeof setTimeout> | null = null;
 let altUrl: string | null = null; // fresh URL from the Radio Browser lookup
 let ignorePause = false; // true while WE are changing the source
 let token = 0; // identifies the latest "play" request
+let recordedToken = -1; // last play request saved to Recently Played
 
 function clearWatchdog() {
   if (watchdog) clearTimeout(watchdog);
@@ -37,10 +44,19 @@ function armWatchdog() {
   }, CONNECT_TIMEOUT_MS);
 }
 
+function destroyHls() {
+  if (hls) {
+    hls.destroy();
+    hls = null;
+  }
+}
+
 /** Stop playback AND close the network connection to the stream. */
 function halt(status: PlayerStatus) {
   wantPlaying = false;
+  loadId++;
   clearTimers();
+  destroyHls();
   if (audio) {
     ignorePause = true;
     audio.pause();
@@ -53,15 +69,65 @@ function halt(status: PlayerStatus) {
   set({ status, attempt: 0 });
 }
 
+function isHlsStream(station: Station, url: string): boolean {
+  return station.hls === 1 || /\.m3u8(\?|#|$)/i.test(url);
+}
+
 function startStream(url: string) {
+  const station = get().current;
+  if (!station) return;
+
   const a = getAudio();
+  const mine = ++loadId;
+
+  destroyHls();
+  hlsRecoveries = 0;
   ignorePause = true;
-  a.src = url;
-  a.load();
   setTimeout(() => {
     ignorePause = false;
   }, 300);
   armWatchdog();
+
+  // Safari plays HLS natively. Chrome and Firefox need the hls.js library.
+  const nativeHls = a.canPlayType("application/vnd.apple.mpegurl") !== "";
+  if (isHlsStream(station, url) && !nativeHls) {
+    a.removeAttribute("src");
+    a.load();
+
+    import("hls.js")
+      .then(({ default: HlsLib }) => {
+        if (mine !== loadId || !wantPlaying) return; // superseded or stopped
+        if (!HlsLib.isSupported()) {
+          scheduleReconnect();
+          return;
+        }
+        const h = new HlsLib();
+        hls = h;
+
+        h.on(HlsLib.Events.MANIFEST_PARSED, () => {
+          a.play().catch(onPlayError);
+        });
+        h.on(HlsLib.Events.ERROR, (_evt, data) => {
+          if (!data.fatal || mine !== loadId) return;
+          if (data.type === HlsLib.ErrorTypes.MEDIA_ERROR && hlsRecoveries < 2) {
+            hlsRecoveries++;
+            h.recoverMediaError();
+            return;
+          }
+          if (wantPlaying) scheduleReconnect();
+        });
+
+        h.loadSource(url);
+        h.attachMedia(a);
+      })
+      .catch(() => {
+        if (mine === loadId && wantPlaying) scheduleReconnect();
+      });
+    return;
+  }
+
+  a.src = url;
+  a.load();
   const p = a.play();
   if (p !== undefined) p.catch(onPlayError);
 }
@@ -109,6 +175,13 @@ function attach(a: HTMLAudioElement) {
     clearWatchdog();
     retries = 0;
     set({ status: "playing", attempt: 0 });
+
+    // Save to Recently Played, once per play request, only on real success.
+    const cur = get().current;
+    if (cur && recordedToken !== token) {
+      recordedToken = token;
+      useLibrary.getState().addRecent(cur);
+    }
   });
 
   a.addEventListener("waiting", () => {
@@ -167,9 +240,20 @@ function getAudio(): HTMLAudioElement {
 
 // ---------------------------------------------------------------- public API
 
-/** Call once when the app starts (loads the saved volume). */
+/** Call once when the app starts. */
 export function initEngine() {
   getAudio();
+  initMediaSession({
+    play: () => {
+      if (!wantPlaying) togglePlay();
+    },
+    pause: () => {
+      if (wantPlaying) togglePlay();
+    },
+    stop: stopPlayback,
+    prev: () => playAdjacent(-1),
+    next: () => playAdjacent(1),
+  });
 }
 
 export function playStation(station: Station) {
@@ -211,6 +295,28 @@ export function stopPlayback() {
   token++;
   halt("idle");
   set({ current: null });
+}
+
+/** Skip through Favorites (or Recently Played if there are no favorites). */
+export function playAdjacent(dir: 1 | -1) {
+  const { favorites, recents } = useLibrary.getState();
+  const cur = get().current;
+
+  const inFavorites =
+    !!cur && favorites.some((f) => f.stationuuid === cur.stationuuid);
+  const list = inFavorites || favorites.length > 1 ? favorites : recents;
+  if (list.length === 0) return;
+
+  const i = cur ? list.findIndex((s) => s.stationuuid === cur.stationuuid) : -1;
+  const idx =
+    i === -1
+      ? dir === 1
+        ? 0
+        : list.length - 1
+      : (i + dir + list.length) % list.length;
+
+  const next = list[idx];
+  if (next && next.stationuuid !== cur?.stationuuid) playStation(next);
 }
 
 export function setVolume(v: number) {

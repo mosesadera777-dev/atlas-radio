@@ -6,21 +6,26 @@ import {
   Pause,
   Play,
   RefreshCw,
+  SkipBack,
+  SkipForward,
   Volume1,
   Volume2,
   VolumeX,
   X,
 } from "lucide-react";
 import { usePlayer, type PlayerStatus } from "@/store/player";
+import { useLibrary } from "@/store/library";
 import {
   MAX_RETRIES,
   initEngine,
+  playAdjacent,
   setVolume,
   stopPlayback,
   togglePlay,
 } from "@/lib/audio-engine";
 import { flagEmoji } from "@/lib/radio-api";
 import StationLogo from "./StationLogo";
+import FavoriteButton from "./FavoriteButton";
 
 function statusText(status: PlayerStatus, attempt: number): string {
   switch (status) {
@@ -44,15 +49,29 @@ export default function PlayerBar() {
   const status = usePlayer((s) => s.status);
   const attempt = usePlayer((s) => s.attempt);
   const volume = usePlayer((s) => s.volume);
+  const canSkip = useLibrary((s) => s.favorites.length > 1 || s.recents.length > 1);
 
   useEffect(() => {
+    useLibrary.getState().hydrate();
     initEngine();
+
+    // Keep several open tabs in sync.
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === "atlas-favorites" || e.key === "atlas-recents") {
+        useLibrary.getState().hydrate();
+      }
+    };
+    window.addEventListener("storage", onStorage);
+    return () => window.removeEventListener("storage", onStorage);
   }, []);
 
   if (!current) return null;
 
   const busy = status === "loading" || status === "reconnecting";
   const VolumeIcon = volume === 0 ? VolumeX : volume < 0.5 ? Volume1 : Volume2;
+
+  const skipBtn =
+    "rounded-full p-2 text-slate-500 hover:bg-slate-200/60 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-700/60 dark:hover:text-white";
 
   return (
     <div
@@ -61,7 +80,7 @@ export default function PlayerBar() {
       className="fixed inset-x-0 bottom-0 z-40 border-t border-white/30 bg-white/70 backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/70"
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
     >
-      <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
+      <div className="mx-auto flex max-w-6xl items-center gap-2 px-4 py-3 sm:gap-3">
         <StationLogo
           key={current.stationuuid}
           name={current.name}
@@ -91,7 +110,7 @@ export default function PlayerBar() {
         </div>
 
         {/* Animated bars: purely visual, they move only while playing */}
-        <div className="hidden h-6 items-end gap-0.5 sm:flex" aria-hidden="true">
+        <div className="hidden h-6 items-end gap-0.5 md:flex" aria-hidden="true">
           {[0, 0.2, 0.4, 0.1, 0.3].map((delay, i) => (
             <span
               key={i}
@@ -102,6 +121,18 @@ export default function PlayerBar() {
             />
           ))}
         </div>
+
+        <FavoriteButton station={current} />
+
+        {canSkip && (
+          <button
+            onClick={() => playAdjacent(-1)}
+            aria-label="Previous station"
+            className={skipBtn}
+          >
+            <SkipBack className="h-5 w-5" />
+          </button>
+        )}
 
         <button
           onClick={togglePlay}
@@ -118,6 +149,16 @@ export default function PlayerBar() {
             <Play className="h-5 w-5 translate-x-px" fill="currentColor" />
           )}
         </button>
+
+        {canSkip && (
+          <button
+            onClick={() => playAdjacent(1)}
+            aria-label="Next station"
+            className={skipBtn}
+          >
+            <SkipForward className="h-5 w-5" />
+          </button>
+        )}
 
         <div className="hidden items-center gap-2 sm:flex">
           <button

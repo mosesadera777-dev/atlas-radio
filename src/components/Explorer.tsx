@@ -1,9 +1,19 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Loader2, Radio, RefreshCw, Search, X } from "lucide-react";
+import {
+  Clock,
+  Compass,
+  Heart,
+  Loader2,
+  Radio,
+  RefreshCw,
+  Search,
+  X,
+} from "lucide-react";
 import { getCountries, getLanguages, searchStations } from "@/lib/radio-api";
 import type { CountryInfo, LanguageInfo, Station } from "@/types/station";
+import { useLibrary } from "@/store/library";
 import CountryPicker from "./CountryPicker";
 import GenreChips from "./GenreChips";
 import StationCard from "./StationCard";
@@ -11,7 +21,11 @@ import ThemeToggle from "./ThemeToggle";
 
 const PAGE = 24;
 
+type View = "discover" | "favorites" | "recent";
+
 export default function Explorer() {
+  const [view, setView] = useState<View>("discover");
+
   // Filters
   const [country, setCountry] = useState("");
   const [tag, setTag] = useState("");
@@ -30,6 +44,12 @@ export default function Explorer() {
   const [hasMore, setHasMore] = useState(false);
   const [error, setError] = useState("");
   const [retryTick, setRetryTick] = useState(0);
+
+  // Saved stations
+  const favorites = useLibrary((s) => s.favorites);
+  const recents = useLibrary((s) => s.recents);
+  const hydrated = useLibrary((s) => s.hydrated);
+  const clearRecents = useLibrary((s) => s.clearRecents);
 
   const reqId = useRef(0);
 
@@ -111,6 +131,14 @@ export default function Explorer() {
   const control =
     "h-11 rounded-xl border border-slate-200 bg-white px-3 text-sm outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-900";
 
+  const tabs: { id: View; label: string; Icon: typeof Compass; count?: number }[] = [
+    { id: "discover", label: "Discover", Icon: Compass },
+    { id: "favorites", label: "Favorites", Icon: Heart, count: hydrated ? favorites.length : undefined },
+    { id: "recent", label: "Recent", Icon: Clock, count: hydrated ? recents.length : undefined },
+  ];
+
+  const libraryList = view === "favorites" ? favorites : recents;
+
   return (
     <div className="min-h-screen">
       <header className="border-b border-slate-200 bg-white/70 backdrop-blur dark:border-slate-800 dark:bg-slate-950/70">
@@ -131,99 +159,157 @@ export default function Explorer() {
           Pick a country, a genre or a language, and explore live stations.
         </p>
 
-        {/* Filters */}
-        <div className="mt-6 flex flex-wrap items-center gap-3">
-          <CountryPicker countries={countries} selected={country} onSelect={setCountry} />
-
-          <div className="relative min-w-[12rem] flex-1">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search station name…"
-              className={`${control} w-full pl-9`}
-            />
-          </div>
-
-          <select
-            value={language}
-            onChange={(e) => setLanguage(e.target.value)}
-            aria-label="Language"
-            className={control}
-          >
-            <option value="">Any language</option>
-            {languages.map((l) => (
-              <option key={l.name} value={l.name}>
-                {l.name.charAt(0).toUpperCase() + l.name.slice(1)}
-              </option>
-            ))}
-          </select>
+        {/* View tabs */}
+        <div
+          role="tablist"
+          aria-label="Station views"
+          className="mt-6 inline-flex rounded-full border border-slate-200 bg-white p-1 dark:border-slate-700 dark:bg-slate-900"
+        >
+          {tabs.map(({ id, label, Icon, count }) => (
+            <button
+              key={id}
+              role="tab"
+              aria-selected={view === id}
+              onClick={() => setView(id)}
+              className={`inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
+                view === id
+                  ? "bg-indigo-600 text-white"
+                  : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
+              }`}
+            >
+              <Icon className="h-4 w-4" />
+              {label}
+              {count !== undefined && count > 0 && (
+                <span className="text-xs opacity-80">{count}</span>
+              )}
+            </button>
+          ))}
         </div>
 
-        <div className="mt-4">
-          <GenreChips selected={tag} onSelect={setTag} />
-        </div>
+        {view === "discover" ? (
+          <>
+            {/* Filters */}
+            <div className="mt-6 flex flex-wrap items-center gap-3">
+              <CountryPicker countries={countries} selected={country} onSelect={setCountry} />
 
-        {filtersActive && (
-          <button
-            onClick={clearFilters}
-            className="mt-4 inline-flex items-center gap-1 text-sm text-indigo-600 hover:underline dark:text-indigo-400"
-          >
-            <X className="h-3.5 w-3.5" /> Clear filters
-          </button>
-        )}
-
-        {/* Results */}
-        <section className="mt-6" aria-live="polite">
-          {loading ? (
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {Array.from({ length: 9 }).map((_, i) => (
-                <div
-                  key={i}
-                  className="h-[88px] animate-pulse rounded-2xl bg-slate-200 dark:bg-slate-800"
+              <div className="relative min-w-[12rem] flex-1">
+                <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+                <input
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="Search station name…"
+                  className={`${control} w-full pl-9`}
                 />
-              ))}
-            </div>
-          ) : error ? (
-            <div className="rounded-2xl border border-red-200 bg-red-50 p-6 text-center dark:border-red-900 dark:bg-red-950/40">
-              <p className="font-medium text-red-700 dark:text-red-300">
-                Couldn’t load stations
-              </p>
-              <p className="mt-1 text-sm text-red-600/80 dark:text-red-300/70">{error}</p>
-              <button
-                onClick={() => setRetryTick((n) => n + 1)}
-                className="mt-4 inline-flex items-center gap-2 rounded-full bg-red-600 px-4 py-2 text-sm font-medium text-white"
+              </div>
+
+              <select
+                value={language}
+                onChange={(e) => setLanguage(e.target.value)}
+                aria-label="Language"
+                className={control}
               >
-                <RefreshCw className="h-4 w-4" /> Try again
-              </button>
+                <option value="">Any language</option>
+                {languages.map((l) => (
+                  <option key={l.name} value={l.name}>
+                    {l.name.charAt(0).toUpperCase() + l.name.slice(1)}
+                  </option>
+                ))}
+              </select>
             </div>
-          ) : stations.length === 0 ? (
-            <p className="py-16 text-center text-slate-500 dark:text-slate-400">
-              No stations found. Try a different genre, language or country.
-            </p>
-          ) : (
-            <>
+
+            <div className="mt-4">
+              <GenreChips selected={tag} onSelect={setTag} />
+            </div>
+
+            {filtersActive && (
+              <button
+                onClick={clearFilters}
+                className="mt-4 inline-flex items-center gap-1 text-sm text-indigo-600 hover:underline dark:text-indigo-400"
+              >
+                <X className="h-3.5 w-3.5" /> Clear filters
+              </button>
+            )}
+
+            {/* Results */}
+            <section className="mt-6" aria-live="polite">
+              {loading ? (
+                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                  {Array.from({ length: 9 }).map((_, i) => (
+                    <div
+                      key={i}
+                      className="h-[88px] animate-pulse rounded-2xl bg-slate-200 dark:bg-slate-800"
+                    />
+                  ))}
+                </div>
+              ) : error ? (
+                <div className="rounded-2xl border border-red-200 bg-red-50 p-6 text-center dark:border-red-900 dark:bg-red-950/40">
+                  <p className="font-medium text-red-700 dark:text-red-300">
+                    Couldn’t load stations
+                  </p>
+                  <p className="mt-1 text-sm text-red-600/80 dark:text-red-300/70">{error}</p>
+                  <button
+                    onClick={() => setRetryTick((n) => n + 1)}
+                    className="mt-4 inline-flex items-center gap-2 rounded-full bg-red-600 px-4 py-2 text-sm font-medium text-white"
+                  >
+                    <RefreshCw className="h-4 w-4" /> Try again
+                  </button>
+                </div>
+              ) : stations.length === 0 ? (
+                <p className="py-16 text-center text-slate-500 dark:text-slate-400">
+                  No stations found. Try a different genre, language or country.
+                </p>
+              ) : (
+                <>
+                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                    {stations.map((s) => (
+                      <StationCard key={s.stationuuid} station={s} />
+                    ))}
+                  </div>
+
+                  {hasMore && (
+                    <div className="mt-8 flex justify-center">
+                      <button
+                        onClick={loadMore}
+                        disabled={loadingMore}
+                        className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-medium hover:border-indigo-400 disabled:opacity-60 dark:border-slate-700 dark:bg-slate-900"
+                      >
+                        {loadingMore && <Loader2 className="h-4 w-4 animate-spin" />}
+                        Load more
+                      </button>
+                    </div>
+                  )}
+                </>
+              )}
+            </section>
+          </>
+        ) : (
+          <section className="mt-6" aria-live="polite">
+            {view === "recent" && recents.length > 0 && (
+              <div className="mb-3 flex justify-end">
+                <button
+                  onClick={clearRecents}
+                  className="text-sm text-indigo-600 hover:underline dark:text-indigo-400"
+                >
+                  Clear history
+                </button>
+              </div>
+            )}
+
+            {libraryList.length === 0 ? (
+              <p className="py-16 text-center text-slate-500 dark:text-slate-400">
+                {view === "favorites"
+                  ? "No favorites yet. Tap the heart on any station to save it here."
+                  : "Nothing played yet. Stations you listen to will appear here."}
+              </p>
+            ) : (
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {stations.map((s) => (
+                {libraryList.map((s) => (
                   <StationCard key={s.stationuuid} station={s} />
                 ))}
               </div>
-
-              {hasMore && (
-                <div className="mt-8 flex justify-center">
-                  <button
-                    onClick={loadMore}
-                    disabled={loadingMore}
-                    className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-medium hover:border-indigo-400 disabled:opacity-60 dark:border-slate-700 dark:bg-slate-900"
-                  >
-                    {loadingMore && <Loader2 className="h-4 w-4 animate-spin" />}
-                    Load more
-                  </button>
-                </div>
-              )}
-            </>
-          )}
-        </section>
+            )}
+          </section>
+        )}
       </main>
     </div>
   );
