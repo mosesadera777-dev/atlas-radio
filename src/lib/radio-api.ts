@@ -1,4 +1,10 @@
-import type { Station, CountryInfo, TagInfo, StationQuery } from "@/types/station";
+import type {
+  Station,
+  CountryInfo,
+  TagInfo,
+  LanguageInfo,
+  StationQuery,
+} from "@/types/station";
 
 const MIRRORS = [
   "https://de1.api.radio-browser.info",
@@ -60,6 +66,15 @@ export async function getCountries(): Promise<CountryInfo[]> {
 
 export function getTags(limit = 60): Promise<TagInfo[]> {
   return request<TagInfo[]>("tags", {
+    hidebroken: "true",
+    order: "stationcount",
+    reverse: "true",
+    limit: String(limit),
+  });
+}
+
+export function getLanguages(limit = 80): Promise<LanguageInfo[]> {
+  return request<LanguageInfo[]>("languages", {
     hidebroken: "true",
     order: "stationcount",
     reverse: "true",

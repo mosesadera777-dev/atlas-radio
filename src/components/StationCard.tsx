@@ -1,0 +1,56 @@
+import { Play } from "lucide-react";
+import type { Station } from "@/types/station";
+import { flagEmoji } from "@/lib/radio-api";
+import StationLogo from "./StationLogo";
+
+export default function StationCard({ station }: { station: Station }) {
+  const tags = station.tags
+    .split(",")
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .slice(0, 3);
+
+  const quality = [station.codec, station.bitrate ? `${station.bitrate}k` : ""]
+    .filter(Boolean)
+    .join(" · ");
+
+  return (
+    <article className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3 transition-shadow hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
+      <StationLogo
+        name={station.name}
+        favicon={station.favicon}
+        homepage={station.homepage}
+      />
+
+      <div className="min-w-0 flex-1">
+        <h3 className="truncate font-semibold">{station.name.trim()}</h3>
+        <p className="truncate text-sm text-slate-500 dark:text-slate-400">
+          {station.countrycode && <span className="mr-1">{flagEmoji(station.countrycode)}</span>}
+          {station.country}
+          {quality && <span className="text-slate-400"> · {quality}</span>}
+        </p>
+        {tags.length > 0 && (
+          <div className="mt-1.5 flex flex-wrap gap-1">
+            {tags.map((t) => (
+              <span
+                key={t}
+                className="rounded-md bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-600 dark:bg-slate-800 dark:text-slate-300"
+              >
+                {t}
+              </span>
+            ))}
+          </div>
+        )}
+      </div>
+
+      <button
+        disabled
+        title="The player arrives in Phase 3"
+        aria-label={`Play ${station.name}`}
+        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-white opacity-40"
+      >
+        <Play className="h-4 w-4 translate-x-px" fill="currentColor" />
+      </button>
+    </article>
+  );
+}

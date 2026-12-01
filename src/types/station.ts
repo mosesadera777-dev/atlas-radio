@@ -25,6 +25,12 @@ export interface TagInfo {
   stationcount: number;
 }
 
+export interface LanguageInfo {
+  name: string;
+  iso_639: string | null;
+  stationcount: number;
+}
+
 export interface StationQuery {
   countrycode?: string;
   tag?: string;
