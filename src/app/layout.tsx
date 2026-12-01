@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import PlayerBar from "@/components/PlayerBar";
 
 export const metadata: Metadata = {
   title: "Atlas Radio | Live radio from every country",
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-screen bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
         {children}
+        <PlayerBar />
       </body>
     </html>
   );

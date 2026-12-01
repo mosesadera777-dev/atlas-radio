@@ -9,3 +9,15 @@ html.dark { color-scheme: dark; }
 /* hides the scrollbar on the horizontally scrolling genre row */
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
+
+/* animated equaliser bars in the player */
+@keyframes eq {
+  0%, 100% { transform: scaleY(0.25); }
+  50% { transform: scaleY(1); }
+}
+.eq-bar { transform-origin: bottom; transform: scaleY(0.25); }
+.eq-bar.playing { animation: eq 0.9s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .eq-bar.playing { animation: none; transform: scaleY(0.6); }
+}

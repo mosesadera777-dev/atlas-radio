@@ -1,9 +1,22 @@
-import { Play } from "lucide-react";
+"use client";
+
+import { Loader2, Pause, Play } from "lucide-react";
 import type { Station } from "@/types/station";
 import { flagEmoji } from "@/lib/radio-api";
+import { usePlayer } from "@/store/player";
+import { playStation, togglePlay } from "@/lib/audio-engine";
 import StationLogo from "./StationLogo";
 
 export default function StationCard({ station }: { station: Station }) {
+  // null for every card except the one that is currently loaded
+  const myStatus = usePlayer((s) =>
+    s.current?.stationuuid === station.stationuuid ? s.status : null
+  );
+
+  const isCurrent = myStatus !== null;
+  const busy = myStatus === "loading" || myStatus === "reconnecting";
+  const playing = myStatus === "playing";
+
   const tags = station.tags
     .split(",")
     .map((t) => t.trim())
@@ -14,8 +27,19 @@ export default function StationCard({ station }: { station: Station }) {
     .filter(Boolean)
     .join(" · ");
 
+  function onPlayClick() {
+    if (isCurrent && myStatus !== "error") togglePlay();
+    else playStation(station);
+  }
+
   return (
-    <article className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3 transition-shadow hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
+    <article
+      className={`flex items-center gap-3 rounded-2xl border bg-white p-3 transition-shadow hover:shadow-md dark:bg-slate-900 ${
+        isCurrent
+          ? "border-indigo-500 ring-1 ring-indigo-500"
+          : "border-slate-200 dark:border-slate-800"
+      }`}
+    >
       <StationLogo
         name={station.name}
         favicon={station.favicon}
@@ -25,7 +49,9 @@ export default function StationCard({ station }: { station: Station }) {
       <div className="min-w-0 flex-1">
         <h3 className="truncate font-semibold">{station.name.trim()}</h3>
         <p className="truncate text-sm text-slate-500 dark:text-slate-400">
-          {station.countrycode && <span className="mr-1">{flagEmoji(station.countrycode)}</span>}
+          {station.countrycode && (
+            <span className="mr-1">{flagEmoji(station.countrycode)}</span>
+          )}
           {station.country}
           {quality && <span className="text-slate-400"> · {quality}</span>}
         </p>
@@ -44,12 +70,18 @@ export default function StationCard({ station }: { station: Station }) {
       </div>
 
       <button
-        disabled
-        title="The player arrives in Phase 3"
-        aria-label={`Play ${station.name}`}
-        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-white opacity-40"
+        onClick={onPlayClick}
+        disabled={!station.url_resolved}
+        aria-label={`${playing ? "Pause" : "Play"} ${station.name}`}
+        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-white hover:bg-indigo-500 disabled:opacity-40"
       >
-        <Play className="h-4 w-4 translate-x-px" fill="currentColor" />
+        {busy ? (
+          <Loader2 className="h-4 w-4 animate-spin" />
+        ) : playing ? (
+          <Pause className="h-4 w-4" fill="currentColor" />
+        ) : (
+          <Play className="h-4 w-4 translate-x-px" fill="currentColor" />
+        )}
       </button>
     </article>
   );
