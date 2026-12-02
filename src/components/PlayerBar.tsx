@@ -27,6 +27,7 @@ import { flagEmoji } from "@/lib/radio-api";
 import StationLogo from "./StationLogo";
 import FavoriteButton from "./FavoriteButton";
 import Visualizer from "./Visualizer";
+import ToolsPopover from "./ToolsPopover";
 
 function statusText(status: PlayerStatus, attempt: number): string {
   switch (status) {
@@ -113,6 +114,8 @@ export default function PlayerBar() {
         <Visualizer />
 
         <FavoriteButton station={current} />
+
+        <ToolsPopover placement="above" variant="bar" />
 
         {canSkip && (
           <button

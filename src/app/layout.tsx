@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import PlayerBar from "@/components/PlayerBar";
 import TeleportOverlay from "@/components/TeleportOverlay";
+import TimersHost from "@/components/TimersHost";
 
 export const metadata: Metadata = {
   title: "Atlas Radio | Live radio from every country",
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <PlayerBar />
         <TeleportOverlay />
+        <TimersHost />
       </body>
     </html>
   );

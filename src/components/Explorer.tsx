@@ -22,6 +22,7 @@ import StationCard from "./StationCard";
 import ThemeToggle from "./ThemeToggle";
 import CulturalBanner from "./CulturalBanner";
 import TeleportButton from "./TeleportButton";
+import ToolsPopover from "./ToolsPopover";
 
 const PAGE = 24;
 
@@ -162,13 +163,14 @@ export default function Explorer() {
 
   return (
     <div className="min-h-screen">
-      <header className="border-b border-slate-200 bg-white/70 backdrop-blur dark:border-slate-800 dark:bg-slate-950/70">
+      <header className="relative z-30 border-b border-slate-200 bg-white/70 backdrop-blur dark:border-slate-800 dark:bg-slate-950/70">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
           <div className="flex items-center gap-2">
             <Radio className="h-6 w-6 text-indigo-500" />
             <span className="text-lg font-bold">Atlas Radio</span>
           </div>
           <div className="flex items-center gap-2 sm:gap-3">
+            <ToolsPopover placement="below" variant="header" />
             <TeleportButton />
             <ThemeToggle />
           </div>

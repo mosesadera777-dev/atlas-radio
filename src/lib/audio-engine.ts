@@ -4,6 +4,7 @@ import { resolveStream } from "@/lib/radio-api";
 import { usePlayer, type PlayerStatus } from "@/store/player";
 import { useLibrary } from "@/store/library";
 import { initMediaSession } from "@/lib/media-session";
+import { getFade, onFade } from "@/lib/master-fade";
 import {
   connectVisualizer,
   disconnectVisualizer,
@@ -279,11 +280,14 @@ function getAudio(): HTMLAudioElement {
   } catch {
     /* storage blocked: use the default volume */
   }
-  a.volume = vol;
+  a.volume = Math.min(1, vol * getFade());
   set({ volume: vol });
 
   attach(a);
   audio = a;
+  onFade(() => {
+    if (audio) audio.volume = Math.min(1, get().volume * getFade());
+  });
   return a;
 }
 
@@ -372,11 +376,31 @@ export function playAdjacent(dir: 1 | -1) {
 
 export function setVolume(v: number) {
   const vol = Math.min(1, Math.max(0, v));
-  getAudio().volume = vol; // note: iPhones ignore this; use the side buttons
+  getAudio().volume = Math.min(1, vol * getFade()); // iPhones ignore this; use the side buttons
   set({ volume: vol });
   try {
     localStorage.setItem(VOLUME_KEY, String(vol));
   } catch {
     /* ignore */
   }
+}
+
+/** Pause the radio (used by the sleep timer and alarm snooze). */
+export function pausePlayback() {
+  if (wantPlaying) halt("paused");
+}
+
+let fadeSupported: boolean | null = null;
+
+/**
+ * Can this browser change the radio's volume? iPhones cannot: Safari ignores
+ * volume writes, so fades have no effect there.
+ */
+export function radioFadeSupported(): boolean {
+  if (fadeSupported !== null) return fadeSupported;
+  if (typeof window === "undefined") return true;
+  const probe = new Audio();
+  probe.volume = 0.5;
+  fadeSupported = Math.abs(probe.volume - 0.5) < 0.01;
+  return fadeSupported;
 }
