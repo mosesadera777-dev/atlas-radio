@@ -404,3 +404,19 @@ export function radioFadeSupported(): boolean {
   fadeSupported = Math.abs(probe.volume - 0.5) < 0.01;
   return fadeSupported;
 }
+
+/**
+ * A copy of the current stream's audio, for live captions. Returns null when
+ * the station doesn't allow its audio to be read (about half don't).
+ * The radio itself is unaffected: this only reads a copy.
+ */
+export function getCaptureTrack(): MediaStreamTrack | null {
+  if (!audio || !loadedWithCors) return null;
+  try {
+    const el = audio as HTMLAudioElement & { captureStream?: () => MediaStream };
+    if (typeof el.captureStream !== "function") return null;
+    return el.captureStream().getAudioTracks()[0] ?? null;
+  } catch {
+    return null; // the browser refused: not readable
+  }
+}

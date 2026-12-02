@@ -28,6 +28,8 @@ import StationLogo from "./StationLogo";
 import FavoriteButton from "./FavoriteButton";
 import Visualizer from "./Visualizer";
 import ToolsPopover from "./ToolsPopover";
+import { CaptionsButton, CaptionsPanel } from "./Captions";
+import { initCaptions } from "@/lib/captions";
 
 function statusText(status: PlayerStatus, attempt: number): string {
   switch (status) {
@@ -56,6 +58,7 @@ export default function PlayerBar() {
   useEffect(() => {
     useLibrary.getState().hydrate();
     initEngine();
+    initCaptions();
 
     // Keep several open tabs in sync.
     const onStorage = (e: StorageEvent) => {
@@ -82,6 +85,8 @@ export default function PlayerBar() {
       className="fixed inset-x-0 bottom-0 z-40 border-t border-white/30 bg-white/70 backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/70"
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
     >
+      <CaptionsPanel />
+
       <div className="mx-auto flex max-w-6xl items-center gap-2 px-4 py-3 sm:gap-3">
         <StationLogo
           key={current.stationuuid}
@@ -116,6 +121,8 @@ export default function PlayerBar() {
         <FavoriteButton station={current} />
 
         <ToolsPopover placement="above" variant="bar" />
+
+        <CaptionsButton />
 
         {canSkip && (
           <button
