@@ -23,6 +23,7 @@ import ThemeToggle from "./ThemeToggle";
 import CulturalBanner from "./CulturalBanner";
 import TeleportButton from "./TeleportButton";
 import ToolsPopover from "./ToolsPopover";
+import InstallButton from "./InstallButton";
 
 const PAGE = 24;
 
@@ -59,6 +60,13 @@ export default function Explorer() {
   // Cultural Context: the selected country, or the country of the station playing
   const current = usePlayer((s) => s.current);
   const bannerCode = country || current?.countrycode?.toUpperCase() || "";
+
+  // Home-screen shortcuts open /#favorites and /#recent
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (hash === "#favorites") setView("favorites");
+    else if (hash === "#recent") setView("recent");
+  }, []);
 
   // Teleport: jump to the destination country behind the arrival animation
   const arrival = useTeleportUi((s) => s.arrival);
@@ -170,6 +178,7 @@ export default function Explorer() {
             <span className="text-lg font-bold">Atlas Radio</span>
           </div>
           <div className="flex items-center gap-2 sm:gap-3">
+            <InstallButton />
             <ToolsPopover placement="below" variant="header" />
             <TeleportButton />
             <ThemeToggle />
