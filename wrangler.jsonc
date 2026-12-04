@@ -1,0 +1,10 @@
+// Cloudflare deployment settings for Atlas Radio.
+// "name" must match the Worker name you give in the Cloudflare dashboard.
+{
+  "name": "atlas-radio",
+  "compatibility_date": "2026-12-04",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
