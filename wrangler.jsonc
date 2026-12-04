@@ -2,6 +2,7 @@
 // "name" must match the Worker name you give in the Cloudflare dashboard.
 {
   "name": "atlas-radio",
+  "workers_dev": true,
   "compatibility_date": "2026-12-04",
   "assets": {
     "directory": "./out",
