@@ -24,17 +24,19 @@ import CulturalBanner from "./CulturalBanner";
 import TeleportButton from "./TeleportButton";
 import ToolsPopover from "./ToolsPopover";
 import InstallButton from "./InstallButton";
+import SeoFooter from "./SeoFooter";
 
 const PAGE = 24;
 
 type View = "discover" | "favorites" | "recent";
 
-export default function Explorer() {
+export interface ExplorerProps { initialCountry?: string; initialTag?: string; seoHeading?: string; seoSubheading?: string; }
+export default function Explorer({ initialCountry = "", initialTag = "", seoHeading, seoSubheading }: ExplorerProps) {
   const [view, setView] = useState<View>("discover");
 
   // Filters
-  const [country, setCountry] = useState("");
-  const [tag, setTag] = useState("");
+  const [country, setCountry] = useState(initialCountry);
+  const [tag, setTag] = useState(initialTag);
   const [language, setLanguage] = useState("");
   const [query, setQuery] = useState("");
   const [debouncedQuery, setDebouncedQuery] = useState("");
@@ -349,7 +351,8 @@ export default function Explorer() {
             )}
           </section>
         )}
-      </main>
+            </main>
+      <SeoFooter />
     </div>
   );
 }

@@ -6,14 +6,18 @@ import TimersHost from "@/components/TimersHost";
 import PwaHost from "@/components/PwaHost";
 
 export const metadata: Metadata = {
-  title: "Atlas Radio | Live radio from every country",
-  description: "Explore live radio stations from around the world.",
-  applicationName: "Atlas Radio",
-  manifest: "/manifest.webmanifest",
-  // The browser-tab icon comes from src/app/favicon.ico automatically.
-  icons: { apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }] },
-  appleWebApp: { capable: true, title: "Atlas Radio", statusBarStyle: "black-translucent" },
-  formatDetection: { telephone: false },
+  metadataBase: new URL("https://atlas-radio.com"),
+  title: { default: "Atlas Radio | Live Radio from Every Country", template: "%s" },
+  description: "Stream thousands of live FM, AM, and online radio stations from over 200 countries around the world. Teleport across global timezones, explore local music, news, and sports free.",
+keywords: ["live radio", "online radio", "world radio", "internet radio", "FM radio online", "international radio stations", "Atlas Radio"],
+applicationName: "Atlas Radio",
+alternates: { canonical: "https://atlas-radio.com" },
+openGraph: { title: "Atlas Radio | Live Radio from Every Country", description: "Stream thousands of live FM, AM, and online radio stations from over 200 countries around the world.", url: "https://atlas-radio.com", siteName: "Atlas Radio", type: "website" },
+twitter: { card: "summary_large_image", title: "Atlas Radio | Live Radio from Every Country", description: "Stream thousands of live FM, AM, and online radio stations from over 200 countries around the world." },
+manifest: "/manifest.webmanifest",
+icons: { apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }] },
+appleWebApp: { capable: true, title: "Atlas Radio", statusBarStyle: "black-translucent" },
+formatDetection: { telephone: false },
 };
 
 export const viewport: Viewport = {
