@@ -7,6 +7,7 @@ import { usePlayer } from "@/store/player";
 import { playStation, togglePlay } from "@/lib/audio-engine";
 import StationLogo from "./StationLogo";
 import FavoriteButton from "./FavoriteButton";
+import EmbedButton from "./EmbedButton";
 
 export default function StationCard({ station }: { station: Station }) {
   // null for every card except the one that is currently loaded
@@ -71,6 +72,7 @@ export default function StationCard({ station }: { station: Station }) {
       </div>
 
       <FavoriteButton station={station} />
+      <EmbedButton station={station} />
 
       <button
         onClick={onPlayClick}
