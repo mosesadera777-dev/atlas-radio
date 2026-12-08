@@ -25,6 +25,7 @@ import TeleportButton from "./TeleportButton";
 import ToolsPopover from "./ToolsPopover";
 import InstallButton from "./InstallButton";
 import SeoFooter from "./SeoFooter";
+import SponsorBanner from "./SponsorBanner";
 
 const PAGE = 24;
 
@@ -225,6 +226,8 @@ export default function Explorer({ initialCountry = "", initialTag = "", seoHead
 
         {view === "discover" ? (
           <>
+            <SponsorBanner />
+
             {bannerCode && (
               <CulturalBanner code={bannerCode} label={country ? "Exploring" : "Tuned in to"} />
             )}

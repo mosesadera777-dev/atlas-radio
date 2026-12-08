@@ -23,6 +23,12 @@ export default function SeoFooter() {
         </div>
         <p className="text-[11px] text-slate-400 dark:text-slate-500">Atlas Radio — Stream live FM, AM, and online radio stations from over 200 countries worldwide for free.</p>
       </div>
-    </footer>
+    
+        <nav aria-label="Site pages" className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-xs">
+          <Link href="/about" className="hover:underline">About</Link>
+          <Link href="/privacy" className="hover:underline">Privacy Policy</Link>
+          <Link href="/contact" className="hover:underline">Contact &amp; Sponsorships</Link>
+        </nav>
+      </footer>
   );
 }
