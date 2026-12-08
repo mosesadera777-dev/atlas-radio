@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SeoFooter from "@/components/SeoFooter";
 
-const EMAIL = "mosesadera777@gmail.com";
+const EMAIL = "hello@atlas-radio.com";
 
 export const metadata: Metadata = {
   title: "Contact & Station Sponsorships | Atlas Radio",
