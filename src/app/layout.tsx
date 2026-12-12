@@ -46,7 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
               <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3908203094786754" crossOrigin="anonymous" />
-              <meta name="impact-site-verification" content="7d4a8039-7416-4113-b9f7-25a47f04a05f" {...({ value: "7d4a8039-7416-4113-b9f7-25a47f04a05f" } as Record<string, string>)} />
+              <meta name="impact-site-verification" content="9e8647ef-f75b-43d9-930a-e371ac271523" {...({ value: "9e8647ef-f75b-43d9-930a-e371ac271523" } as Record<string, string>)} />
       </head>
       <body className="min-h-screen bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
         <PwaHost />
