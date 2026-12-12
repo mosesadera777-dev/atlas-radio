@@ -78,7 +78,7 @@ export default function StationCard({ station }: { station: Station }) {
         onClick={onPlayClick}
         disabled={!station.url_resolved}
         aria-label={`${playing ? "Pause" : "Play"} ${station.name}`}
-        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-white hover:bg-indigo-500 disabled:opacity-40"
+        className="flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-white hover:bg-indigo-500 disabled:opacity-40"
       >
         {busy ? (
           <Loader2 className="h-4 w-4 animate-spin" />

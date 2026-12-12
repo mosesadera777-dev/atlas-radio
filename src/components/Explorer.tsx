@@ -173,7 +173,7 @@ export default function Explorer({ initialCountry = "", initialTag = "", seoHead
   const libraryList = view === "favorites" ? favorites : recents;
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen w-full max-w-full overflow-x-hidden">
       <header className="relative z-30 border-b border-slate-200 bg-white/70 backdrop-blur dark:border-slate-800 dark:bg-slate-950/70">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
           <div className="flex items-center gap-2">
@@ -277,7 +277,7 @@ export default function Explorer({ initialCountry = "", initialTag = "", seoHead
             {/* Results */}
             <section className="mt-6" aria-live="polite">
               {loading ? (
-                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {Array.from({ length: 9 }).map((_, i) => (
                     <div
                       key={i}
@@ -304,7 +304,7 @@ export default function Explorer({ initialCountry = "", initialTag = "", seoHead
                 </p>
               ) : (
                 <>
-                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                  <div className="grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2 lg:grid-cols-3">
                     {stations.map((s) => (
                       <StationCard key={s.stationuuid} station={s} />
                     ))}
@@ -346,7 +346,7 @@ export default function Explorer({ initialCountry = "", initialTag = "", seoHead
                   : "Nothing played yet. Stations you listen to will appear here."}
               </p>
             ) : (
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {libraryList.map((s) => (
                   <StationCard key={s.stationuuid} station={s} />
                 ))}

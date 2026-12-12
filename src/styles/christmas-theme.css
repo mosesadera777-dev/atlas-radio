@@ -68,3 +68,15 @@ html[data-theme="christmas-glass"] .text-indigo-400 { color: var(--xmas-gold) !i
 html[data-theme="christmas-glass"] footer { background: rgba(11, 19, 43, 0.48) !important; backdrop-filter: blur(14px) !important; }
 @keyframes holidayModalIn { 0% { opacity: 0; transform: translateY(10px) scale(0.95); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
 .animate-holiday-modal { animation: holidayModalIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+/* iOS Installed PWA Safe-Area & Mobile Width Guards */
+html, body {
+  max-width: 100vw !important;
+  overflow-x: hidden !important;
+}
+html[data-theme="christmas-glass"] header {
+  padding-top: calc(0.75rem + env(safe-area-inset-top, 0px)) !important;
+}
+html[data-theme="christmas-glass"] .fixed.bottom-0 {
+  padding-bottom: calc(0.65rem + env(safe-area-inset-bottom, 0px)) !important;
+}
