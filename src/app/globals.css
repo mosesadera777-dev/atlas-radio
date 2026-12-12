@@ -39,3 +39,24 @@ html.dark { color-scheme: dark; }
 @media (prefers-reduced-motion: reduce) {
   .warp-ring, .pop-in { animation: none; }
 }
+
+/* Mobile & Installed PWA Safe-Area + Overflow Protection */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media all and (display-mode: standalone) {
+  body {
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+header {
+  padding-top: max(0.75rem, env(safe-area-inset-top, 0px));
+}
+
+.fixed.bottom-0 {
+  padding-bottom: max(0.65rem, env(safe-area-inset-bottom, 0px));
+}
