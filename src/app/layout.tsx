@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import HolidayGreetingModal from "@/components/HolidayGreetingModal";
+import "@/styles/christmas-theme.css";
+import Snowfall from "@/components/Snowfall";
 import PlayerBar from "@/components/PlayerBar";
 import TeleportOverlay from "@/components/TeleportOverlay";
 import TimersHost from "@/components/TimersHost";
@@ -42,7 +45,7 @@ const themeScript = `
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-theme="christmas-glass" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
               <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3908203094786754" crossOrigin="anonymous" />
@@ -50,7 +53,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-screen bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
         <PwaHost />
-        {children}
+        <Snowfall />
+        <div className="relative z-10"><Snowfall />
+        <HolidayGreetingModal />
+        <div className="relative z-10">{children}</div></div>
         <PlayerBar />
         <TeleportOverlay />
         <TimersHost />
