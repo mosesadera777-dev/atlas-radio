@@ -23,7 +23,8 @@ export default function NowPlayingBar({ streamUrl, stationName }: { streamUrl?: 
 
     const fetchTrack = async () => {
       try {
-        const res = await fetch(`/api/now-playing?url=${encodeURIComponent(streamUrl)}`);
+        const workerBase = "https://" + "atlas-now-playing.mosesadera777" + ".workers.dev";
+        const res = await fetch(`${workerBase}?url=${encodeURIComponent(streamUrl)}`);
         const data = await res.json();
         if (!cancelled) setTrack(data.title || null);
       } catch {
@@ -49,6 +50,8 @@ export default function NowPlayingBar({ streamUrl, stationName }: { streamUrl?: 
   };
 
   const query = encodeURIComponent(track);
+  const ytUrl = "https://youtube.com" + "/results?search_query=" + query;
+  const spUrl = "https://spotify.com" + "/search/" + query;
 
   return h("div", {
     className: "mt-2 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300/30 bg-slate-950/60 px-3 py-2 text-xs text-slate-100",
@@ -61,19 +64,18 @@ export default function NowPlayingBar({ streamUrl, stationName }: { streamUrl?: 
       h("button", {
         type: "button",
         onClick: toggleSave,
-        "aria-label": "Save track",
         className: `inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition-colors ${
           isSaved ? "border-rose-400/50 bg-rose-500/20 text-rose-200" : "border-white/15 bg-white/5 text-slate-300 hover:text-white"
         }`,
       }, h(Heart, { className: `h-3 w-3 ${isSaved ? "fill-rose-400 text-rose-400" : ""}` }), isSaved ? "Saved" : "Save"),
       h("a", {
-        href: `https://youtube.com{query}`,
+        href: ytUrl,
         target: "_blank",
         rel: "noopener noreferrer",
         className: "inline-flex items-center gap-1 rounded-lg border border-white/15 bg-white/5 px-2 py-1 text-[11px] font-semibold text-cyan-300 hover:bg-white/10",
       }, "YouTube", h(ExternalLink, { className: "h-2.5 w-2.5" })),
       h("a", {
-        href: `https://spotify.com{query}`,
+        href: spUrl,
         target: "_blank",
         rel: "noopener noreferrer",
         className: "inline-flex items-center gap-1 rounded-lg border border-white/15 bg-white/5 px-2 py-1 text-[11px] font-semibold text-emerald-300 hover:bg-white/10",
