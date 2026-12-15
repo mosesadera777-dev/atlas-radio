@@ -1,4 +1,5 @@
 "use client";
+import NowPlayingBar from "./NowPlayingBar";
 
 import { useEffect } from "react";
 import {
@@ -86,6 +87,9 @@ export default function PlayerBar() {
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
     >
       <CaptionsPanel />
+      <div className="mx-auto max-w-6xl px-4 pt-2">
+        <NowPlayingBar streamUrl={current.urlResolved || current.url} stationName={current.name} />
+      </div>
 
       <div className="mx-auto flex max-w-6xl items-center gap-2 px-4 py-3 sm:gap-3">
         <StationLogo
