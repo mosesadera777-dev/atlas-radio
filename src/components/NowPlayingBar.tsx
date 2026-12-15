@@ -1,6 +1,6 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import { Music, ExternalLink, Heart, ListMusic, Trash2, X, Copy, Check } from "lucide-react";
+import { Music, ExternalLink, Heart, ListMusic, Trash2, X, Copy, Check, Sparkles } from "lucide-react";
 
 const h = React.createElement;
 
@@ -63,6 +63,8 @@ export default function NowPlayingBar({ streamUrl, stationName }: { streamUrl?: 
     };
   }, [streamUrl]);
 
+  if (!streamUrl) return null;
+
   const isSaved = !!track && savedTracks.some((t) => t.title === track);
 
   const toggleSave = () => {
@@ -90,40 +92,45 @@ export default function NowPlayingBar({ streamUrl, stationName }: { streamUrl?: 
     } catch {}
   };
 
-  if (!streamUrl || (!track && savedTracks.length === 0)) return null;
-
-  const query = track ? encodeURIComponent(track) : "";
+  const query = track ? encodeURIComponent(track) : encodeURIComponent(`${stationName || "radio"} playlist`);
   const ytUrl = "https://youtube.com" + "/results?search_query=" + query;
   const spUrl = "https://spotify.com" + "/search/" + query;
-
+  const shazamUrl = "https://shazam.com";
   return h(React.Fragment, null,
     h("div", {
-      className: "mt-2 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300/30 bg-slate-950/75 px-3 py-2 text-xs text-slate-100 backdrop-blur-md",
+      className: "mt-2 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300/25 bg-slate-950/75 px-3 py-2 text-xs text-slate-100 backdrop-blur-md",
     },
       track
         ? h("div", { className: "flex min-w-0 flex-1 items-center gap-2" },
             h(Music, { className: "h-3.5 w-3.5 shrink-0 animate-pulse text-amber-300" }),
             h("span", { className: "truncate font-medium text-white", title: `${track} — ${stationName || ""}` }, `Now Playing: ${track}`)
           )
-        : h("div", { className: "flex min-w-0 flex-1 items-center gap-2 text-slate-400" },
-            h(Music, { className: "h-3.5 w-3.5 shrink-0 text-slate-500" }),
-            h("span", { className: "truncate" }, "No live track metadata on this stream")
+        : h("div", { className: "flex min-w-0 flex-1 items-center gap-2 text-slate-300" },
+            h(Sparkles, { className: "h-3.5 w-3.5 shrink-0 text-cyan-400" }),
+            h("span", { className: "truncate text-[11px]" }, `Live Broadcast (${stationName || "Station"}) · Identify song via Shazam or playlist`)
           ),
       h("div", { className: "flex shrink-0 flex-wrap items-center gap-1.5" },
-        track && h("button", {
-          type: "button",
-          onClick: toggleSave,
-          className: `inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition-colors ${
-            isSaved ? "border-rose-400/50 bg-rose-500/20 text-rose-200" : "border-white/15 bg-white/5 text-slate-300 hover:text-white"
-          }`,
-        }, h(Heart, { className: `h-3 w-3 ${isSaved ? "fill-rose-400 text-rose-400" : ""}` }), isSaved ? "Saved" : "Save"),
-        track && h("a", {
+        track
+          ? h("button", {
+              type: "button",
+              onClick: toggleSave,
+              className: `inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition-colors ${
+                isSaved ? "border-rose-400/50 bg-rose-500/20 text-rose-200" : "border-white/15 bg-white/5 text-slate-300 hover:text-white"
+              }`,
+            }, h(Heart, { className: `h-3 w-3 ${isSaved ? "fill-rose-400 text-rose-400" : ""}` }), isSaved ? "Saved" : "Save")
+          : h("a", {
+              href: shazamUrl,
+              target: "_blank",
+              rel: "noopener noreferrer",
+              className: "inline-flex items-center gap-1 rounded-lg border border-sky-400/30 bg-sky-500/15 px-2 py-1 text-[11px] font-semibold text-sky-200 hover:bg-sky-500/25",
+            }, "Shazam", h(ExternalLink, { className: "h-2.5 w-2.5" })),
+        h("a", {
           href: ytUrl,
           target: "_blank",
           rel: "noopener noreferrer",
           className: "inline-flex items-center gap-1 rounded-lg border border-white/15 bg-white/5 px-2 py-1 text-[11px] font-semibold text-cyan-300 hover:bg-white/10",
         }, "YouTube", h(ExternalLink, { className: "h-2.5 w-2.5" })),
-        track && h("a", {
+        h("a", {
           href: spUrl,
           target: "_blank",
           rel: "noopener noreferrer",
@@ -156,7 +163,7 @@ export default function NowPlayingBar({ streamUrl, stationName }: { streamUrl?: 
           }, h(X, { className: "h-4 w-4" }))
         ),
         savedTracks.length === 0
-          ? h("p", { className: "py-10 text-center text-xs text-slate-400" }, "No tracks saved yet. Tap Save whenever you hear a great song!")
+          ? h("p", { className: "py-10 text-center text-xs text-slate-400" }, "No tracks saved yet. Tap Save whenever a station broadcasts a song title!")
           : h("div", { className: "mt-3 flex-1 space-y-2 overflow-y-auto pr-1" },
               savedTracks.map((item) => {
                 const q = encodeURIComponent(item.title);
