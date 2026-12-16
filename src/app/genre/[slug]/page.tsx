@@ -1,3 +1,4 @@
+import { DirectoryEditorialNote } from "@/components/EditorialGuides";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Explorer from "@/components/Explorer";
