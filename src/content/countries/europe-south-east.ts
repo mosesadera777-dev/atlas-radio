@@ -5,280 +5,280 @@ export const europeSouthEast: StoryBook = {
     broadcaster: "RTSH (Radio Tirana)",
     languages: ["Albanian", "Greek", "Macedonian"],
     today:
-      "Radio Tirana has a news channel, one for culture, one for young people and regional stations in Gjirokastër, Korçë, Kukës and Shkodër. Private Top Albania Radio leads the pop side. Greek and Macedonian programs serve the border districts, and Italian songs are everywhere, as they always have been.",
+      "Radio Tirana has three national channels and regional stations in Gjirokastër, Korçë, Kukës and Shkodër. Top Albania Radio, Club FM and Radio Klan are private and can be heard all over the country. There are programs in Greek and Macedonian for the border regions, and many Albanians follow Italian and Greek stations as well.",
     history:
-      "King Zog opened the station in November 1938, a few months before he had to flee. Under Enver Hoxha its huge transmitters sent propaganda around the world in some twenty languages, while Albanians who listened to Italian or Greek stations risked prison. Private radio began in 1997.",
+      "King Zog and Queen Geraldine opened Radio Tirana on 28 November 1938. In April of the next year Italian troops invaded, and the king went into exile for good. Under Enver Hoxha the station became the propaganda voice of a tiny, isolated country: in 1987 it sent out 66 hours of programs a day in twenty foreign languages. An attempt to bring Western pop to Albania’s own airwaves in the early 1970s was severely punished.",
     sound:
-      "In the south, groups sing in several parts over a drone, a polyphony that is on UNESCO’s list, and clarinets weep at weddings. The north prefers epics with a one-string lahuta. Just before Christmas, RTSH holds the Festivali i Këngës, a song contest that has been going since 1962.",
+      "In the south, groups sing in several parts over a drone, an art called iso-polyphony that UNESCO has recognized. The north prefers heroic epics, sung to the lahuta, which has a single string. Festivali i Këngës, the song contest of the public broadcaster, was first held on 21 December 1962 and has been broadcast every year since.",
   },
   AD: {
     broadcaster: "RTVA (Ràdio Nacional d’Andorra)",
     languages: ["Catalan", "Spanish", "French", "Portuguese"],
     today:
-      "The only state with Catalan as its sole official language has a small public broadcaster to match. Ràdio Nacional d’Andorra covers parliament, snow conditions and queues at the two borders, and Andorra Música fills the gaps. Spanish and French stations are strong, and most residents understand both.",
+      "Catalan is the only official language of this small state in the Pyrenees, but Spanish, Portuguese and French are part of everyday life: about a third of the residents come from Spain and only another third are Andorrans. The public broadcaster, which goes back to 1990, runs two channels, Ràdio Nacional d’Andorra and the music station Andorra Música.",
     history:
-      "Radio Andorra opened in August 1939 between two wars, and its announcer’s greeting, Aquí Radio Andorra, became known to families all over Spain and France who wanted dance music instead of speeches. It closed in 1981 after a long dispute over who controlled broadcasting. Its romantic stone building still stands in Encamp.",
+      "Radio Andorra, a commercial station, went on the air on 7 August 1939, between two wars. “¡Aquí Radio Andorra!” was its call, and its popular music made it known far beyond the mountains. It fell silent in the spring of 1981, when the concession had run out and the General Council did not renew it. The building with the round tower still stands in Encamp and has become a place of remembrance, where visitors can see the transmitter room.",
     sound:
-      "The sardana, danced in a ring to a band with shrill, reedy shawms, belongs to village festivals, and the contrapàs of La Vella to Andorra alone. In summer jazz comes to Escaldes, and in winter radio is mostly the soundtrack to a ski lift.",
+      "On feast days people join hands and dance the sardana in a circle, to a band called a cobla with its reedy shawms, the tible and the tenora. Andorra la Vella has a dance of its own, the contrapàs, and Sant Julià de Lòria has the marratxa. Escaldes-Engordany adds an international jazz festival.",
   },
   BA: {
     broadcaster: "BHRT, with separate broadcasters in the two entities",
     languages: ["Bosnian", "Croatian", "Serbian"],
     today:
-      "The state is complicated and so is its radio: BH Radio 1 for the whole country, Federalni Radio and the RTRS station for its two halves, and more than a hundred local and private ones. The three official languages are close enough for everyone to follow everything, including the insults.",
+      "The state is complicated and so is its public radio: BH Radio 1 for the whole country, Federalni Radio for one half and RTRS for the other. Around them are well over a hundred local and private stations. The three official languages are close enough for everyone to follow everything, including the insults.",
     history:
-      "Radio Sarajevo went on air on 10 April 1945, days after the city was liberated. The comedy group behind Top lista nadrealista started there in a youth program. During the siege of 1992 to 1995 it broadcast on car batteries, and new stations such as Radio Zid gave young people something other than war to listen to.",
+      "“This is Radio Sarajevo” were the first words, on 10 April 1945, four days after the city had been liberated. Top lista nadrealista, the comedy show that later moved to television, began there in 1979 as a weekly quarter of an hour. During the siege of the 1990s people ran their radio sets on car batteries. At the end of 1992 a law professor founded Radio Zid, “the wall”, whose presenters, many of them under twenty, gave the city’s music scene a home.",
     sound:
-      "Sevdalinka, slow songs of longing shaped by Ottoman and Balkan melody, were added to UNESCO’s list in 2024. Safet Isović and Himzo Polovina are the classic voices, Damir Imamović a modern one. The 1970s and 1980s belonged to Sarajevo’s rock school, with Bijelo Dugme at the head of the class.",
+      "Sevdalinka, slow songs of longing whose name goes back to a Turkish word for love, joined UNESCO’s list in 2024. Safet Isović and Himzo Polovina are classic voices, Damir Imamović a modern one. Bijelo Dugme, formed in Sarajevo in 1974, is widely considered the most popular band that Yugoslavia ever had.",
   },
   HR: {
     broadcaster: "HRT (Hrvatski radio)",
-    languages: ["Croatian", "Italian", "Serbian"],
+    languages: ["Croatian"],
     today:
-      "Public HRT runs three national programs and regional stations from Osijek to Dubrovnik, and a summer service warns holidaymakers about traffic in several languages. Otvoreni and Antena lead with pop, Narodni plays only Croatian songs, and small-town stations have a loyal following.",
+      "Public HRT runs three national programs and has regional centers, among them Osijek, Rijeka and Split. Two private music stations cover the whole country: Otvoreni, and Narodni, which plays only songs in Croatian. A Catholic network and Radio Marija do so too. About 150 local and regional stations look after everybody else.",
     history:
-      "Radio Zagreb opened on 15 May 1926, the first station in southeastern Europe with a regular program. In November 1996, when the government tried to silence the independent Radio 101, more than a hundred thousand people filled the capital’s main square, and the station kept its license.",
+      "Radio Zagreb opened on 15 May 1926, the second station in southeastern Europe. On 21 November 1996, when the government wanted to take the license of the independent Radio 101 away, about 120,000 people filled the capital’s main square, and the station was allowed to stay.",
     sound:
-      "Dalmatia has klapa, groups of men or women singing close harmony without instruments, usually near the sea and after dinner. Slavonia has the tamburica, a family of plucked lutes. Oliver Dragojević’s voice belongs to every ferry, and in Istria a strange six-tone scale survives in shawms and two-part song.",
+      "Dalmatia has klapa, singing in several parts without instruments, which UNESCO recognized in 2012. The tamburica, a family of long-necked lutes, counts as the national string instrument. Istria has a six-tone scale of its own, kept alive in slightly nasal two-part singing and by double-reed shawms, and it is on UNESCO’s list as well. Oliver Dragojević, the great voice of the coast, blended klapa with jazz.",
   },
   CY: {
     broadcaster: "CyBC (Cyprus Broadcasting Corporation)",
     languages: ["Greek", "Turkish", "English", "Armenian"],
     today:
-      "CyBC’s second program broadcasts to Turkish Cypriots, Armenians and foreigners, although the island has been divided since 1974. In the north, Bayrak is the public voice. British forces have a station on their bases, Russian and English commercial ones fill the coast, and Greek pop is the common ground of the south.",
+      "The second program of the public CyBC serves the island’s minorities. It speaks Turkish by day and Armenian for an hour in the early evening, and English has a place there too. Bayrak is the public voice in the north, which has been separated since 1974, and reads the news in English, Greek, Russian, German and Arabic as well. The British bases have transmitters of their own.",
     history:
-      "The British set up the island’s broadcaster in October 1953. During the years of conflict each side had its own transmitters, and Bayrak was first run on car batteries by Turkish Cypriots in December 1963. For decades afterward, radio was one of the few things that crossed the line freely.",
+      "The Cyprus Broadcasting Service first went on the air on 4 October 1953, in the years of British rule, with programs in Greek, Turkish and English. Ten years later the two communities were at odds. Bayrak, which means flag, started on 25 December 1963 as a clandestine Turkish Cypriot station, put together from homemade parts and powered by a car battery.",
     sound:
-      "Weddings call for violin and laouto, and for tsiattista, in which two men throw rhymed insults at each other, now listed by UNESCO. Michalis Violaris brought songs in Cypriot dialect into the charts, and Turkish Cypriots sing some of the same melodies with other words.",
+      "Violin and lute lead the traditional bands of both communities. Tsiattista, a contest in rhymed couplets made up on the spot, has been on UNESCO’s list since 2011. Michalis Violaris made songs in Cypriot dialect popular, and with Ta Rialia he had a top ten hit in Greece in 1973.",
   },
   GI: {
     broadcaster: "GBC (Radio Gibraltar)",
     languages: ["English", "Llanito", "Spanish"],
     today:
-      "Thirty-four thousand people on one large rock share a public station that knows most of them by name. Radio Gibraltar moves between English and Spanish, and presenters slide into Llanito, a mixture of both with a dash of Genoese. A forces station serves the garrison, and Andalusian stations need no aerial.",
+      "Fewer than forty thousand people on one large rock have a public station of their own. Radio Gibraltar speaks mostly English, with programs in Spanish and in Llanito, the local Andalusian Spanish full of English words and a few from Genoa. The British forces’ station BFBS can be heard as well.",
     history:
-      "Regular broadcasting began in 1958. In 1969 Franco closed the frontier and cut the telephone lines, separating families for thirteen years, and for the shut-in population local radio and television became very important company.",
+      "Regular broadcasting began in 1958, and the corporation founded in 1963 was modeled on the BBC. On 8 June 1969 Spain closed the land frontier, and the telephone lines were cut. Families were separated, and radio became a link between the Rock and the Spanish towns next door. People on foot were allowed through again in December 1982, everybody else in 1985.",
     sound:
-      "Albert Hammond, who wrote It Never Rains in Southern California and hits for half of the music industry, grew up here. Flamenco comes from across the fence, military bands from London. On National Day, 10 September, the whole town dresses in red and white and sings.",
+      "Albert Hammond was born in London, because his family had been evacuated during the war, and grew up in Gibraltar. It Never Rains in Southern California made him famous. National Day, on 10 September, recalls the referendum of 1967 in which people voted to stay British, and has been celebrated since 1992.",
   },
   GR: {
     broadcaster: "ERT",
-    languages: ["Greek", "English"],
+    languages: ["Greek"],
     today:
-      "Greece has around a thousand stations, far more than it has licenses. Public ERT offers First Program news, the cultured Third Program, world music on Kosmos and nearly twenty regional studios on islands and in the mountains. Skai leads in talk, and Athens has a station for each shade of laïko.",
+      "Public ERT has its First, Second and Third Program, world music on Kosmos, a sports channel, the Voice of Greece for Greeks abroad, stations of its own in Thessaloniki and nineteen regional ones. On the private side Skai stands for politics and talk, while Pepper in Athens mixes soul, jazz and pop.",
     history:
-      "Athens began regular broadcasting in March 1938. In November 1973 students barricaded in the Polytechnic spoke to the city through a homemade transmitter until tanks broke the gate. In June 2013 the government switched ERT off overnight. Its staff went on broadcasting online, and it was reopened two years later to the day.",
+      "In November 1973 students who had occupied the Polytechnic in Athens built a transmitter from laboratory equipment and spoke to the city: “Edo Polytechneio”, this is the Polytechnic. In the early hours of 17 November a tank crashed through the gate. On 11 June 2013 the government announced that ERT would be switched off that same night. Its journalists went on broadcasting online, and exactly two years later the station was back.",
     sound:
-      "Rebetiko was the music of refugees, dockers and hashish dens, was censored in the 1930s, and is now on UNESCO’s list. Crete has the lyra and poems sung in rhyming couplets, Epirus laments in five notes. Manos Hadjidakis, composer and radio director, and Mikis Theodorakis gave the country its modern songbook.",
+      "Rebetiko, the music of harbor towns, refugees and hashish dens, was censored from the second half of the 1930s and has been on UNESCO’s list since 2017. Crete has the three-stringed lyra and rhyming couplets called mantinades, Epirus the clarinet and laments in a scale of five notes. Manos Hadjidakis and Mikis Theodorakis, whose songs the junta banned, gave the country its modern songbook.",
   },
   IT: {
     broadcaster: "Rai Radio",
-    languages: ["Italian", "German", "Slovene", "Ladin", "Friulian", "Sardinian"],
+    languages: ["Italian", "German", "Slovene", "Ladin", "Friulian"],
     today:
-      "Rai’s three main channels cover news, entertainment and culture, and Isoradio talks drivers down the motorway. RTL 102.5, Radio Deejay and RDS are national powers, Radio Italia plays only Italian songs, and Radio Radicale broadcasts parliament in full. In the Alps and along the eastern border, public radio also speaks German, Ladin and Slovene.",
+      "RTL 102.5 has the most listeners, and RDS, Radio Deejay and Radio Italia, which plays only Italian songs, belong to the leading group. Radio Radicale broadcasts the debates of parliament live and has no commercials. Among the channels of the public Rai is Isoradio, a companion for drivers on the motorways since 1989. For the border regions Rai also makes programs in German, Slovene, Ladin and Friulian.",
     history:
-      "Guglielmo Marconi, born in Bologna, made radio possible, and regular broadcasts began in Rome on 6 October 1924. In 1976 the Constitutional Court ended the state’s local monopoly, and within two years there were thousands of free stations. The most notorious, Radio Alice in Bologna, was closed by police while on air.",
+      "Guglielmo Marconi, the pioneer of wireless, was born in Bologna, and regular broadcasts began in Rome on 6 October 1924. In 1976 independent local stations became legal, and the “free radios” multiplied. One of them, Radio Alice in Bologna, mixed labor protests with poetry, yoga lessons and recipes until the carabinieri shut it down on 12 March 1977.",
     sound:
-      "Since 1960, Tutto il calcio minuto per minuto has gone around the football grounds every Sunday, and the roar behind the reporter often gives the score away. The Sanremo festival started in 1951 as a radio event. Add Neapolitan song, opera live from La Scala on 7 December, and the poets with guitars: De André, Dalla, Battiato.",
+      "Since 1960, Tutto il calcio minuto per minuto has gone from football ground to football ground, and a goal anywhere interrupts everything. The first Sanremo festival, in January 1951, was a radio event. Add Neapolitan song, the opening night of La Scala on 7 December and singer-songwriters such as Fabrizio De André, Lucio Dalla and Franco Battiato.",
   },
   XK: {
     broadcaster: "RTK (Radio Kosova)",
     languages: ["Albanian", "Serbian", "Turkish", "Bosnian", "Romani"],
     today:
-      "Radio Kosova and its sister Blue Sky, a multiethnic channel for the young, form the public service. Radio Dukagjini and a number of city stations live from Albanian pop and phone-ins. Serbian stations in the north and in the enclaves broadcast to a public that gets its news from Belgrade as well.",
+      "Radio Kosova and Radio Blue Sky, which began as a multiethnic youth station of the United Nations, form the public service. Radio Dukagjini and Radio 21 are private, and K4 speaks both Albanian and Serbian. The public broadcaster also has programs in Serbian, Turkish, Bosnian and Romani.",
     history:
-      "Broadcasting began in Prizren in 1945. In July 1990 Serbian police threw more than a thousand Albanian employees out of the radio and television building in Pristina, and for nine years there was no public radio in Albanian. It returned after the war of 1999, first with help from the United Nations.",
+      "Radio Pristina began in 1945, at first from the town of Prizren. On 5 July 1990 Serbian police shut it down in the middle of a news broadcast, and nearly all its Albanian employees lost their jobs. After the war, in October 1999, a new public broadcaster took over, and the station came back as Radio Kosova.",
     sound:
-      "The two-stringed çifteli and the drum called lodra are at every wedding, and old men sing epics in the Rugova mountains. The young have made an improbable mark on world pop: the families of Rita Ora and Dua Lipa both come from here, and hip hop in Albanian has its capital in Pristina.",
+      "Epic songs used to be sung to the lahuta, a fiddle with one string, and later to the çifteli, which has two: one for the melody and one for the drone. The çifteli is still played at weddings. The young have made an improbable mark on world pop. Rita Ora was born in Pristina, and Dua Lipa’s parents come from there.",
   },
   MT: {
     broadcaster: "PBS (Radju Malta)",
     languages: ["Maltese", "English"],
     today:
-      "In Malta even the political parties own radio stations, one for Labour and one for the Nationalists, and the Church has one too. Radju Malta and Magic are the public channels. Shows switch between Maltese and English without noticing, and parish stations come on air for the week of the village feast.",
+      "In Malta even the two big parties own radio stations: ONE belongs to Labour, NET FM to the Nationalists. RTK is the station of the Church, and Radju Malta and Magic are the public channels. On the pop station Bay, Maltese and English often share a sentence.",
     history:
-      "The British brought in cable radio in 1935, largely to keep the Maltese from listening to Mussolini’s stations in Sicily. The rented loudspeaker, with its two channels, stood in kitchens for forty years. Other stations were allowed after a law passed in 1991.",
+      "Radio reached Malta by cable. On 11 November 1935 a company called Rediffusion began to pipe programs to its subscribers, a British answer to the propaganda that was coming over from fascist Italy. The wired service, with two channels, lasted until 1989. The Broadcasting Act of 1991 ended the monopoly, and private stations sprang up at once.",
     sound:
-      "Għana, the folk song of the harbor bars, joined UNESCO’s list in 2021. In its most competitive form singers improvise insults in turn over guitars. Brass bands, divided into rival clubs, play marches at every festa until the fireworks begin, and Joseph Calleja represents opera.",
+      "Għana, folk song in rhyme to the sound of guitars, joined UNESCO’s list in 2021. Its most popular form is spirtu pront, a duel in which the singers improvise and try to outwit each other. The village festa has been on the same list since 2023, with bands marching through the streets, bells and fireworks, and some places have two rival band clubs. The tenor Joseph Calleja, from Attard, represents opera.",
   },
   ME: {
     broadcaster: "RTCG (Radio Crne Gore)",
     languages: ["Montenegrin", "Serbian", "Albanian", "Bosnian"],
     today:
-      "The public radio has two programs, and most towns run a station of their own, from Radio Kotor on the bay to Radio Bijelo Polje in the north. Antena M is the best-known private voice. Around Ulcinj you will hear Albanian, and on the coast in summer anything that keeps a beach bar busy.",
+      "The public broadcaster runs Radio Crne Gore for everyone, Radio 98 for the young and a few online channels, one of them in Albanian. Fourteen local public stations and more than forty private ones complete the picture, and Antena M is a private station that covers the country. Ulcinj, in the far south, is the center of the Albanian community.",
     history:
-      "Montenegro was early: in August 1904 a wireless telegraph station built with Marconi’s equipment opened on a headland near Bar to communicate with Italy. Broadcasting proper started in Cetinje in November 1944, while the war was still on.",
+      "Montenegro was early. On 3 August 1904 Prince Nikola opened a wireless station on Volujica hill near Bar, the first in the Balkans. Broadcasting proper began in Cetinje on 27 November 1944, while the war was still on.",
     sound:
-      "The gusle has one string, and a man who can make it last for a hundred verses about a battle is respected. On the Bay of Kotor choirs sing klapa from boats. Rambo Amadeus, who mocks everybody, and the ballads of the 1980s complete the national repertoire.",
+      "The gusle has one string, and to it a singer recites the deeds of heroes in lines of ten syllables. On the Bay of Kotor groups sing klapa, in several parts and without instruments, and the little town of Perast has had an international festival for them since 2002. Rambo Amadeus, the satirist who coined the word turbo-folk, went to the Eurovision Song Contest of 2012 with Euro Neuro.",
   },
   MK: {
     broadcaster: "MRT (Macedonian Radio)",
     languages: ["Macedonian", "Albanian", "Turkish", "Romani", "Aromanian", "Serbian"],
     today:
-      "Macedonian Radio has a main program, a music channel and services for minorities, which take turns through the day in five languages. Antenna 5 and private Kanal 77 lead among commercial stations. Skopje’s Kanal 103 is the one for people who own too many records.",
+      "Macedonian Radio has one channel for news and talk and one for popular music. A third broadcasts in the languages of the minorities, among them Albanian, Turkish, Aromanian, Romani and Serbian. Antenna 5, Kanal 77 and Metropolis are private and cover the country. Skopje’s Kanal 103 plays avant-garde music for people who own too many records.",
     history:
-      "The first broadcast, on 28 December 1944, carried a session of the new republic’s assembly in Macedonian, then only just recognized as an official language. After the earthquake that destroyed most of Skopje in July 1963, radio told survivors where to find tents and relatives.",
+      "Broadcasting in Macedonian began on 28 December 1944 with a live transmission: the second session of ASNOM, the assembly of the new Macedonian state. The writer Vlado Maleski spoke the first words. On 26 July 1963 an earthquake destroyed about 80 percent of Skopje, and the radio station was in ruins as well.",
     sound:
-      "Count to seven or eleven: Macedonian dance rhythms limp in a way that locals find perfectly natural. Esma Redžepova, discovered as a schoolgirl in a radio talent contest in the 1950s, became the queen of Romani song. Čalgija is the old town music, and Toše Proeski the pop idol nobody has forgotten.",
+      "Count to seven or eleven: Macedonian dance rhythms limp in a way that locals find perfectly natural. Čalgija is the old music of the towns, played on violin, clarinet, kanun and ut. Esma Redžepova was still at school when she won a talent contest of Radio Skopje in the 1950s, and she became the queen of Romani song. Toše Proeski, who died in a car crash at 26, is the pop idol nobody has forgotten.",
   },
   PT: {
     broadcaster: "RTP (Antena 1, 2 and 3)",
-    languages: ["Portuguese", "Mirandese", "Cape Verdean Creole"],
+    languages: ["Portuguese"],
     today:
-      "Antena 1 has news and football, Antena 2 classical music and Antena 3 new Portuguese bands. Comercial and RFM fight for first place among private stations, TSF is all news, and the Church’s Renascença is one of the most influential. In Lisbon, RDP África links the communities of the former colonies.",
+      "Rádio Comercial and RFM compete for first place. The public Antena 1 is for news, sport and discussion, Antena 3 for a younger audience. TSF concentrates on news, and Renascença, one of the oldest names on the dial, belongs to the Catholic Church. RTP África, known as RDP África until 2026, connects listeners who have roots in the former colonies.",
     history:
-      "Few countries can say that their revolution began with a song request. Late on 24 April 1974 a Lisbon station played E depois do adeus, and after midnight Renascença played the banned singer José Afonso’s Grândola, vila morena. The two songs told army units to move, and the dictatorship fell the same day.",
+      "Few countries can say that their revolution began with two songs on the radio. At 22:55 on 24 April 1974 a Lisbon station played E depois do adeus, Portugal’s entry at that spring’s Eurovision Song Contest. At 00:20 Rádio Renascença followed with Grândola, vila morena by José Afonso. These were the secret signals for the rebel officers, and the dictatorship fell the same day.",
     sound:
-      "Fado was made for the hour after midnight, with one voice, a pear-shaped guitar and closed eyes. Amália Rodrigues is its saint, Mariza and Ana Moura its present. The male choirs of the Alentejo walk slowly while they sing. From Lisbon’s suburbs comes batida, club music with Angolan roots.",
+      "Fado, with one voice and the pear-shaped Portuguese guitar, has been on UNESCO’s list since 2011. Amália Rodrigues was its queen, and Mariza and Ana Moura carry it on. The choirs of the Alentejo sing their cante without any instruments, and UNESCO added them three years later.",
   },
   SM: {
     broadcaster: "San Marino RTV",
-    languages: ["Italian", "Romagnol"],
+    languages: ["Italian"],
     today:
-      "The oldest republic in the world, population thirty-four thousand, has a public broadcaster that is half owned by Italy’s Rai. Radio San Marino mixes Italian pop with local council news, football that ends in heavy defeats, and motorcycle racing at nearby Misano. Italian stations from the coast do the rest.",
+      "About thirty-four thousand people live in what calls itself the oldest republic in the world. Its public broadcaster belongs half to the state and half to Italy’s Rai, and has two radio stations: Radio San Marino for news and pop, and Radio San Marino Classic.",
     history:
-      "Agreements with Italy after the war kept San Marino from having its own broadcaster, in return for money. A treaty changed that at the end of the 1980s, and radio began in the early 1990s, a little before television.",
+      "In an agreement of 1953 San Marino gave up the right to a broadcasting station of its own. In return Italy was to rebuild the railroad from Rimini, which never happened. An exchange of letters in October 1987 ended the ban. The broadcaster was founded in August 1991, tests began on 27 December 1992, and on 28 February 1993 the radio started its full program, a year before television.",
     sound:
-      "Liscio, the ballroom waltz, polka and mazurka of Romagna, is the regional passion, and Secondo Casadei’s Romagna mia its anthem. Crossbowmen and drummers in medieval dress appear on 3 September, the national day. Each spring the republic surprises Eurovision with somebody nobody expected.",
+      "Liscio, the waltzes, polkas and mazurkas that came up in Romagna in the nineteenth century, is the dance music of the region, and Secondo Casadei’s Romagna mia of 1954 is its best-known song. San Marino’s crossbowmen have been showing their skill since 1295. At the Eurovision Song Contest Valentina Monetta sang for the republic three years in a row, which no singer had done since the 1960s.",
   },
   RS: {
     broadcaster: "RTS (Radio Beograd)",
     languages: ["Serbian", "Hungarian", "Slovak", "Romanian", "Rusyn"],
     today:
-      "Radio Belgrade’s three programs keep up a tradition of serious talk, drama and classical music. The public service of Vojvodina, in Novi Sad, broadcasts in more than a dozen languages. Private stations go for domestic pop and folk, and morning shows with sharp political humor have large followings.",
+      "Radio Belgrade has three numbered programs with news, music, drama and broadcasts from the theaters, and a younger, city-minded one called 202. The public service of Vojvodina, in Novi Sad, broadcasts in ten languages, among them Hungarian, Slovak, Romanian and Rusyn.",
     history:
-      "Regular programs started in March 1929. In 1941 soldiers running the occupied station picked an unsuccessful record from a pile and played it every night, and so Lili Marleen became famous on both sides of the front. In the 1990s, student station B92 was shut down several times and escaped onto the internet in December 1996.",
+      "Regular programs started on 24 March 1929. In 1941 the German soldiers who ran the occupied station came across Lili Marleen in a pile of old records. It had sold about 700 copies. Played night after night, it became famous on both sides of the front. In December 1996 the government switched off the transmitter of B92, an independent station founded in 1989, which went on broadcasting over the internet with the help of a Dutch provider and was back on the air within days.",
     sound:
-      "Every August, brass bands with Romani roots battle it out in the village of Guča, at a tempo that empties glasses. Starogradska is polite city music from a hundred years ago, turbo-folk its loud grandchild. Belgrade’s new wave of 1981 is remembered as fondly as a football title.",
+      "At the beginning of August brass bands compete in the small town of Guča, and hundreds of thousands come to listen. Starogradska is the polite old music of the towns. Turbo-folk, a mixture of techno and folk that rose in the 1990s, owes its name to a joke by the Montenegrin singer Rambo Amadeus. From Belgrade’s new wave one record has remained above all, the compilation Paket aranžman of 1981.",
   },
   SI: {
     broadcaster: "RTV Slovenija",
     languages: ["Slovene", "Italian", "Hungarian"],
     today:
-      "Prvi for talk and folk music, Val 202 for the news with better songs, Ars for culture: public radio covers the ground well. In Koper there is a station in Italian, near Hungary one in Hungarian. Radio Študent in Ljubljana, on air since 1969, is among the oldest student stations in Europe and still argues with everyone.",
+      "Public radio has three national programs and four regional ones. The center in Koper, on the coast, also serves the Italian minority, the one in Maribor the Hungarian. Radio Študent in Ljubljana, on the air since 9 May 1969, is among the oldest student stations in Europe and still argues with everyone.",
     history:
-      "Radio Ljubljana opened in October 1928 and used the call of a cuckoo to fill its pauses. Under the Italian occupation the resistance ran a secret station called Kričač, the Shouter, which moved from flat to flat in the winter of 1941 and could be received by almost any set in the city.",
+      "Radio Ljubljana was officially opened on 28 October 1928. Its chief engineer, Marij Osana, chose the call of a cuckoo to fill the pauses, and to many people in Europe it was “the station with the cuckoo”. Under the Italian occupation the resistance ran a secret station called Kričač, the Screamer. From November 1941 to April 1942 it broadcast from 23 different places in the city, and in the end the occupiers banned all aerials.",
     sound:
-      "Slavko and Vilko Avsenik invented the Oberkrain sound in the 1950s, and their polka Na Golici is played by brass bands all over the Alps. At the other end stands Laibach, in uniform and dead serious, or perhaps not. Istrian fiddles and choirs in every village fill the space between.",
+      "The brothers Slavko and Vilko Avsenik founded their ensemble in 1953 and with it a new kind of folk music, the Oberkrainer sound. Their polka Na Golici is considered the most played instrumental tune in the world. At the other end stands Laibach, formed in the mining town of Trbovlje in 1980, a band that plays with the signs of totalitarian power and ran into bans because of it.",
   },
   ES: {
     broadcaster: "RNE (Radio Nacional de España)",
-    languages: ["Spanish", "Catalan", "Galician", "Basque", "Valencian"],
+    languages: ["Spanish", "Catalan", "Galician", "Basque"],
     today:
-      "Spaniards like their radio live and long. SER, COPE and Onda Cero run six-hour morning shows, and football discussion goes on past midnight. Public RNE has Radio Clásica and Radio 3, a haven for new music, and Catalonia, the Basque Country, Galicia and Andalusia have public stations of their own.",
+      "SER has the most listeners, ahead of COPE and Onda Cero, and all three live from news, talk and sport. Public RNE has Radio Clásica, Radio 3 for pop, rock, folk and world music, the news channel Radio 5 and Radio 4 in Catalan. In Catalonia itself, Catalunya Ràdio and RAC 1 are the big names.",
     history:
-      "Radio Barcelona received the first license in 1924. On 23 February 1981, when officers stormed parliament, a radio microphone was left open, and the country followed the failed coup on small sets through what is called the night of the transistors. In the blackout of April 2025 the same battery radios came out again.",
+      "Radio Barcelona received the first license and went on the air on 14 November 1924. On 23 February 1981, when armed Civil Guards stormed parliament, the microphones of Cadena SER in the chamber stayed open, and the country followed the failed coup by radio. The hours that followed are remembered as the night of the transistors. When the power failed all over mainland Spain on 28 April 2025, portable radios and batteries quickly sold out.",
     sound:
-      "Flamenco is several musics in one: ask for soleá at night and bulerías at a party. The Basque country has the trikitixa accordion, Galicia bagpipes, Catalonia its own rumba. On 22 December schoolchildren sing the winning numbers of the Christmas lottery for hours, and the whole of Spain listens.",
+      "Flamenco is many musics in one: there are more than fifty styles, called palos, from the gravity of cante jondo to light songs for a party. The Basque Country has the trikitixa, a small accordion, and Catalonia a rumba of its own, which came out of Barcelona’s Romani community in the 1950s and 1960s. On the morning of 22 December schoolchildren sing the winning numbers of the Christmas lottery.",
   },
   VA: {
     broadcaster: "Vatican Radio",
     languages: ["Italian", "Latin", "English", "Spanish", "French", "Portuguese"],
     today:
-      "The smallest state has one of the most international stations, with programs and news in several dozen languages. Vatican Radio carries papal audiences and Masses, bulletins about the Church around the world and a good deal of sacred music. For Rome it adds a local mixture of news and traffic.",
+      "The smallest state in the world has one of the most international stations, with programs in more than forty languages. Vatican Radio carries papal audiences and Masses, news of the Church around the world and sacred music. For its 95th birthday, on 12 February 2026, it gave itself a new jingle.",
     history:
-      "Marconi himself built it, and Pius XI spoke the first words, in Latin, on 12 February 1931. During and after the Second World War the station read out more than a million messages about missing soldiers and refugees. Jesuits ran it for most of its history.",
+      "Marconi himself set the station up, and Pius XI opened it on 12 February 1931 with a message “to every creature”. The Jesuits were put in charge. During and after the Second World War, from 1940 to 1946, it read out more than 1.2 million messages in the search for missing soldiers, prisoners and civilians, on some days for twelve hours and more.",
     sound:
-      "Gregorian chant is the house style, with polyphony from the Sistine Chapel Choir. The big moments are Midnight Mass on 24 December and the blessing Urbi et Orbi at noon the next day, heard live on stations across the planet. The bells of Saint Peter’s need no presenter.",
+      "Gregorian chant and the polyphony of Palestrina are at home here, sung by the Sistine Chapel Choir, one of the oldest choirs there are. The great moment of the year comes at noon on Christmas Day, when the pope’s blessing Urbi et Orbi goes out to the whole world, as it does again at Easter. The midnight Mass before it has for years begun well before midnight.",
   },
   BY: {
     broadcaster: "Belteleradio",
     languages: ["Russian", "Belarusian"],
     today:
-      "The state owns the national stations and watches the others. Most speech is in Russian, and Kultura is where to hear Belarusian. After the protests of 2020 independent journalists were jailed or fled, and European Radio for Belarus and Radio Racyja now work from Poland, where listening has been declared extremist at home.",
+      "The state runs nearly two thirds of all stations. Its first national channel broadcasts in Belarusian and Russian. After the protests of 2020 independent media were blocked or declared “extremist”, and independent radio now comes from Poland: European Radio for Belarus from Warsaw and Radio Racyja from Białystok, which was put on the list in January 2024.",
     history:
-      "Minsk went on air on 15 November 1925. In the short thaw of the mid-1990s Radio 101.2 broadcast rock and news in Belarusian from a transmitter that the government switched off in September 1996, for technical reasons, as it said.",
+      "Minsk went on the air on 15 November 1925. In July 1995 a young team started Radio 101.2, a station in Belarusian that soon had a large audience. On 1 September 1996 it lost its transmitter, allegedly because it disturbed the government’s own radio traffic, and the frequency later went to a station loyal to the state.",
     sound:
-      "By law three quarters of all music must come from Belarusian artists. Pesniary set old village songs to rock in the 1970s and toured the United States. The hammered dulcimer called tsymbaly is the folk emblem. Bands such as N.R.M. have spent much of their career on lists of the forbidden.",
+      "Since 2005 three quarters of the music on the radio must be Belarusian. Pesniary, founded in 1969, set folk songs to rock and in 1976 became one of the first Soviet bands to tour the United States. N.R.M., considered the country’s most popular rock band, sings in Belarusian and was banned from performing between 2006 and 2009.",
   },
   BG: {
     broadcaster: "BNR (Bulgarian National Radio)",
     languages: ["Bulgarian", "Turkish"],
     today:
-      "BNR has a news channel called Horizont, a cultural one named after the poet Hristo Botev, and studios in the larger towns. Darik is the private station for news and football, BG Radio plays only Bulgarian music, and there are plenty of others for hits, rock and chalga. A daily program in Turkish serves the largest minority.",
+      "BNR has two national channels, Horizont and Hristo Botev, which is named after a poet and revolutionary, and nine regional ones. Radio Bulgaria works in eleven languages, among them Turkish. Darik, on the air since January 1993, is the biggest private station and specializes in news and comment.",
     history:
-      "Amateurs founded the station in Sofia in 1930, and a decree of Tsar Boris III made it state property in January 1935. FM+ became the first private station in 1992. In early 2001 journalists at BNR went on strike for weeks against a politically chosen director, and he had to go.",
+      "Engineers and intellectuals founded Rodno Radio, “homeland radio”, in Sofia on 30 March 1930, and on 25 January 1935 a decree of Tsar Boris III put broadcasting into the hands of the state. It stayed there until 1989. In February 2001 the journalists of BNR rose against a new director who was close to the ruling party. Well-known presenters were dismissed, the protest went on for months, and a court finally declared the appointment illegal.",
     sound:
-      "The women’s choir of the state radio, better known abroad as Le Mystère des Voix Bulgares, sings with open throats in chords that seem impossible. Valya Balkanska’s Rhodope song has been traveling through space on the Voyager probes since 1977. Wedding bands play in eleven beats at a gallop.",
+      "The women’s choir of the state radio, founded in 1952 and known abroad as Le Mystère des Voix Bulgares, sings with open throats in chords that seem impossible. It won a Grammy in 1990. A song by Valya Balkanska has been traveling through space on the Voyager probes since 1977. Ivo Papazov’s wedding band mixes folk dances with jazz, and chalga blends pop with Greek, Serbian, Turkish and Romani music.",
   },
   CZ: {
     broadcaster: "Český rozhlas (Czech Radio)",
-    languages: ["Czech", "Slovak", "Romani", "German"],
+    languages: ["Czech", "Slovak", "Polish", "Romani", "German"],
     today:
-      "Czech Radio is a public broadcaster of the thorough kind: Radiožurnál for news, Dvojka for stories, Vltava for culture, Plus for analysis, Wave for the young, and digital stations for jazz and classical music. Impuls, Evropa 2 and Frekvence 1 are the commercial leaders. Radio plays still attract a big audience on Sunday evenings.",
+      "Czech Radio is a public broadcaster of the thorough kind: Radiožurnál for news, Vltava for culture, Radio Wave for the young and D-dur for classical music, to name only four. In 2026 Radiožurnál had the largest daily audience, followed by the private stations Evropa 2 and Impuls. The program O Roma vakeren is made for the Romani minority, and there is news in Polish and a magazine for the German minority.",
     history:
-      "On 18 May 1923 regular broadcasts began from a scout tent on an airfield outside Prague, second in Europe only to Britain. The building on Vinohradská Street has been fought over twice: in May 1945, when its call for help started the Prague uprising, and in August 1968 against Soviet tanks.",
+      "On 18 May 1923 regular broadcasts began from a scout tent at Kbely on the edge of Prague. The building at Vinohradská 12, the radio’s home since 1933, has been fought over twice: in May 1945, when its call set off the Prague uprising, and in August 1968, when Soviet troops took it and the announcers carried on from other places.",
     sound:
-      "Czechs say that every one of them is a musician. Brass bands play polkas in Bohemia, and cimbalom groups with fiddles rule in Moravia, where Janáček took notes. Karel Gott sang for everyone, and the Plastic People of the Universe, jailed in 1976, for the few. On Christmas Eve it must be Ryba’s Czech Mass.",
+      "In Moravia bands with violins, clarinet, double bass and cimbalom rule, and the region’s music inspired Leoš Janáček. Karel Gott, “the Golden Voice of Prague”, sang for millions, and the Plastic People of the Universe, put on trial in 1976, for the few. At Christmas it must be Jakub Jan Ryba’s Czech Mass of 1796, which begins with the words “Hej mistře”.",
   },
   HU: {
     broadcaster: "Magyar Rádió (Kossuth, Petőfi, Bartók)",
-    languages: ["Hungarian", "Romani", "German", "Croatian"],
+    languages: ["Hungarian", "Romani", "Croatian", "Slovak"],
     today:
-      "The state channels are named after national heroes: Kossuth for news, Petőfi for pop, Bartók for classical music. Every day at noon Kossuth broadcasts church bells from somewhere in the country. Rádió 1 and Retro lead commercially, and Klubrádió, critical of the government, has been online only since it lost its frequency in 2021.",
+      "The public channels bear great names: Kossuth, a statesman, for news and talk, Petőfi, a poet, for pop, and Bartók, the composer, for classical music. A fourth channel broadcasts in the languages of the national minorities. After the change of government in 2026 the news service was suspended in July, and on 24 August a renewed Kossuth returned. Klubrádió, which lost its frequency in 2021, is still on the internet.",
     history:
-      "Budapest had a newspaper by telephone, Telefon Hírmondó, as early as 1893, with news, concerts and lessons delivered through a receiver in the home. Radio followed on 1 December 1925. The first shots of the revolution of 1956 were fired outside the radio building on 23 October, when students demanded that their points be read out.",
+      "Budapest had a newspaper by telephone, Telefon Hírmondó, as early as 15 February 1893. Subscribers heard news and entertainment through a receiver at home. Radio followed on 1 December 1925. On 23 October 1956 a delegation of students went into the radio building to have their demands broadcast, and when shots were fired at the crowd outside, the demonstration turned into a revolution.",
     sound:
-      "Bartók and Kodály walked from village to village with a phonograph, and their finds are the basis of the dance-house movement, now recognized by UNESCO. Muzsikás and Márta Sebestyén made it famous. There are also Romani restaurant orchestras, progressive rock from Omega, and, at New Year, operetta.",
+      "Béla Bartók and Zoltán Kodály collected the folk songs of the villages. Since the early 1970s the dance-house movement has carried them on, and Muzsikás and the singer Márta Sebestyén brought them to the whole world with a song in the film The English Patient. Omega, formed in 1962, has been called the most successful band in the country’s history.",
   },
   MD: {
     broadcaster: "Teleradio-Moldova (Radio Moldova)",
-    languages: ["Romanian", "Russian", "Gagauz", "Ukrainian"],
+    languages: ["Romanian", "Russian", "Gagauz"],
     today:
-      "Radio Moldova is the public station, and a youth channel and private ones such as Vocea Basarabiei, Kiss FM and Noroc surround it. In Gagauzia a regional broadcaster uses Gagauz, a Turkic language, and Russian. Transnistria, across the river, has a separate world of stations that looks to Moscow.",
+      "Radio Moldova is the public station, surrounded by private ones such as Vocea Basarabiei, Noroc, Kiss FM and Hit FM. Gagauzia, in the south, has three official languages, Romanian, Gagauz and Russian, and a broadcaster of its own that works mostly in Russian. In July 2025 the public service answered with Radio Moldova Comrat, half in Gagauz and Russian. Transnistria, across the river, has its own Radio PMR.",
     history:
-      "A station for the province opened in Chișinău in October 1939, when it was part of Romania, and was gone within a year when Soviet troops arrived. The present broadcaster grew out of the Soviet one. In 2002 its journalists went on strike against censorship.",
+      "There were two beginnings. On 30 October 1930 a Soviet station in Tiraspol started to broadcast in Romanian, with propaganda meant for the other bank of the Dniester. On 8 October 1939 Radio Basarabia answered from Chișinău, which was then part of Romania. In February 2002 more than three hundred employees of the state broadcaster signed a protest against censorship and went on strike, and parliament passed a law to turn it into a public one.",
     sound:
-      "Lăutari, professional village musicians, play hora and sârba with violin, cobza and accordion. The men’s groups that sing colinde from house to house at Christmas are on UNESCO’s list together with those of Romania. O-Zone gave the world Dragostea din tei in 2003, and Zdob și Zdub mix bagpipes with punk.",
+      "Lăutari are the professional musicians, many of them Romani, and their name comes from the lute. Before Christmas young men go from house to house with colinde, a custom that UNESCO listed in 2013 for Moldova and Romania together. O-Zone gave the world Dragostea din tei in 2003. Zdob și Zdub, named after the sound of a drum, mix folk with punk.",
   },
   PL: {
     broadcaster: "Polskie Radio",
     languages: ["Polish", "Kashubian", "Belarusian", "Ukrainian"],
     today:
-      "RMF FM and Radio ZET, both founded in 1990, lead the market. Public Polskie Radio has news on Jedynka, culture on Dwójka and a famous music channel, Trójka. When a chart was manipulated there in 2020, presenters walked out and listeners paid for two new online stations, Nowy Świat and 357.",
+      "RMF FM has the largest audience and Radio ZET comes second. Both were founded in 1990. Public Polish Radio has Jedynka, Dwójka and Trójka, simply the one, the two and the three. When a chart at Trójka was withdrawn in May 2020 because a song critical of the ruling party’s leader had won, many presenters left, and listeners paid for two new stations, Nowy Świat and 357. Radio Białystok and Radio Gdańsk also have programs in Belarusian, Ukrainian and Kashubian.",
     history:
-      "Warsaw began regular broadcasts on 18 April 1926. On 23 September 1939 Władysław Szpilman was playing Chopin live when German shelling cut the station off. He opened its first program after the war, and the film The Pianist tells the years between. Since 1927, the trumpet call from Saint Mary’s Church in Kraków has been broadcast at noon.",
+      "Warsaw began regular broadcasts on 18 April 1926. On 23 September 1939 Władysław Szpilman was playing Chopin live when German fire on the studio cut him off. In 1945 he returned and opened the first program after the war with the same nocturne. Roman Polanski’s film The Pianist tells his story. Since 1927 the trumpet call from Saint Mary’s Church in Kraków has been broadcast live at noon.",
     sound:
-      "Chopin is never far away, least of all during the competition held every five years. Jazz was almost a resistance movement, from Krzysztof Komeda to Tomasz Stańko. Highlanders in the Tatra sing in a raw, sharpened scale. Disco polo, officially despised, is what weddings really sound like.",
+      "Chopin is never far away, least of all during the piano competition that takes place in Warsaw every five years. Krzysztof Komeda’s Astigmatic is often counted among the most important jazz albums of Europe, and the trumpeter Tomasz Stańko followed with free jazz. Disco polo grew out of the music of wedding bands, and a parody recorded in 1991 only made it more popular.",
   },
   RO: {
     broadcaster: "Radio România",
-    languages: ["Romanian", "Hungarian", "German"],
+    languages: ["Romanian", "Hungarian"],
     today:
-      "The public broadcaster has Actualități for news, Cultural, Muzical, and Antena Satelor, village antenna, for people who live on the land. Kiss FM, Europa FM and Digi FM are the large private stations, and Bucharest has a good rock station. In Transylvania, regional studios in Cluj and Târgu Mureș also broadcast in Hungarian.",
+      "The public broadcaster has Actualități for news, Cultural, Muzical and Antena Satelor, “village antenna”, for rural affairs and folk music. Kiss FM and Radio ZU have the biggest audiences among the private stations, and Europa FM covers the whole country too. Of the regional studios, those in Cluj and Târgu Mureș also broadcast in Hungarian.",
     history:
-      "Regular programs began on 1 November 1928. Under Ceaușescu people listened to Radio Free Europe in the kitchen with the volume down. Its rock presenter Cornel Chiriac was a hero of the young. Since the revolution of December 1989 private radio has spread to every town.",
+      "Regular programs began on 1 November 1928 at five in the afternoon. From July 1967 Metronom, presented by Cornel Chiriac, was the most popular music show of its day, until it was banned in 1969. Chiriac went abroad and continued it on Radio Free Europe, a station Nicolae Ceaușescu feared so much that its Romanian journalists were physically attacked. The first private stations appeared in 1990.",
     sound:
-      "The doina is a free, wandering lament, and Maria Tănase sang it best. Lăutari bands such as Taraf de Haïdouks play faster than seems possible. Manele, half Romani and half Oriental, divide the nation into those who dance and those who complain. In December, colinde are sung on every channel.",
+      "The doina is free in rhythm, richly ornamented and usually melancholy, and has been on UNESCO’s list since 2009. Maria Tănase means to Romania what Édith Piaf means to France. Taraf de Haïdouks, from the village of Clejani, made the music of the lăutari famous abroad. Manele set Turkish, Greek and Arabic elements to electronic beats. In December groups go from house to house singing colinde.",
   },
   RU: {
     broadcaster: "VGTRK (Radio Rossii, Vesti FM, Mayak)",
-    languages: ["Russian", "Tatar", "Bashkir", "Chechen", "Chuvash"],
+    languages: ["Russian", "Tatar", "Chuvash", "Buryat"],
     today:
-      "State-controlled networks provide the news, and commercial ones such as Russkoye Radio, Avtoradio and Radio Shanson the songs. Independent journalism has been driven off the air: Echo of Moscow, the best-known voice of debate, was closed in March 2022. In the republics, stations broadcast in Tatar, Bashkir and other languages.",
+      "State networks such as Radio Rossii, Mayak and Vesti FM supply the news, and Russkoye Radio plays almost only songs in Russian. Echo of Moscow, where all points of view had been heard since 1990, was taken off the air on 1 March 2022, a few days after the invasion of Ukraine, and later resumed online from Berlin. In the republics there are stations in Tatar, Chuvash and Buryat.",
     history:
-      "Alexander Popov demonstrated his receiver on 7 May 1895, still celebrated as Radio Day. In the Soviet Union a wired loudspeaker hung in every kitchen. During the siege of Leningrad it ticked like a metronome between broadcasts, so that people knew the city was alive, and in August 1942 it carried Shostakovich’s Seventh Symphony.",
+      "Alexander Popov demonstrated his receiver on 7 May 1895, and the date is still celebrated as Radio Day. During the siege of Leningrad a metronome ticked on the city’s radio when nothing else was on. A slow beat meant quiet, a fast one danger. On 9 August 1942 the surviving musicians of the radio orchestra, with help from the army, played Shostakovich’s Seventh Symphony, and loudspeakers carried it through the city and to the German lines.",
     sound:
-      "Mayak’s call sign is a phrase from the song Moscow Nights. Bards such as Vysotsky and Okudzhava sang the things that could not be printed, and Viktor Tsoi’s Kino is the band every generation returns to. Look beyond Moscow for Tuvan throat singing, Tatar accordion tunes and choirs from the Kuban.",
+      "Every half hour Mayak plays its signal, a phrase from the song Moscow Nights. Vladimir Vysotsky and Bulat Okudzhava were largely ignored by the official media, and tape copies of their songs spread through the whole Soviet Union. Viktor Tsoi’s band Kino broke up after his death in a car accident in 1990. In Tuva a single throat produces a low hum and a melody at the same time.",
   },
   SK: {
     broadcaster: "STVR (Slovenský rozhlas)",
     languages: ["Slovak", "Hungarian", "Rusyn", "Romani", "Ukrainian"],
     today:
-      "Slovak Radio works from an upside-down pyramid in Bratislava. Rádio Slovensko has news, Regina local programs, Devín culture and FM new music, and Patria broadcasts in Hungarian and other minority languages. In July 2024 parliament replaced the public broadcaster RTVS with STVR in the face of protests. Expres and Fun Radio lead commercially.",
+      "Slovak Radio works in an upside-down pyramid in Bratislava, eighty meters high. Rádio Slovensko has the news, Regina the regions, Devín culture and FM new music, while Patria broadcasts mainly in Hungarian, with programs in Rusyn, Ukrainian and Romani. On 1 July 2024 the public broadcaster RTVS was replaced with a new one, STVR, in spite of protests. Expres and Fun Rádio lead on the private side.",
     history:
-      "Bratislava has had radio since 1926. In the last days of August 1944 a station in Banská Bystrica called the nation to rise against the Nazis, and went on broadcasting from forests and trucks for as long as the uprising lasted. Private radio began in 1990 with Fun Radio.",
+      "The first program went out on 3 August 1926, and at first there were only two a week. On 30 August 1944, at eleven in the morning, Free Slovak Radio in Banská Bystrica went on the air as the voice of the uprising against the Nazis. It announced itself for the last time on 27 October, from a hotel in the mountains at Donovaly. In June 1990 Fun Rádio became the first private station.",
     sound:
-      "The fujara is a shepherd’s flute as tall as a man, and it sounds like wind thinking aloud. UNESCO has listed it, together with the string bands of Terchová and the multipart singing of Horehronie. Elán and Richard Müller supplied the pop songs for several generations.",
+      "The fujara is a shepherd’s flute, up to two meters long and rich in overtones. The string bands of Terchová have been on UNESCO’s list since 2013. Elán, a band formed by four classmates in 1968, was among the most popular in Czechoslovakia in the 1980s, and Richard Müller has been one of the most successful singers on both sides of the Czech border.",
   },
   UA: {
     broadcaster: "Suspilne (Ukrainian Radio)",
-    languages: ["Ukrainian", "Crimean Tatar", "Hungarian", "Romanian"],
+    languages: ["Ukrainian", "Crimean Tatar"],
     today:
-      "Since the full-scale Russian invasion of February 2022 a battery radio has been part of the emergency kit in Ukrainian homes. Public Ukrainian Radio stayed on air as transmitters were bombed, and carries news, air-raid warnings and culture on several channels. Kiss FM, Hit FM and Radio NV are among the private stations, and Crimean Tatars run Radio Hayat.",
+      "Since the full-scale Russian invasion of February 2022 a battery radio has been among the things that officials advise people to keep for a power failure. Public Ukrainian Radio is the most popular station for news and talk, and Promin and Kultura are its sister channels. Every morning at nine the country falls silent for a minute. Hit FM is one of the large private networks, and Radio Hayat was founded by Crimean Tatar journalists in exile.",
     history:
-      "The first official broadcast came from Kharkiv, then the capital, on 16 November 1924. Every autumn since 2000, on the day of Ukrainian writing, a guest has read out a text on the radio and hundreds of thousands of people write it down, a national dictation taken for pleasure.",
+      "The first broadcast came from Kharkiv, then the capital, on 16 November 1924, and the date is still the day of everyone who works in radio and television. Since 2000 Ukrainian Radio has held a national dictation every autumn, on the day of Ukrainian writing and language. A text is read out on the air, and people in many countries write it down, not to be marked but to do something together.",
     sound:
-      "The melody known abroad as Carol of the Bells is Shchedryk, arranged by Mykola Leontovych from an old New Year chant. The bandura, a zither with dozens of strings, accompanied epic singers. DakhaBrakha turn village songs into something new, and Okean Elzy fill stadiums. Quotas give songs in Ukrainian a fixed share of the air.",
+      "The melody known abroad as Carol of the Bells is Shchedryk, a New Year song set by Mykola Leontovych and first performed in Kyiv in December 1916. Kobzars, often blind, once sang epics to the kobza and the bandura, and almost all of them perished in the purges of the 1930s. Okean Elzy, from Lviv, are among the best-loved rock bands, and DakhaBrakha turn village songs into what they call “ethno-chaos”. Since 2022 forty percent of the songs on the radio must be in Ukrainian.",
   },
 };

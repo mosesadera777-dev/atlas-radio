@@ -3,172 +3,172 @@ import type { StoryBook } from "./types";
 export const oceania: StoryBook = {
   AU: {
     broadcaster: "ABC and SBS",
-    languages: ["English", "Mandarin", "Arabic", "Warlpiri", "Yolŋu Matha"],
+    languages: ["English", "Arabic", "Greek", "Mandarin", "Warlpiri"],
     today:
-      "The ABC covers everything from Radio National to local stations that become the most important voice in the country when bushfires come. SBS broadcasts in more than sixty languages. Commercial networks such as KIIS, Nova and the talk stations 2GB and 3AW fight city by city, and hundreds of community stations keep up a strong volunteer tradition.",
+      "The ABC reaches from Radio National to more than fifty local stations, which carry emergency information when bushfires come. SBS broadcasts in more than sixty languages. Commercial networks such as KIIS and Nova compete with the talk stations 2GB in Sydney and 3AW in Melbourne, and over 450 community stations live on the work of some 18,000 volunteers.",
     history:
-      "Sydney’s 2SB opened in November 1923, and the ABC followed on 1 July 1932. The Country Hour, begun in December 1945, is one of the longest-running radio programs in the world. In 1980 a small station in Alice Springs, CAAMA, became the first to be run by Aboriginal people.",
+      "Sydney’s 2SB opened on 23 November 1923, and the ABC followed on 1 July 1932. The Country Hour, first heard on 3 December 1945, is the longest-running radio program in the country. In June 1975 two small stations in Sydney and Melbourne began to explain the new health insurance to immigrants in their own languages, starting with Greek, and SBS grew out of them. In Alice Springs CAAMA, founded in 1980, received the first license for an Aboriginal broadcaster.",
     sound:
-      "Every January the youth station triple j counts down the Hottest 100, and backyards stop to listen. Its appetite for unsigned bands has shaped Australian rock. For other sides of the country try Slim Dusty’s bush ballads, Gurrumul’s songs in Yolŋu languages and Paul Kelly’s stories.",
+      "Every January listeners stop to hear the Hottest 100 on triple j, a countdown for which they have cast more than three million votes in some years. For other sides of the country try the bush ballads of Slim Dusty, the songs Gurrumul sang in Yolŋu languages, or Paul Kelly, who wrote Treaty together with members of Yothu Yindi.",
   },
   FJ: {
     broadcaster: "FBC (Fijian Broadcasting Corporation)",
-    languages: ["Fijian", "Fiji Hindi", "English", "Rotuman"],
+    languages: ["Fijian", "Fiji Hindi", "English"],
     today:
-      "Two companies, public FBC and private Communications Fiji, each run a set of stations in three languages: Radio Fiji One and Viti FM in Fijian, Radio Fiji Two, Mirchi and Navtarang in Hindi, Gold and FM96 in English. Many Fijians listen across the lines. Cyclone season gives the whole dial one subject.",
+      "Two companies, public FBC and private Communications Fiji, each run a set of stations in three languages. Radio Fiji One, Bula FM and Viti FM speak Fijian. Radio Fiji Two, Mirchi FM, Navtarang and Radio Sargam speak Hindi, and Gold FM, 2Day FM, FM96 and Legend FM use English. On the outer islands radio is a key source of information.",
     history:
-      "Station ZJV opened in Suva in 1935 with programs mainly in English. Programs in Fijian and Hindi grew during the war. FM96 brought commercial radio in 1985, and two years later, during the first of several coups, stations discovered how quickly soldiers can arrive.",
+      "Station ZJV opened in Suva in 1935, and the public broadcasting commission sent its first program on 1 July 1954. FM96 brought private radio on 5 July 1985. Less than two years later, on 14 May 1987, soldiers walked into parliament at about ten in the morning. It was Radio Fiji that told the country, an hour later, that the military had taken over.",
     sound:
-      "Sigidrigi is the sound of an evening around the kava bowl: guitars, ukuleles and high, sweet harmony. The meke tells legends in dance. Hindi programs favor film songs, bhajans and qawwali, a memory of the indentured laborers who came from 1879. Rugby sevens commentary unites everybody.",
+      "Sigidrigi takes its name from the English words “sing” and “drink”: songs in three or four parts with guitar and ukulele, made for long evenings around the kava bowl. In the meke, legends are danced, and each district has its own. Laisa Vulakoro made vude popular, a mixture of disco, country and island rhythm. If a rugby sevens tournament is on, listen in. The men’s team won Olympic gold in 2016 and again in Tokyo.",
   },
   PF: {
     broadcaster: "Polynésie La 1ère",
-    languages: ["French", "Tahitian", "Marquesan", "Tuamotuan"],
+    languages: ["French", "Tahitian"],
     today:
-      "The five archipelagos are spread over an area as large as Europe, so radio is how a remote atoll finds out when the supply ship will arrive. Polynésie La 1ère broadcasts in French and Tahitian. Radio 1 and Tiare FM play the hits, and Te Reo o Tefana, from the town of Faa’a, speaks for independence.",
+      "A hundred and twenty-one islands lie scattered over more than two thousand kilometers of ocean, and some seventy-five of them are inhabited. Polynésie La 1ère speaks to all of them in French and Tahitian. Radio 1 is private, launched its sister station Tiare FM in 1992 and covers Tahiti, Moorea and the Leeward Islands. Radio Tefana, from the town of Faa’a, speaks for independence.",
     history:
-      "Amateurs of a radio club were on air in Papeete in the 1930s, and an official station followed in 1949. For islanders without telephone, the hour of personal messages was the high point of the day: births, deaths, and money sent with the captain.",
+      "Radio Tahiti, the first station, opened in 1949 with three hours a day. It called itself the voice of the islands and had a program for personal messages under the same name. Radio Tefana was founded in August 1984 by Oscar Temaru, the mayor of Faa’a, to inform people after a cyclone. It went on to talk about independence and about the nuclear tests, which France continued at Moruroa until 1996.",
     sound:
-      "Himene, hymns that missionaries introduced and Tahitians turned into dense, booming polyphony, are heard on Sundays. The ’ōte’a is driven by slit drums at a furious speed, above all during the Heiva festival in July. Bobby Holcomb and Gabilou sang the islands’ modern classics, with a ukulele never far off.",
+      "Himene comes from the word hymn, and missionaries did bring the idea, but the dense choral singing that became of it is Tahitian. The ’ōte’a needs no voices at all, only slit drums at high speed and dancers who can keep up. The time for songs and dances like these is the Heiva festival in July. Bobby Holcomb, who was born in Honolulu and settled on Huahine, gave the islands modern classics such as Orio.",
   },
   GU: {
     broadcaster: "KPRG (public radio) and KUAM",
-    languages: ["English", "CHamoru", "Tagalog"],
+    languages: ["English", "Chamorro"],
     today:
-      "American radio in the western Pacific: call signs with a K, Top 40, country and talk, plus programs in CHamoru and Tagalog. KPRG brings NPR and the BBC, and KUAM is the oldest commercial name. When a typhoon such as Mawar in May 2023 approaches, normal programs stop and the civil defense briefings start.",
+      "This is American radio in the western Pacific, with call signs that begin with K. KPRG, on the campus of the University of Guam, brings NPR and the BBC, KUAM has adult contemporary on Breeze 93.9 and songs in Chamorro on its internet station Isla 63, and Megamixx 101.9 is made for Filipino listeners. When Typhoon Mawar, the strongest in two decades, struck in May 2023, several FM stations fell silent, but the AM stations stayed on the air.",
     history:
-      "After the war, the first stations served American troops. KUAM opened in 1954. Because it lies on American soil but close to Asia, the island also became a base for religious shortwave: Trans World Radio and Adventist World Radio beam programs to China, Korea and India.",
+      "KUAM opened on 14 March 1954 as the first commercial station, and the armed forces closed theirs when it did. The island’s first FM station followed on 1 September 1966, from the same house. American soil this close to Asia also attracted religious broadcasters: Trans World Radio has a site here, and Adventist World Radio has been sending programs to Asia by shortwave since 1987.",
     sound:
-      "In kantan chamorrita, singers answer one another with improvised verses, teasing or courting. Johnny Sablan made the first records in CHamoru in the late 1960s and started a small industry. Island reggae, slow and sunny, is now shared by the whole region.",
+      "In kantan chamorrita, singers answer one another with improvised rhymes, like rappers in a battle. The custom is documented as far back as 1602. Johnny Sablan’s Dalai Nene of 1968 was the first commercial album in Chamorro. Since 2003 Filipino pop has had a station of its own on the island as well.",
   },
   KI: {
     broadcaster: "BPA (Radio Kiribati)",
     languages: ["Gilbertese", "English"],
     today:
-      "Radio Kiribati may have the widest coverage area per listener anywhere: 33 islands and about 130,000 people, scattered on both sides of the equator and of the date line. One public station in Tarawa sends out news, ship movements, church programs, school lessons and warnings of king tides.",
+      "Thirty-three atolls and islands lie on both sides of the equator in 3.5 million square kilometers of ocean, and radio is the only mass medium that reaches all the larger ones. Radio Kiribati broadcasts from Tarawa in Gilbertese and English. Most of the land is barely two meters above the sea, so the highest tides of the year, the king tides, are news.",
     history:
-      "Broadcasting began in the 1950s in what was then the Gilbert and Ellice Islands colony. In 1995 Kiribati bent the date line around its eastern islands so that the whole country would share one working week. That also made it the first to greet each New Year.",
+      "The station began in 1954 as Radio Tarawa, in what was then the colony of the Gilbert and Ellice Islands, and until 1975 it also served the islands that are now Tuvalu. In 1995 Kiribati moved the date line around its eastern islands, so that the whole country could share the same day. That made it the first to greet the third millennium.",
     sound:
-      "Dancers stand almost still, arms out like a frigate bird, while a seated choir gets louder and faster until it stops as if cut off. The songs belong to families and are composed by specialists. Guitars, keyboards and gospel fill the rest of the evening in the maneaba, the meeting house.",
+      "Dancers stretch out their arms and turn their heads in sudden little movements, like the frigate bird on the flag, while a seated chorus sings and the men beat time on a wooden box. The dances tell stories and are meant to show skill and endurance. The place for all this is the maneaba, the meeting house.",
   },
   MH: {
     broadcaster: "V7AB (Radio Marshalls)",
     languages: ["Marshallese", "English"],
     today:
-      "V7AB in Majuro is the government’s station and the only one that reaches the outer atolls, where it announces field trips by ship, clinic visits and the price of copra. A few church and commercial stations keep Majuro company. American forces radio can be heard near the missile range on Kwajalein.",
+      "V7AB in Majuro is the government’s station and the only one meant for the whole country. That is not easy with two dozen scattered atolls and one transmitter on 1098 AM. In 2016 most of the islands could not hear it. The capital also has the commercial Micronesia Heatwave and the religious Eagle Christian Radio, and Radio Australia returned in 2022.",
     history:
-      "The islands belonged to a United Nations trust territory administered by the United States until 1986, and radio developed under American rules. The nuclear tests of 1946 to 1958 at Bikini and Enewetak are never far from the news, because the people who were moved still have not been able to go home.",
+      "After the Second World War the islands were a United Nations trust territory under the United States, which carried out 67 nuclear tests at Bikini and Enewetak between 1946 and 1958. The people of Bikini were moved away in 1946, went hungry on their new atoll and have never been able to return for good. The country became sovereign in 1986, but an American missile range is still in operation on Kwajalein.",
     sound:
-      "The anthem of Bikini, written in exile, is among the saddest songs in the Pacific. Roro are chants that once kept paddlers in time, and jobwa a stick dance said to have been given by spirits. Weekend parties prefer keyboards, ukulele and reggae, and December means weeks of rehearsing Christmas dances for church.",
+      "Bikini has an anthem, written by Lore Kessibuki in 1946, in the year the island was given up, and it is sung when an elder is buried. Roro are chants that once accompanied sailors and women in labor. The beet is a dance with Spanish influences, and the jobwa, a stick dance, is kept for special occasions. A child’s first birthday, the kemem, is celebrated with feasts and song.",
   },
   FM: {
     broadcaster: "State stations in Chuuk, Kosrae, Pohnpei and Yap",
     languages: ["English", "Chuukese", "Pohnpeian", "Kosraean", "Yapese"],
     today:
-      "Four states, four public stations, each in its own language: V6AH in Pohnpei, V6AI in Yap, V6AJ in Kosrae and V6AK in Chuuk. They read out government notices, messages to outer islands and sports results, and play a lot of music in between. Church stations fill the evenings.",
+      "Four states, four public stations: V6AH in Pohnpei, V6AI in Yap, V6AJ in Kosrae and V6AK in Chuuk. They broadcast on AM, in the languages of the islands and in English, and Pohnpei’s can be heard on FM, on YouTube and on cable television as well. Chuuk’s station has been out of order at times. Most of the others belong to churches and missions.",
     history:
-      "Germany, Japan and the United States ruled the islands in turn. Local radio dates from the American period after the war, when each district center got its own small transmitter. The federation became independent in 1986 and kept that division.",
+      "The country has 607 islands, spread over 2,700 kilometers. From 1947 they were part of a trust territory under the United States, and one of the early stations, in Pohnpei, had an American call sign, WSZD. The federation has governed itself since 3 November 1986, and radio has stayed a matter for the four states.",
     sound:
-      "Kosrae is known for church choirs that sing in four parts without instruments. On Yap, whole villages sit in line for dances that were ordered and paid for in earlier centuries with stone money. The pop of the islands is homemade: a voice, a keyboard with a reggae preset, and words about leaving for Guam or Hawaii.",
+      "At Christmas the choirs of Kosrae march into church in formation, singing songs that are newly composed every year. Yap is known for its dancers, who perform sitting, standing or with sticks, and its great stone discs still change hands at weddings. The pop of the islands leans on country music, reggae and Europop.",
   },
   NR: {
     broadcaster: "Radio Nauru",
     languages: ["Nauruan", "English"],
     today:
-      "Twenty-one square kilometers, about twelve thousand people and one state radio station. Radio Nauru gives the news in Nauruan and English, reads out notices, relays programs from Australia and New Zealand, and plays requests. Since everyone knows everyone, dedications need no surnames.",
+      "Twenty-one square kilometers, about twelve thousand people and one state radio station. The announcers of Radio Nauru mostly speak Nauruan, but much of the rest is in English, with programs from Radio Australia and the BBC. News, traditional culture and island music come from the island itself. In 2026 the republic officially changed its name to Naoero.",
     history:
-      "The station dates from the time of independence in January 1968, when phosphate was making the island rich. The money has largely gone, along with the phosphate, but the radio has remained. It shares its building with the television service.",
+      "The station dates from 1968, the year of independence, when phosphate still promised wealth. By the 1990s the phosphate was exhausted, and in the early 2000s the signal had become too weak to be heard everywhere, even on so small an island. Help from Australia got it going again, with programs of its own.",
     sound:
-      "Country music, gospel and reggae are the favorites, and Australian rules football is followed with a passion unmatched outside Australia. On 26 October the island celebrates Angam Day, in memory of the moments when the population, twice close to extinction, reached fifteen hundred again.",
+      "Every 26 October the island celebrates Angam Day. It recalls the two moments when the population, after falling below fifteen hundred, reached that number again, and with it the hope of surviving. The national sport is Australian rules football. On the radio island music shares the day with classical and modern records.",
   },
   NC: {
     broadcaster: "Nouvelle-Calédonie La 1ère",
-    languages: ["French", "Drehu", "Nengone", "Paicî"],
+    languages: ["French", "Kanak languages"],
     today:
-      "Politics divides the dial in New Caledonia. RRB has traditionally spoken for those who want to remain French, and Radio Djiido for Kanak independence, while the public La 1ère tries to be there for everyone. After the unrest of May 2024, radio was where people heard which roads were passable.",
+      "Radio Djiido is the voice of the Kanak independence movement. It reads the news in French all the same, because there are about thirty Kanak languages and no single one would do. RRB, its main competitor among the private stations, also covers the whole territory. The public La 1ère belongs to France Télévisions and has broadcast hundreds of programs made by the academy of the Kanak languages.",
     history:
-      "Amateurs started a station in Nouméa in 1937. In the mid-1980s, during a period close to civil war, each camp founded its own radio. Djiido grew out of the circle of the independence leader Jean-Marie Tjibaou, who saw it as a school for a people long left out of the media.",
+      "Radio Nouméa opened in June 1937 as the first station of the islands. Radio Djiido went on the air on 24 September 1985, at the height of the conflict over independence, with the Kanak leader Jean-Marie Tjibaou behind it. For two years its staff worked without pay, volunteers guarded the building day and night, and the signal was jammed. In May 2024 violence broke out once more, and a state of emergency followed.",
     sound:
-      "Kaneka was invented in those same years as a conscious new Kanak music. It joins the beat of bamboo and bark clappers to reggae guitar, with lyrics in some of the territory’s 28 languages. The Loyalty Islands contribute choirs, and Nouméa chanson, zouk and Tahitian dance songs.",
+      "Kaneka was created in the mid-1980s as a modern music for the Kanak people. It joins the beat of the old dances, made with bamboo tubes and bark clappers, to reggae and vocal harmonies, and the lyrics, often political, are in Drehu, Paicî, other Kanak languages or French. OK! Ryos, Edou and Gurejele are good names to start with.",
   },
   NZ: {
     broadcaster: "RNZ (Radio New Zealand)",
     languages: ["English", "Māori", "Samoan", "Tongan", "Hindi"],
     today:
-      "RNZ National is the station of record, without advertising, and just before the morning news it plays the call of a native bird. Newstalk ZB leads the commercial field in talk. More than twenty iwi stations broadcast in Māori, and RNZ Pacific is relied on across the islands when cables break and storms hit.",
+      "RNZ National is the public station, without advertising, and just before the seven o’clock news it plays the call of a native bird. Newstalk ZB leads the commercial field with talk. Iwi stations broadcast for the Māori tribes, Radio Tarana speaks Hindi, and the Pacific Media Network has programs in Samoan, Tongan and other island languages. RNZ Pacific goes out on shortwave from East Timor to French Polynesia.",
     history:
-      "Professor Robert Jack broadcast from Dunedin on 17 November 1921, a year ahead of the BBC. In 1966 Radio Hauraki went to sea to break the state’s monopoly over pop, and it stayed out for more than a thousand days. The first Māori station, Te Upoko o te Ika, came from Wellington in the 1980s.",
+      "Professor Robert Jack broadcast from the University of Otago in Dunedin on 17 November 1921, eleven months before the BBC was founded. In 1966 Radio Hauraki went to sea to break the state’s monopoly, and it stayed out for 1,111 days. In 1983 students in Wellington began to broadcast in Māori with airtime borrowed from a student station. By 1987 they had a full-time license and a station of their own, Te Upoko o te Ika, and more than twenty iwi stations followed by 1994.",
     sound:
-      "Student stations made the Dunedin sound, the jangling guitars of the Clean and the Chills on the Flying Nun label. Waiata in Māori have moved from the edges into the charts, ever since Poi E reached number one in 1984. Dub is strong here, as are Pacific choirs, and Lorde needs no introduction.",
+      "The Dunedin sound, the jangling guitars of the Clean and the Chills, went around the world on Flying Nun, a label from Christchurch. In 1984 the Pātea Māori Club spent four weeks at number one with Poi E, the bestselling single of the year. Fat Freddy’s Drop, from Wellington, mix dub with reggae, soul and jazz, and Lorde needs no introduction.",
   },
   PW: {
-    broadcaster: "T8AA (government station)",
+    broadcaster: "Eco Paradise FM (T8AA, the government’s station)",
     languages: ["Palauan", "English"],
     today:
-      "The government’s station in Koror speaks mostly Palauan, with news, messages, marine forecasts and election debates that can involve everybody, since there are about eighteen thousand people and sixteen states. A few private stations play island music, country and pop. Listeners in Guam and Hawaii join online.",
+      "Eco Paradise FM in Koror belongs to the government, calls itself the Voice of Palau and speaks Palauan and English. Palau Wave Radio is the competition, and since early 2024 Radio Australia has been a partner. The audience is small: fewer than eighteen thousand people live on these islands, about 340 in number, and almost two thirds of them live in the state of Koror.",
     history:
-      "Palau was the administrative center of Japan’s islands in the Pacific between the wars, and Japanese radio was the first heard here. American administration followed until independence in 1994. In 1979 its people adopted what is often called the world’s first constitution against nuclear weapons.",
+      "Japan ruled the islands between the world wars, and the United States from 1947, as a trust territory. In July 1979 the people of Palau adopted a constitution that bans nuclear weapons. Full sovereignty came in 1994, and the government’s FM station on 1 August 1998. Two shortwave stations that a Christian broadcaster had used to reach China fell silent in October 2019.",
     sound:
-      "Older love songs use Japanese scales and even words, sung by people whose grandparents went to Japanese schools. Chants called chesols belong to chiefs and ceremonies. Younger musicians play a light reggae with keyboards, and every candidate for office commissions a song.",
+      "Many older songs have borrowed their melodies from Japanese enka, and some have kept Japanese words. Traditional music means chanting. A pop scene of Palau’s own began in the mid-1980s, and there is even a distinctly Palauan kind of country music. Mousubes, by a group that writes its name IN-X-ES, was a great success in 1999.",
   },
   PG: {
     broadcaster: "NBC PNG",
     languages: ["Tok Pisin", "English", "Hiri Motu"],
     today:
-      "More than eight hundred languages are spoken in Papua New Guinea, and Tok Pisin is what holds the radio together. NBC has a national network and stations in the provinces. FM100, Nau FM and Yumi FM cover the towns, and rugby league from Australia can empty a market in minutes.",
+      "Some 840 languages are spoken in Papua New Guinea, and Tok Pisin is what holds the radio together. The NBC has a national network, 22 provincial stations and Tribe 92FM for young listeners. Nau FM, in English, and Yumi FM, in Tok Pisin, are private and cover the towns. Rugby league is the national sport, whatever the language.",
     history:
-      "The Australian army opened a station in Port Moresby in 1944. The national broadcaster was created in December 1973, shortly before independence, from the ABC’s local service and the government’s district stations. For many highland villages the first radio was also the first machine.",
+      "The first station, 4PM, opened in Port Moresby on 25 October 1935 and was silenced by the war. On 26 February 1944 the Australian army put a station of its own on the air, which the ABC later took over, and in 1961 the government started a separate service. The national broadcaster was created on 1 December 1973, two years before independence.",
     sound:
-      "String bands, with guitars and ukuleles in local tunings, are the country’s own invention, and Rabaul has the best-known ones. George Telek sings in Kuanua and Tok Pisin. For a sing-sing, take hourglass-shaped kundu drums, bamboo flutes and feathers, and allow several days.",
+      "Soldiers brought guitars and ukuleles during the war, and by the early 1950s string bands had become the most popular music. George Telek from East New Britain sings in Kuanua and Tok Pisin and became known abroad with Tabaran, an album he recorded with an Australian band. For a sing-sing, tribes and villages come together, paint themselves and dance to the kundu, the hourglass-shaped drum on the coat of arms.",
   },
   WS: {
-    broadcaster: "2AP (National Radio)",
+    broadcaster: "2AP (the government’s station)",
     languages: ["Samoan", "English"],
     today:
-      "Government station 2AP reaches both main islands and is the place for village notices, lotto numbers and debates in parliament. Private stations such as Magik, K-Lite and Talofa FM are for music and jokes. On Sundays nearly everything on air is church, followed by the silence of a very large lunch.",
+      "2AP is the government’s station, and since 2019 it has been on FM as well as on AM. Private radio means Radio Polynesia, which has four stations in Samoan and English. One of them, Talofa FM, has covered the whole country in Samoan since 1998. Sundays belong to the church, the family and the umu, the traditional oven.",
     history:
-      "2AP opened in 1948 under New Zealand administration, and its call sign still follows New Zealand’s old pattern. Receivers were placed in villages so that people could listen together. After the tsunami of September 2009, radio coordinated help along the south coast.",
+      "2AP was set up in 1947 under New Zealand administration, by a man who had come from station 2YZ in Napier, which explains the call sign. In 1949 it was on the air five evenings a week, and a reporter wrote that in every village two thirds of the people were listening. Radio Polynesia started in 1989. Its party for twenty years was planned for 29 September 2009 and had to be called off, because an earthquake and a tsunami devastated the country that day.",
     sound:
-      "Every village has a choir, and each denomination tries to be louder than the next. Children sing on White Sunday, the second Sunday in October. The siva is graceful, the slap dance fa’ataupati is not. Many stars of hip hop and reggae in New Zealand, Australia and California have Samoan names.",
+      "White Sunday, the second Sunday in October, belongs to the children. They perform in church, and for once they are served first at table. The siva is danced with gentle movements of the hands and feet. The fa’ataupati is for men only, and the dancers slap their own bodies for a beat. Samoan families abroad took to hip hop early. The Boo-Yaa Tribe from Carson, California, were all brothers.",
   },
   SB: {
     broadcaster: "SIBC (Solomon Islands Broadcasting Corporation)",
     languages: ["Solomon Islands Pijin", "English"],
     today:
-      "Radio Happy Isles is the official and rather hopeful name of the national service. It uses Pijin, which connects speakers of some seventy languages, and reads long lists of service messages: who is coming on which boat, and who should meet it. Wantok FM and private stations add music for Honiara.",
+      "Radio Happy Isles, the national service, owes its name to a line by Tennyson and is meant to serve unity and reconciliation in a country with more than sixty languages. SIBC also runs Wantok FM, whose name means “one talk”, and two stations in the provinces, Radio Happy Lagoon and Radio Temotu. The islands still rely heavily on radio.",
     history:
-      "American soldiers ran a station on Guadalcanal during the Second World War. A colonial service began in 1952. During the ethnic conflict around the year 2000, and again in the riots of 2021, SIBC was nearly the only source of news for people outside the capital.",
+      "In the 1940s the American forces ran a station here, part of the so-called Mosquito Network. The colony’s own station, with the call sign VQO, opened in Honiara on 23 September 1952. It became a corporation in 1976, two years before independence.",
     sound:
-      "The ’Are’are people of Malaita play panpipes in orchestras with a music theory of their own. A Malaitan lullaby called Rorogwela, recorded around 1970, was sampled in Deep Forest’s Sweet Lullaby and went around the world without its singer, Afunakwa, being asked. Bamboo bands beat giant pipes with the soles of sandals.",
+      "Malaita and Guadalcanal have panpipe orchestras of up to ten players, and the ’Are’are of Malaita have a music theory of their own, with names for intervals and for the way two parts entwine. The lullaby Rorogwela, sung by a woman named Afunakwa and recorded around 1970, turned up in 1992 in Deep Forest’s hit Sweet Lullaby, which had used it without permission. Bamboo bands beat the ends of big tubes with sandals, a kind of shoe that American soldiers had brought.",
   },
   TO: {
     broadcaster: "TBC (Radio Tonga)",
     languages: ["Tongan", "English"],
     today:
-      "Radio Tonga, call sign A3Z, serves a kingdom of about 170 islands, 36 of them inhabited. The schedule follows the churches, the royal family and rugby, and long lists of family announcements are read out. Private stations in Nuku’alofa are lighter. On Sundays, when even aircraft stay on the ground, there are only hymns and sermons.",
+      "Radio Tonga, call sign A3Z, serves a kingdom of 171 islands, 45 of them inhabited, and can be heard in every group of them. It has church programs, and it stays on through the night when a cyclone is near. The same house runs Kool 90FM and relays Radio Australia. The day of rest is written into the constitution, so on Sundays business and entertainment stop.",
     history:
-      "Queen Sālote opened the station on 4 July 1961. On 15 January 2022 the eruption of the undersea volcano Hunga Tonga–Hunga Ha’apai cut the only cable and with it telephones and internet. For weeks, radio was again what it had been at the beginning: the way to reach everyone.",
+      "Queen Sālote opened the station on 4 July 1961. On 15 January 2022 it was over AM radio that the weather service warned the whole country of a tsunami, after the undersea volcano Hunga Tonga–Hunga Ha’apai had erupted, and radio repeated the warning again and again. The eruption also broke the undersea cable. Some 90 kilometers had to be replaced, and the internet was gone for five weeks.",
     sound:
-      "Broadcasts have long opened with the nose flute of the nobleman Ve’ehala. The lakalaka is a sung speech for hundreds of dancers in rows, protected by UNESCO, and hiva kakala are love songs full of flowers. Add brass bands, which every good school has, and choirs that sing Handel by heart.",
+      "Each day begins with the nose flute of the nobleman Ve’ehala. The lakalaka is the national dance and on UNESCO’s list. A poet writes the words for the occasion, and the dancers hardly move from the spot and speak with their arms. Hiva kakala are love songs. In church the congregation sings its hymns in harmony, sometimes with a brass band and in the smaller churches with voices alone.",
   },
   TV: {
-    broadcaster: "Tuvalu Broadcasting (Radio Tuvalu)",
+    broadcaster: "Tuvalu Broadcasting Corporation (Radio Tuvalu)",
     languages: ["Tuvaluan", "English"],
     today:
-      "One station for nine atolls and about ten thousand people. Radio Tuvalu broadcasts from Funafuti with local news, the movements of the two ships that link the islands, church services, and programs from the BBC and Australia at night. When the highest tides of the year come, it tells people which end of the road is under water.",
+      "One station for nine islands and about ten thousand people. Radio Tuvalu has programs in Tuvaluan three times a day, and when it is off the air the BBC takes over. A transmitter paid for by Japan carries the signal to all the islands. On the outer ones radio is the main way to get news and weather reports, and it brings the warnings when the highest tides of the year are due.",
     history:
-      "Radio was part of the separation from the Gilbert Islands in 1975, when Tuvaluans chose to become a country of their own. Independence came in 1978. Income from the internet ending .tv, which happens to be the country’s code, has helped to pay for public services.",
+      "Radio Tuvalu went on the air on 14 August 1975, while the islands were separating from the Gilbert Islands to become a country of their own. Independence came on 1 October 1978. The internet ending .tv, which happens to be the country’s code, brought in more than eight percent of the government’s revenue in 2019.",
     sound:
-      "The fatele begins calmly, with men seated around a wooden box, beating it with their hands. Two sides of the meeting house take turns, each faster and louder, until someone gives up. The words may be about a fishing trip, a visiting minister or the rising sea.",
+      "The fatele begins with the older men singing and is repeated again and again, louder and faster, while others join in and beat the rhythm on wooden boxes and cracker tins. Each island is divided into two sides that try to outdo each other. The dancers wear leaf skirts and garlands, and when an important guest comes, a fatele is danced in his or her honor.",
   },
   VU: {
     broadcaster: "VBTC (Radio Vanuatu)",
     languages: ["Bislama", "English", "French"],
     today:
-      "Vanuatu has more languages per head than any other country, over a hundred for some 330,000 people, and Bislama, a Creole based on English, for speaking across them. Radio Vanuatu broadcasts in Bislama, English and French, and its cyclone bulletins are a matter of life and death. Buzz FM and Capital FM107 keep Port Vila talking.",
+      "Vanuatu has more languages per head than any other country, 138 at one count, and Bislama, a Creole based on English, for speaking across them. Radio Vanuatu uses Bislama most of the time. The same public house runs Paradise FM and Femme Pawa, and Port Vila also has Capital FM 107, Buzz FM and the Christian Laef FM.",
     history:
-      "A station opened in 1966, when Britain and France ruled the New Hebrides jointly and disagreed on nearly everything. In 1980 separatists on Espiritu Santo had Radio Vanafo to announce a republic of their own. The rebellion collapsed within months, and the new state’s radio took over.",
+      "Radio Vila was inaugurated on 2 August 1966, when Britain and France ruled the New Hebrides jointly. At first it was on the air for ten minutes a day. Opponents of the new state on Espiritu Santo ran a station of their own, Radio Tanafo, which moved from hideout to hideout, and in June 1980 it announced a government under Jimmy Stevens. Independence came on 30 July, and soldiers from Papua New Guinea ended the rebellion.",
     sound:
-      "String bands sing in a piercing high voice, all together, with a one-string bass made from a tea chest. In the north, women stand waist-deep in the sea and play the water itself, slapping it into rhythms. Tall slit drums carved with faces call dancers on Ambrym, and reggae comes with everything.",
+      "String bands have been popular since the Second World War. On Gaua, in the Banks Islands, women stand waist-deep in the water and play it with their hands, striking the surface into rhythms. The slit drums that stand upright on Ambrym, with carvings that represent spirits, have become an emblem of the whole country.",
   },
 };

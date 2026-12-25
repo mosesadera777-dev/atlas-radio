@@ -5,210 +5,210 @@ export const caribbean: StoryBook = {
     broadcaster: "ABS Radio (Antigua and Barbuda Broadcasting Services)",
     languages: ["English", "Antiguan Creole"],
     today:
-      "Two islands, about a dozen stations. State-run ABS carries parliament, cricket and hurricane bulletins, Observer Radio is where people call to complain about the government, and ZDK mixes news with calypso. Spanish-speaking residents, many with family in the Dominican Republic, have music programs of their own.",
+      "ABS is the voice of the state, and ZDK, founded by a member of the Bird family, has long been close to the Labour Party. Observer Radio is where people argue with the government, and in its early years it and ZDK fought openly for everyone who likes political talk. Between the debates there is calypso, soca and, in the hurricane season, a good deal about the weather.",
     history:
-      "When the Derrick brothers opened Observer Radio without a license in 1996, police shut it down within a day. They fought the case all the way to the Privy Council in London, won it, and went on air for good in 2001. The judgment is still quoted in arguments about press freedom around the Caribbean.",
+      "Radio reached the islands in the 1940s as a relay of the BBC and the Voice of America, and ABS began its own broadcasts in June 1962. When the Derrick brothers opened Observer Radio without a license in September 1996, police shut it down the next day and took the equipment. They fought the case up to the Privy Council in London, won it in November 2000 and went on the air for good at Easter 2001.",
     sound:
-      "Carnival, held in late July and early August to mark the end of slavery, rules the playlist for months: soca from groups such as Burning Flames, sharp-tongued calypso, and pan from Hell’s Gate, one of the oldest steel orchestras in the region.",
+      "Carnival, held from late July to the first Tuesday in August to celebrate the end of slavery, brings soca, calypso and steelpan. Listen for the soca band Burning Flames, after whom a highway was named in 2025. Older than all of this is benna, a call-and-response song full of scandal that once carried the local news across the islands.",
   },
   AW: {
-    broadcaster: "No public radio; commercial stations share the dial",
+    broadcaster: "Commercial and church stations share the dial",
     languages: ["Papiamento", "Spanish", "English", "Dutch"],
     today:
-      "Most Arubans move between four languages in a day, and their radio does the same. Local news and talk are in Papiamento, bachata and salsa programs in Spanish, and a few stations speak English with visitors in mind. On a clear evening, signals from Venezuela, less than thirty kilometers away, come in as if they were local.",
+      "Papiamento, a Creole with Portuguese and Spanish at its core, is the everyday language of the island. Dutch is official as well, and Spanish and English are widely spoken. Radio Kelkboom, the first commercial station, was already broadcasting in Papiamento, Spanish and Dutch. Venezuela is only 29 kilometers away, and its music feels at home here.",
     history:
-      "Commercial radio grew up here with the oil refinery at San Nicolas, whose workers came from all over the Caribbean and brought calypso and steel pan with them. Radio Kelkboom and Radio Victoria are among the names several generations have grown up with.",
+      "The brothers Carlos and Joaquin Kelkboom opened Radio Kelkboom in Oranjestad on 20 March 1954, and it lasted for 59 years, until June 2013. By 1960 Radio Victoria and The Voice of Aruba were on the air too. Radio Victoria is still there, as a Christian station that lives on the support of its listeners.",
     sound:
-      "Around New Year you will hear dande, the song that groups of musicians take from house to house to wish each family luck. December also belongs to gaita, borrowed from Maracaibo, and the weeks before Carnival to tumba and roadmarch.",
+      "December belongs to gaita, the Christmas music of Maracaibo, which Aruban groups have made their own and perform all over the island, even in supermarkets. Once the countdown to the New Year is over, dande groups go from house to house to sing each family good luck, and one of the musicians carries a hat for donations. After that it is time for tumba and Carnival.",
   },
   BS: {
     broadcaster: "ZNS (Broadcasting Corporation of The Bahamas)",
-    languages: ["English", "Bahamian Creole", "Haitian Creole"],
+    languages: ["English", "Bahamian Creole"],
     today:
-      "Seven hundred islands and cays make radio more than entertainment. ZNS reaches the Family Islands with news, church services and storm warnings, while Nassau’s commercial stations deal in gospel, soca, reggae and hip hop. Haitian Creole programs serve the largest immigrant community.",
+      "Seven hundred islands and some 2,400 cays, about thirty of them inhabited, make radio more than entertainment. ZNS, the public broadcaster, has news and talk, and at night its signal on 1540 AM carries to Cuba and Florida. In Nassau 100 JAMZ, the first private station, stands for urban music. Haitian Creole is spoken by a large minority.",
     history:
-      "ZNS was set up in the 1930s, partly to get hurricane warnings to distant islands, and locals will tell you that its letters stand for Zephyr, Nassau and Sunshine. It had no competition until 100 JAMZ became the first private station in 1993.",
+      "The colonial government set up the station in 1936, above all to get hurricane warnings to all the islands. It first broadcast on 12 May 1937, for the coronation of George VI, and its letters stand for Zephyr, Nassau and Sunshine. The monopoly ended on 12 October 1993, when 100 JAMZ went on the air.",
     sound:
-      "Rake-and-scrape is made with an accordion, a goatskin drum and a carpenter’s saw, bent and scraped with a screwdriver. In the last week of the year it gives way to Junkanoo: cowbells, horns and drums that fill Bay Street before dawn on Boxing Day and again on New Year’s Day.",
+      "Rake-and-scrape is made with a concertina, a goatskin drum and a carpenter’s saw, which is bent and scraped with a screwdriver. It is closely associated with Cat Island. On Boxing Day and New Year’s Day Nassau belongs to Junkanoo, a street parade of costumes, goatskin drums and cowbells.",
   },
   BB: {
     broadcaster: "CBC (Caribbean Broadcasting Corporation)",
     languages: ["English", "Bajan"],
     today:
-      "Barbadians treat the call-in program as a branch of parliament, and Voice of Barbados has the best known, with a title that promises to get down to brass tacks. State-owned CBC and the Starcom group split most of the audience between talk, soca, gospel and reggae.",
+      "Barbadians treat the call-in program as a branch of parliament, and Voice of Barbados has the best known, with a title that promises to get down to brass tacks. It belongs to the Starcom group, along with Hott 95.3 and a gospel station called Life. The state’s CBC runs CBC Radio, The One and Q 100.7.",
     history:
-      "From the 1930s the island listened by wire. Subscribers rented a small loudspeaker box from Rediffusion, which brought in the BBC, local concerts and test cricket. The government opened its own wireless station in 1963, three years before independence.",
+      "From 1935 the island listened by wire. Subscribers paid by the month for a wooden receiver on the wall that was connected to the studio by cable, and until the government’s wireless station opened in 1963, three years before independence, there was nothing else. The wired service, later known as Rediffusion, closed on 30 November 1997.",
     sound:
-      "Crop Over, the old end of the sugar harvest, peaks on the first Monday in August and fills the summer with soca. Listen too for the Mighty Gabby’s calypsos, for spouge, a homegrown beat invented by Jackie Opel in the 1960s, and for the fife and drums of a tuk band.",
+      "Crop Over, the old end of the sugar harvest, peaks on the first Monday in August and fills the summer with calypso and soca. Listen too for Mighty Gabby, who first became Calypso Monarch in 1968, for spouge, a homegrown beat that Jackie Opel created in the 1960s, and for the tuk band, which grew out of the drums and flutes of British regiments.",
   },
   KY: {
     broadcaster: "Radio Cayman",
     languages: ["English", "Cayman Creole"],
     today:
-      "Government-run Radio Cayman covers all three islands with news, sport, obituaries and storm updates. Private stations fill in the formats: pop, soca, gospel and, on Rooster 101, country. More than a hundred nationalities live here, so Jamaican and Filipino voices are never far away.",
+      "Government-run Radio Cayman has two channels, the second called Breeze FM, and private Compass Media runs several music stations, among them Rooster 101, which plays country. More than half of the inhabitants come from somewhere else, from over 140 countries in all, and Jamaicans are the largest group.",
     history:
-      "Regular broadcasting came late. Radio Cayman opened in 1976, and before that people tuned to Jamaica, Cuba or Miami. Families of seamen had long relied on shortwave to follow husbands and sons, because for much of the twentieth century most Caymanian men worked on ships.",
+      "Radio Cayman sent its first broadcasts around Easter 1976 and opened officially on 12 December of that year. Until then there had been no station on the islands. Music came from record players and jukeboxes, and sailors at sea listened to the powerful stations of the United States, such as WSM in Nashville, whose signals carried to ships in the middle of the Atlantic.",
     sound:
-      "Those sailors also brought home a taste for American country music that has never faded. The older local sound is the kitchen band, with fiddle, guitar, a grater scraped with a fork and drums made on the spot. Radley Gourzong and the Happy Boys kept it going for decades.",
+      "That is how American country music won its place in Cayman, and it has never left. The seafarer and fiddler Radley Gourzong even played on the stage of the Grand Ole Opry. The older local sound is made with fiddle, accordion, mouth organ, grater and drums.",
   },
   CU: {
     broadcaster: "Cuban state radio (Radio Rebelde, Radio Progreso, Radio Reloj)",
     languages: ["Spanish"],
     today:
-      "All of Cuba’s stations belong to the state, from the national networks down to one in nearly every municipality. Radio Reloj is the oddest and most famous: nothing but news and the time, read over a ticking clock, with two letters of Morse code every minute. Radio Progreso has comedy and serials, and CMBF classical music.",
+      "All of Cuba’s stations belong to the state: six national networks, at least one station in every province and several dozen in the municipalities. Radio Reloj is the oddest and most famous, nothing but news and the time, read over a ticking clock, with two letters of Morse code every minute. Radio Progreso, which calls itself the wave of joy, has concerts in front of an audience, and CMBF is the classical station.",
     history:
-      "PWX opened in Havana on 10 October 1922, and by the 1940s the island had one of the busiest radio industries in the world. Its serial El derecho de nacer, first heard in 1948, became the model for soap operas across Latin America. Radio Rebelde started in February 1958 as the voice of the guerrillas in the Sierra Maestra.",
+      "The first station, 2LC, went on the air in Havana on 22 August 1922, and PWX followed on 10 October with a speech by the president. In the 1940s CMQ and its rivals fought over the audience with serials. El derecho de nacer by Félix B. Caignet, first heard on 1 April 1948, ran for 314 episodes and helped to create the Latin American soap opera. Radio Rebelde started in February 1958 as the voice of the guerrillas in the Sierra Maestra.",
     sound:
-      "Son is the root of nearly everything: mambo, cha-cha-chá, salsa and timba all come from it. Mornings favor punto, in which country poets improvise ten-line verses, and late evenings favor bolero and the intimate songs of the filin movement.",
+      "Son comes from the highlands in the east of the island and is the root of salsa, songo and timba. In punto, country singers divide into teams and improvise their verses. Filin, a style of romantic song that began in the late 1940s, took its name from the English word feeling.",
   },
   CW: {
-    broadcaster: "No public radio; commercial and association stations share the dial",
+    broadcaster: "Private stations, among them Radio Hoyer and Dolfijn FM",
     languages: ["Papiamentu", "Dutch", "Spanish", "English"],
     today:
-      "Papiamentu, a Creole with Portuguese, Spanish, Dutch and African roots, is the language of almost everything on air in Curaçao, from death notices to parliamentary rows. Radio Hoyer is a long-standing favorite for news and music, and Dolfijn FM speaks Dutch to newcomers and holidaymakers.",
+      "Papiamentu, a Creole with Portuguese, Spanish, Dutch and African roots, is the home language of nearly four in five people in Curaçao, and most of them can also hold a conversation in Dutch, English and Spanish. Radio Hoyer was the first to use it on the air and is still one of the names everybody knows. Dolfijn FM speaks Dutch and can be heard on Curaçao and Bonaire.",
     history:
-      "Radio began in the 1930s with a listeners’ association known as Curom, and Radio Hoyer followed in the 1950s. When the refinery was the island’s biggest employer, stations timed their bulletins to its shifts.",
+      "In February 1933 an association called Curom was founded to look after the interests of people who owned radio equipment, and in March 1937 it opened its own broadcasts. Radio Hoyer followed in 1954 as the first commercial station of the Netherlands Antilles. Curom lived on as a company with the stations Z-86 and MI-95 until it went bankrupt. They fell silent on 22 December 2023, after ninety years.",
     sound:
-      "Each year a tumba festival chooses the song that every carnival band must play, and radio covers the contest like a sports final. Tambú, a drum and song tradition from the days of slavery that was banned for generations, returns to the schedule as New Year approaches.",
+      "Since 1971 the Festival di Tumba has chosen a tumba king or queen, whose song is then played at all the parades of Carnival. Tambú, which enslaved people sang to a drum and a piece of iron, was held down by the law for generations. The rules were relaxed only in November, December and January, and these months are still known as the tambú season.",
   },
   DM: {
     broadcaster: "DBS Radio (Dominica Broadcasting Corporation)",
     languages: ["English", "Kwéyòl"],
     today:
-      "In an island of steep green ridges, no transmitter reaches everyone, so stations stack up relay masts. DBS is the public service, and Q95 and Kairi FM are its livelier rivals, with talk shows that stretch through the morning. Programs in Kwéyòl keep the French Creole alive in an English-speaking state.",
+      "On an island of steep green ridges one transmitter is never enough, so the public station, DBS, is spread over a row of frequencies. Kairi FM and Q95, which started in 1999, are its livelier rivals, and Voice of Life and a Catholic station look after the churches. Kwéyòl, the French Creole of this English-speaking state, has had a program of its own on DBS, but young people use it less and less.",
     history:
-      "The public station began in 1971. When Hurricane Maria cut every telephone line in September 2017, amateur radio operators and the first stations to return were the only way for villages to tell the outside world that they had survived.",
+      "Radio Dominica, today’s DBS, opened in November 1971 and took over from the Windward Islands service in Grenada. When Hurricane Maria struck in September 2017, every telephone and data service on the island went down for two days, and only amateur radio still worked. Its operators passed on the first reports of the damage and gave families abroad news of their relatives.",
     sound:
-      "Dominica has invented more than its share. Gordon Henderson and Exile One created cadence-lypso in the 1970s, a building block of zouk, and the band WCK followed at the end of the 1980s with bouyon. Jing ping, played on accordion and a bamboo bass, is the grandparent of both.",
+      "Dominica has invented more than its share. In 1973 Gordon Henderson founded Exile One and called the group’s music cadence-lypso, and it opened the way for zouk. In 1988 the band WCK crossed it with jing ping, the village music of accordion, scraper, tambourine and a bass pipe, and the result is known as bouyon.",
   },
   DO: {
     broadcaster: "CERTV (Corporación Estatal de Radio y Televisión)",
-    languages: ["Spanish", "Haitian Creole"],
+    languages: ["Spanish"],
     today:
-      "Several hundred stations crowd into two thirds of an island. Morning politics on Z101 is louder than most parliaments, and in winter baseball commentary takes over the evenings. Educational Radio Santa María, founded by the Church in the Cibao valley in 1956, has taught many thousands of adults to read.",
+      "Morning politics on Z101 is louder than most parliaments, and the afternoon has room for baseball. Educational Radio Santa María, founded by Jesuits and lay people near La Vega in October 1956, has taught more than 168,000 young people and adults to read and write with its radio schools.",
     history:
-      "The dictator’s brother, Petán Trujillo, ran the grandest station of the 1940s, La Voz del Yuna, later La Voz Dominicana, and hired the best orchestras in the Caribbean. After the dictatorship ended in 1961, small independent stations changed what the country heard.",
+      "In the 1940s Petán Trujillo, the dictator’s brother, took over a small station in Bonao, La Voz del Yuna, and moved it to the capital. As La Voz Dominicana it became the official station and added television in 1952. After the dictator’s death in 1961 it was renamed Radio Santo Domingo, and during the civil war of 1965 the rebels held it and used it to call the country to revolt.",
     sound:
-      "Merengue was the official music. Bachata, the guitar music of bars and cheap rooms, was considered indecent, and for years Radio Guarachita was one of the few stations that would play it. Both are now on UNESCO’s list, and today’s scandal is dembow.",
+      "Rafael Trujillo made merengue the national music. Bachata, the guitar music of bars and poor neighborhoods, was thought too vulgar for broadcasting as late as the 1980s, and Radio Guarachita, founded by Radhamés Aracena in 1964, was among the first to play it, in between personal messages for people all over the country. UNESCO has put both on its list, merengue in 2016 and bachata in 2019.",
   },
   GD: {
     broadcaster: "GBN (Grenada Broadcasting Network)",
     languages: ["English", "Grenadian Creole"],
     today:
-      "Grenada, Carriacou and Petite Martinique have around a dozen stations between them. GBN’s Klassic and Hott FM are the best known, and competitors such as Real FM, Boss FM and WEE FM lead with soca and talk. Results of school sports days are announced with the gravity of an election.",
+      "GBN, 40 percent of which belongs to the state, runs Klassic Radio, Hott FM and GBN Gospel. Its private rivals include Real FM in Sauteurs in the far north, Boss FM with soca and reggae and WEE FM with talk and current affairs. Announcements are made in English, and people change to Grenadian Creole as soon as things become informal.",
     history:
-      "From 1955 the Windward Islands Broadcasting Service served four island colonies from St. George’s. On 13 March 1979, revolutionaries captured the station first and told the public by radio that the government had fallen. As Radio Free Grenada it was destroyed in the American invasion of 1983.",
+      "From 1955 the Windward Islands Broadcasting Service in Grenada brought radio to several small colonies at once. On 13 March 1979 the New Jewel Movement overthrew the government, renamed the station Radio Free Grenada the same morning and let its leader Maurice Bishop explain the revolution on the air. During the American invasion of October 1983 special forces took the station and destroyed the transmitter.",
     sound:
-      "Jab jab is soca with a harder edge, driven by conch shells and chants, and it rules Spicemas in August. The Mighty Sparrow, the most famous calypsonian of all, was born here. On Carriacou, the big drum still calls the ancestors by nation.",
+      "Jab jab is soca with a harder edge, driven by conch shells and chants, and it rules the carnival, Spicemas, in August, when masqueraders cover themselves in black oil. The Mighty Sparrow, the calypso king who died in September 2026, was born in the fishing village of Grand Roy. On Carriacou the big drum, also called the nation dance, honors the ancestors from West Africa.",
   },
   GP: {
     broadcaster: "Guadeloupe La 1ère",
     languages: ["French", "Guadeloupean Creole"],
     today:
-      "Two stations divide the archipelago: public Guadeloupe La 1ère and private RCI, whose funeral notices, read several times a day, are required listening for anyone with neighbors. Small associative stations in Creole, some of them close to unions and the independence movement, give the dial its rougher edges.",
+      "Public Guadeloupe La 1ère and private RCI are the two big names. RCI’s funeral notices, published several times a day, are required reading and listening for anyone with neighbors. Radyo Tanbou in Pointe-à-Pitre, which calls itself the radio of the people of Guadeloupe, stands for the smaller stations with news, talk and strong opinions.",
     history:
-      "RCI’s story starts in 1961 with a commercial station that broadcast from Saint Lucia, outside the reach of France’s state monopoly. When that monopoly ended in 1981, dozens of free stations opened. During the general strike of 2009, radio carried the negotiations live into every kitchen.",
+      "RCI’s story began in the early 1960s with a French station on Saint Lucia, out of reach of the state monopoly, which ended only in 1981. In January 2009 a collective of about fifty unions and associations, the LKP, called a general strike against low pay and high prices. It lasted 44 days and spread to Martinique.",
     sound:
-      "Zouk was created here at the end of the 1970s, when the founders of Kassav’ set carnival drums to studio technology. Underneath it is gwo ka, seven rhythms on hand drums, listed by UNESCO in 2014. In December, neighbors gather for chanté Nwèl to sing carols at dance speed.",
+      "Zouk grew out of the band Kassav’, formed in 1979, which built on the rhythms of gwo ka. Gwo ka itself rests on seven patterns played on hand drums and was listed by UNESCO in 2014. During Advent people gather for chanté Nwèl and sing carols, some of them rather cheeky, to the rhythms of biguine and mazurka.",
   },
   HT: {
-    broadcaster: "RNH (Radio Nationale d’Haïti)",
+    broadcaster: "RTNH (Radio Télévision Nationale d’Haïti)",
     languages: ["Haitian Creole", "French"],
     today:
-      "Haiti has several hundred stations, and radio is how most people learn what is happening, down to which roads are safe. Caraïbes, Métropole and Magik 9 are among the leading voices of Port-au-Prince. In the provinces, community and church stations work with solar panels and patience.",
+      "Haiti is thought to have more than three hundred stations, many of them without a license, and radio reaches more people than any other medium. Caraïbes, Métropole and Signal FM are among the leading voices of Port-au-Prince, and Radio Lumière, a Protestant network founded in Les Cayes in 1958, covers most of the country. Call-in programs give ordinary people one of their few chances to speak about politics in public.",
     history:
-      "Radio Haïti-Inter, run by the agronomist Jean Dominique, broke with custom by reporting serious news in Creole, the language that everyone understands. Dominique was assassinated in the station’s courtyard in April 2000. After the earthquake of January 2010, Signal FM stayed on air without a break.",
+      "Radio Haïti-Inter, run since 1972 by the agronomist Jean Dominique, broke with custom by reporting serious news in Creole, the language that everyone understands, and not only in French. Dominique was assassinated on 3 April 2000 as he arrived for work. The earthquake of 12 January 2010 silenced nearly every station, and Signal FM, which stayed on the air, became the notice board of a city in ruins.",
     sound:
-      "Konpa, the smooth dance music that Nemours Jean-Baptiste launched in 1955, never leaves the schedule. In the weeks before Easter, bamboo and tin trumpets announce rara processions. Mizik rasin, played by bands such as Boukman Eksperyans, ties vodou drums to rock.",
+      "Konpa, the dance music that Nemours Jean-Baptiste launched in 1955, never leaves the schedule, and in December 2025 UNESCO added it to its list. In the weeks before Easter, bamboo trumpets called vaksin announce the processions of rara. Mizik rasin, played by bands such as Boukman Eksperyans, ties vodou drums to rock.",
   },
   JM: {
     broadcaster: "Radio Jamaica (RJR), privately owned",
     languages: ["English", "Jamaican Patois"],
     today:
-      "News comes in English, everything else in Patois. Radio Jamaica and Power 106 lead with talk, Nationwide with investigations, and IRIE FM has played reggae around the clock since 1990. Sunday mornings are for gospel, and Saturday nights for oldies that the whole family can sing.",
+      "News comes in English, and much of the rest in patois. Radio Jamaica, Power 106 and Nationwide lead with news and talk, and IRIE FM has played the island’s own music around the clock since August 1990. Call-in programs such as Hotline on Radio Jamaica take the pulse of the country.",
     history:
-      "The first station, ZQI, grew out of an amateur’s transmitter that was handed to the government when war broke out in 1939. Radio Jamaica took over commercially in 1950. The new state’s own broadcaster, JBC, lasted from 1959 to 1997.",
+      "The first station grew out of the transmitter of a radio amateur, John Grinan, who handed it to the government during the Second World War. Regular broadcasts began in November 1939, and the station became known as ZQI. The commercial Radio Jamaica took over on 9 July 1950 and also reached subscribers by wire, through 57,000 loudspeaker boxes by 1954. The public JBC, which gave Jamaican musicians more airtime, lasted from 1959 to 1997.",
     sound:
-      "Jamaican radio was slow to trust Jamaican music. Sound systems, stacks of loudspeakers in dance yards, broke the hits long before a studio would play them, and the disc jockeys who talked over those records gave the world rapping. Ska, rocksteady, reggae, dub and dancehall followed one another in barely twenty-five years.",
+      "Jamaican radio was slow to trust Jamaican music. Sound systems, stacks of loudspeakers at neighborhood dances, played it long before the studios would. A boy from Kingston named Clive Campbell remembered them when he became DJ Kool Herc in New York and helped to start hip hop. Ska, rocksteady, reggae, dub and dancehall followed one another in barely twenty-five years.",
   },
   MQ: {
     broadcaster: "Martinique La 1ère",
     languages: ["French", "Martinican Creole"],
     today:
-      "The two big names are the public La 1ère and commercial RCI, which attracts crowds to its morning debates on prices, politics and the sea. Associative stations, such as the peasant and trade-union voice RLDM, broadcast largely in Creole. Paris is seven thousand kilometers away and sounds like it.",
+      "The two big names are the public Martinique La 1ère and commercial RCI. Small stations run by associations have a harder life: RLDM, close to the independence movement, found itself locked out of its studios in Rivière-Pilote in 2026 in a dispute with the town. Nearly everyone speaks both French and Martinican Creole, and the public broadcaster uses both.",
     history:
-      "Radio in Fort-de-France dates from the 1930s, and for decades it was the official voice of the mother country. In the 1970s listeners tuned to stations on neighboring English-speaking islands for something different. Legal private radio arrived in 1981.",
+      "For a long time the state had the airwaves to itself, and anyone who wanted something different could tune to a French commercial station on Saint Lucia, the forerunner of RCI, from the early 1960s. Television arrived on 12 July 1964. Legal private radio had to wait until 1981.",
     sound:
-      "Biguine left the ballrooms of Saint-Pierre for Paris, where the clarinetist Alexandre Stellio made it a craze around 1930. Bèlè is its country relative, danced to a drum played with hands and feet. Malavoi, a band of violinists, joined the two, and zouk took over from there.",
+      "Biguine was born in Saint-Pierre in the nineteenth century from African rhythms and French ballroom dances. In 1929 the clarinetist Alexandre Stellio took it to Paris, where it became a craze around the colonial exhibition of 1931. In bèlè, its country relative, one player sits astride the drum while another beats time with two sticks. Malavoi, formed in 1969, brought in the violins.",
   },
   PR: {
     broadcaster: "WIPR (Corporación de Puerto Rico para la Difusión Pública)",
     languages: ["Spanish", "English"],
     today:
-      "News and political analysis fill the AM dial on WKAQ 580, NotiUno and Radio Isla, and people follow the pundits as others follow boxers. FM is for salsa, reggaetón and ballads. The public broadcaster WIPR adds classical music and culture, and nearly everything is in Spanish.",
+      "News and political analysis fill the AM dial, above all on WKAQ 580, the island’s first station. FM is for music, and Z 93 has been the home of salsa since the 1980s. The public broadcaster WIPR has a talk station on AM and a classical one, Allegro 91.3, on FM. Spanish predominates, although English is official too.",
     history:
-      "WKAQ opened in San Juan in December 1922, among the first stations in Latin America. When Hurricane Maria knocked out electricity and telephones in September 2017, WAPA Radio was the one station still covering the island, and people queued at its door to send word to their families.",
+      "WKAQ gave its first official broadcast in San Juan on 3 December 1922 and opened it with the song La Borinqueña. When Hurricane Maria knocked out electricity and telephones in September 2017, WAPA Radio stayed on the air, and people came to the studio in person with messages for their families, which were then read out.",
     sound:
-      "Bomba is a conversation between dancer and drummer, plena a sung newspaper with hand drums. El Gran Combo has been playing salsa since 1962, and the reggaetón that conquered the world was mixed in San Juan’s housing projects. At Christmas, parrandas and aguinaldos last well into January.",
+      "Bomba is a conversation between dancer and drummer, plena a sung newspaper with hand drums. El Gran Combo has been playing salsa since 1962. Reggaetón grew up underground in the 1990s, recorded in carports and public housing, and the police once confiscated the cassettes from record stores. At Christmas, parrandas go from house to house.",
   },
   KN: {
     broadcaster: "ZIZ Broadcasting Corporation",
     languages: ["English", "Saint Kitts Creole"],
     today:
-      "Fewer than fifty thousand people live on these two islands, yet they keep a lively set of stations. ZIZ is the national voice, WINN FM specializes in news and discussion, and VON Radio in Charlestown makes sure that nobody forgets Nevis has a government of its own.",
+      "About 48,000 people live on these two islands, yet they keep a lively set of stations. ZIZ is the national broadcaster, WINN FM has offered local, Caribbean and international programs independently of the government since May 2002, and VON Radio in Charlestown, the Voice of Nevis, makes sure that nobody forgets the smaller island.",
     history:
-      "ZIZ in its present form dates from March 1961, when the islands were still a British colony. The Voice of Nevis followed in 1988, five years after independence, and private competitors have joined since the 1990s.",
+      "Radio began in 1935 with the shortwave station VP2LO, which took the call sign ZIZ in January 1939 and fell silent soon after. ZIZ came back on 5 March 1961, when the islands were still a British colony, and added television in 1972. Nevis got its first station on 18 June 1988, five years after independence, when VON Radio opened.",
     sound:
-      "Carnival here is a Christmas affair. Sugar Mas runs from late November to the first days of January, with soca at road speed, masquerade fifes and drums, and string bands that go from door to door. For the rest of the year reggae, gospel and cricket hold the schedule together.",
+      "Carnival here is a Christmas affair. Sugar Mas runs from the middle of December into the first days of January, with soca, big drum and fife, string bands and troupes of masqueraders, clowns and stilt walkers known as moko jumbies. Nevis has a festival of its own, Culturama, at the end of July.",
   },
   LC: {
-    broadcaster: "No state radio since Radio Saint Lucia closed in 2017",
+    broadcaster: "Saint Lucia FM, started by the government in 2025",
     languages: ["English", "Kwéyòl"],
     today:
-      "Private stations now carry the island. Radio Caribbean International, Helen FM, Hot FM and The Wave compete with talk, soca and dancehall. Several still read the news in Kwéyòl, which older people in the countryside follow better than English.",
+      "Radio Caribbean International has been on the air since 1961 and has had programs in Kwéyòl since 1974. Helen FM, which opened in March 1996, reads a news bulletin in Kwéyòl too, because most of the population speaks this French Creole, although the official language is English. Hot FM and The Wave are mainly for music.",
     history:
-      "State-owned Radio Saint Lucia broadcast from 1972 until its last day, 31 July 2017, when the government closed it because of its debts. Long before that, in 1961, a French-owned commercial station had chosen the island as a base from which to reach Martinique and Guadeloupe.",
+      "RCI once belonged to a French company and broadcast in French until 1995. The state’s Radio Saint Lucia opened in 1972 and was closed on 31 July 2017 because of its losses and unpaid taxes. On 1 August 2025 its old frequency came back to life as Saint Lucia FM.",
     sound:
-      "Dennery Segment, named after a fishing town, is the raw local form of soca. More surprising is the devotion to country and western, danced to in couples. In October, Kwéyòl heritage month puts Dame Sesenne Descartes and the violins, banjos and shakers of the folk tradition back on every station.",
+      "Dennery Segment, named after a fishing town on the east coast, is the raw local form of soca and was once known as Lucian kuduro. More surprising is the devotion to country and western, for which people have steps of their own, influenced by the quadrille. Creole Day, on the last Sunday of October, brings out the violins, banjos and shakers of the folk tradition.",
   },
   VC: {
     broadcaster: "NBC Radio (National Broadcasting Corporation)",
     languages: ["English", "Vincentian Creole"],
     today:
-      "NBC Radio is the public service for Saint Vincent and the string of Grenadines to its south. Star FM, Hot 97 and Boom FM add phone-ins, politics and music, and ferry times, weather and power cuts are covered with care because islanders plan their days around them.",
+      "NBC Radio is the public service for Saint Vincent and the string of Grenadines to its south. About a dozen stations share the FM band, among them Hot 97, Star FM, Nice Radio, We FM and Boom FM. English is for official matters, and at home and among friends people speak Vincentian Creole.",
     history:
-      "The colony first got its radio from the Windward Islands service in Grenada, and set up its own station in the 1970s. In April 2021, when the La Soufrière volcano erupted, radio told the north of the island when to leave and which shelters were open.",
+      "A radio amateur named Weston Lewis began to broadcast from his home in Kingstown in the early 1950s. In 1957 the island joined the Windward Islands service in Grenada, and when that broke up Radio St. Vincent opened on 3 January 1972. It has been called NBC Radio since 1 July 1986. In April 2021, when the volcano La Soufrière erupted, it carried the scientists’ reports day after day.",
     sound:
-      "Alston Becket Cyrus was an early star of soca, and Kevin Lyttle’s Turn Me On took it into charts worldwide in 2003. The season to tune in is the nine mornings before Christmas, when people get up before dawn for street concerts and string bands, a custom Vincentians call their own.",
+      "Alston “Becket” Cyrus broke through with the calypso Coming High in 1977, and Kevin Lyttle’s Turn Me On reached number two in Britain and number four in the United States. The season to tune in is the nine mornings before Christmas, from 16 to 24 December, when people get up before dawn for street concerts, sea baths and bicycle rides, a custom Vincentians call their own.",
   },
   TT: {
     broadcaster: "TTT Limited (Talk City 91.1, Next 99.1, Sweet 100.1)",
-    languages: ["English", "Trinidadian Creole", "Hindi", "Spanish"],
+    languages: ["English", "Trinidadian Creole", "Hindi"],
     today:
-      "For 1.5 million people, Trinidad and Tobago has a remarkable choice of over thirty stations. Talk radio is a national sport, led by i95.5 and Power 102, and a whole group of stations plays Indian music for a population whose grandparents came from Bihar and Uttar Pradesh.",
+      "Talk radio is a national sport. The first station to do nothing else started in 1997, and the state company TTT has one of its own, Talk City, beside Next 99.1 and Sweet 100.1 for music. In July 1993 103 FM opened with an all-Indian format and soon found imitators, and a whole group of stations now plays for the third of the population whose families came from India.",
     history:
-      "During the Second World War the American base at Chaguaramas had its own station, WVDI, and Trinidadians tuned in for swing. Radio Trinidad opened in 1947. FM licenses of the 1990s changed the balance, starting with all-Indian stations that found a large audience waiting.",
+      "In May 1943 the American forces opened a station named WVDI for their bases on the island. Radio Trinidad, set up by the British company Rediffusion, followed in 1947 and Radio Guardian in 1957, which the state took over in 1969. FM began in 1972. The licenses of the 1990s changed the balance and gave every taste a station of its own.",
     sound:
-      "Calypso was the newspaper, steel pan the invention, soca the party. Chutney adds wedding songs in Bhojpuri. From October, parang takes over: Spanish-language Christmas songs with cuatro and maracas, learned from Venezuela, plus the comic English version that everyone claims to dislike.",
+      "Calypso once carried the news, and many people trusted it more than any other source. The steelpan was developed here in the 1930s and 1940s and is now the national instrument. Soca is for Carnival, and Indian chutney has merged with it into chutney soca, a name coined in 1987. From October parang takes over: Christmas songs in Spanish with cuatro and maracas, learned from Venezuela.",
   },
   TC: {
     broadcaster: "RTC (Radio Turks and Caicos)",
     languages: ["English", "Haitian Creole", "Spanish"],
     today:
-      "Government station RTC broadcasts from Grand Turk to about eight inhabited islands. Most private stations are in Providenciales, where the hotels are, and they mix soca, reggae and gospel. Creole and Spanish programs serve Haitian and Dominican residents, who make up a large part of the population.",
+      "The government’s Radio Turks and Caicos, RTC for short, broadcasts from Grand Turk and can be heard on 89.1 FM throughout the islands. Many residents come from Haiti and the Dominican Republic, and when Hurricane Irma approached in 2017 the warnings went out in English, Creole and Spanish. The rest of the dial is shared by private stations and a church station that broadcasts in Spanish.",
     history:
-      "Before local radio arrived in the 1970s, listeners relied on Nassau, Miami and Cap-Haïtien. Grand Turk had a moment of fame in February 1962, when John Glenn was brought there after becoming the first American to orbit the Earth.",
+      "In the late 1960s and early 1970s the telegraph company Cable & Wireless ran a small AM station on Grand Turk, VSI8, in its own building on Front Street. Radio Turks and Caicos grew out of it and called itself the Voice of the Nation. The island had had its moment of fame before that, in February 1962, when John Glenn was brought there after becoming the first American to orbit the Earth.",
     sound:
-      "Ripsaw is the national music. A player flexes an ordinary handsaw across the knee and scrapes it with a screwdriver, over concertina and goatskin drum. Bahamian Junkanoo, kompa from Haiti and soca fill the parties, and Sundays belong to Baptist choirs.",
+      "Ripsaw is the music for which the islands are best known. A player bends an ordinary handsaw and scrapes its teeth with a knife or a screwdriver, over concertina, guitar and goatskin drum. It sounds a little like paper being torn, and that may be how it got its name. Islanders who had worked in the Bahamas also brought home Junkanoo.",
   },
   VI: {
     broadcaster: "WTJX (Virgin Islands Public Broadcasting System)",
     languages: ["English", "Virgin Islands Creole", "Spanish"],
     today:
-      "Three islands, three moods: business talk in Saint Thomas, more farming and more Spanish in Saint Croix, and reggae for the beach crowd in Saint John. Public WTJX brings NPR together with local news, and commercial stations such as WSTA and WSTX host the call-ins that politicians cannot ignore.",
+      "Public WTJX, on FM since January 2015, brings NPR to the islands. WSTA in Charlotte Amalie calls itself the People’s Station. WSTX on Saint Croix has talk by day, much of it led by community leaders and elected officials, and calypso and quelbe at night, and WIVI on Saint John plays classic rock under the name Pirate Radio.",
     history:
-      "The first stations opened in the 1950s under American rules, which is why their call signs start with W. In September 2017 two hurricanes of the highest category struck within two weeks, and for much of the population a battery radio was the only source of information.",
+      "WSTA was the first station in the territory and went on the air on 26 July 1950, with a call sign that starts with W, as in the eastern United States. In September 2017 two hurricanes of the highest category came within two weeks. The first of them, Irma, knocked WTJX off the air for more than two weeks, while WSTA went on broadcasting, as it had when Hugo struck in 1989.",
     sound:
-      "Quelbe, the official traditional music since 2004, is played by scratch bands with flute, banjo, steel triangle and a gourd rasped with a wire comb. Its lyrics gossip about real people. Saint Croix has produced a serious, slow-burning style of roots reggae with followers around the world.",
+      "Quelbe, the official music of the islands since January 2004, is played by scratch bands, today with saxophone or flute, guitar, conga, steel triangle and a dried gourd that is scraped. Its songs comment on what has been going on. Saint Croix has also produced a serious, slow-burning style of roots reggae, above all with the band Midnite, which started in 1989.",
   },
 };

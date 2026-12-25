@@ -3,202 +3,202 @@ import type { StoryBook } from "./types";
 export const latinAmerica: StoryBook = {
   AR: {
     broadcaster: "Radio Nacional Argentina",
-    languages: ["Spanish", "Guaraní", "Quechua"],
+    languages: ["Spanish"],
     today:
-      "Argentines keep the radio on all day, and not in the background. Mitre, Rivadavia, La Red and Radio Con Vos give their star presenters four-hour programs to argue, interview and digress. Public Radio Nacional reaches from the Bolivian border to Antarctica, and FM ranges from cumbia to the patients’ station La Colifata, made in a psychiatric hospital since 1991.",
+      "Argentine radio likes to talk. Mitre, which goes back to 1925, mixes news, opinion and football in Buenos Aires, and Cadena 3 speaks for Córdoba and the provinces. Public Radio Nacional has a channel for folk music, and the city of Buenos Aires owns a station that plays nothing but tango, La 2x4. La Colifata, made by patients of the Borda psychiatric hospital since 1991, calls itself the first of its kind in the world.",
     history:
-      "On 27 August 1920 four young men, later nicknamed the madmen on the roof, transmitted Wagner’s Parsifal from the Coliseo theater in Buenos Aires to a few dozen receivers. It was one of the first broadcasts for the general public anywhere, and the date is Argentina’s radio day.",
+      "On 27 August 1920 a group of medical students led by Enrique Susini broadcast Wagner’s Parsifal from the Coliseo theater in Buenos Aires, one of the first broadcasts for the public anywhere. They have been known as the madmen on the roof ever since. In 1982, during the war over the Falkland Islands, which Argentines call the Malvinas, songs in English vanished from most stations, and rock in Spanish filled the gap.",
     sound:
-      "Tango has its own station in the capital. The provinces answer with chacarera, chamamé from the northeast and cuarteto from Córdoba. When songs in English disappeared from the air during the 1982 war over the Falkland Islands, which Argentines call the Malvinas, local rock got the exposure it had been missing.",
+      "The provinces answer tango with zambas and chacareras from the northwest, with chamamé, in which Guaraní, Spanish and European elements meet to the sound of the accordion and which UNESCO listed in 2020, and with cuarteto, the dance music of Córdoba. Rock & Pop, founded in January 1985, treated local bands as equals of the foreign ones.",
   },
   BO: {
     broadcaster: "Bolivia’s state network (Radio Illimani, Patria Nueva)",
-    languages: ["Spanish", "Aymara", "Quechua", "Guaraní"],
+    languages: ["Spanish", "Aymara", "Quechua"],
     today:
-      "At dawn, Radio San Gabriel in El Alto speaks Aymara to farmers who have been up for an hour already. Bolivia’s dial runs on languages and regions: Fides and Panamericana for national news, church and union stations in the mining towns, and tropical music in the lowlands around Santa Cruz.",
+      "In the countryside, where television reception is poor, radio is still an important source of news. Radio San Gabriel, founded in 1955 by Catholic missionaries, broadcasts from El Alto in Aymara and calls itself the voice of the Aymara people. The Jesuits founded the ACLO network in Sucre, which speaks Quechua and Spanish, and Radio Fides in La Paz, on the air since 1939. The state network Patria Nueva goes back to Radio Illimani of 1933.",
     history:
-      "From the late 1940s tin miners ran their own radio stations, paid for out of their wages. During the military coup of July 1980 they linked up into a chain and went on reporting as soldiers approached, one station falling silent after another. Recordings of those last hours still exist.",
+      "From the late 1940s the tin miners had radio stations of their own. During the military coup of July 1980 these stations passed on news and tried to coordinate resistance from one mining region to another until they were silenced. Fragments recorded between 18 and 22 July have survived. When the state mines laid off their workers after 1985, most of the miners’ stations died as well.",
     sound:
-      "The charango, a small guitar once made from an armadillo shell, leads huayño and tinku, and brass bands pound out morenada for the carnival of Oruro. Los Kjarkas wrote the song that the French group Kaoma turned into Lambada, and won in court.",
+      "The charango is a small guitar that was traditionally made from the shell of an armadillo. The carnival of Oruro, which UNESCO honored in 2001, belongs to the dancers of the diablada and the morenada. Los Kjarkas recorded Llorando se fue, which the French group Kaoma turned into the hit Lambada in 1989 without permission, and French courts confirmed who owned the song.",
   },
   BR: {
     broadcaster: "EBC (Rádio Nacional and Rádio MEC)",
     languages: ["Portuguese"],
     today:
-      "Brazil has around ten thousand licensed stations, about half of them small community ones. CBN and BandNews do rolling news, Jovem Pan politics and pop, Itatiaia rules Belo Horizonte and Gaúcha the south. Every weekday evening, stations must still make room for the government news program A Voz do Brasil, on air since 1935.",
+      "Brazil has more than nine thousand stations, nearly half of them small community ones. CBN was the country’s first all-news network, Jovem Pan mixes pop and politics, Itatiaia is the voice of Belo Horizonte and Gaúcha that of the far south. On weekday evenings every station must make room for A Voz do Brasil, the government’s news hour, which began in 1935 and has been compulsory since 1938.",
     history:
-      "The first official broadcast was the president’s speech on the centenary of independence, 7 September 1922. The scientist Edgard Roquette-Pinto founded Rádio Sociedade in Rio the next year to teach rather than sell. By the 1940s, Rádio Nacional’s serials and live orchestras were the country’s shared dream life.",
+      "Broadcasting began on 7 September 1922, a hundred years after independence, with a speech by President Epitácio Pessoa. In April 1923 Edgar Roquette-Pinto and other scientists founded the Rádio Sociedade in Rio de Janeiro, a station meant to teach rather than to sell. In 1936 he gave it to the ministry of education on condition that it stay educational, and it lives on as Rádio MEC. Rádio Nacional, its neighbor in Rio, ruled the 1940s and 1950s with serials, orchestras and shows in front of an audience.",
     sound:
-      "Sertanejo, the country music of the interior, leads the charts. Forró needs an accordion and June bonfires, samba belongs to Rio and Bahia, and late-night FM keeps bossa nova and MPB. For the full effect, find a football match and wait for the commentator to stretch one short word for half a minute.",
+      "Sertanejo, the country music of the interior, has been the most played style on Brazilian radio since the 1990s. Forró needs an accordion, a drum called zabumba and a triangle, and belongs to the June festivals. Samba has its roots in the Afro-Brazilian communities of Bahia and its home in Rio, and Recife dances to frevo at carnival. For the full effect, find a football match and wait for a goal.",
   },
   CL: {
-    broadcaster: "No state radio; Cooperativa, Bío-Bío and university stations lead",
-    languages: ["Spanish", "Mapudungun"],
+    broadcaster: "Private and university stations, among them Cooperativa and Bío-Bío",
+    languages: ["Spanish"],
     today:
-      "Chile has no state radio, but it trusts its private news stations more than most countries trust anything. Cooperativa’s three-note signature means something has happened, and Bío-Bío, from Concepción, reports from every region. The country is over four thousand kilometers long, so the weather report takes a while.",
+      "Private news stations set the tone in Chile. Cooperativa opposed the dictatorship of Augusto Pinochet and reported on human rights violations when others could not, and its drumroll still means breaking news. Bío-Bío, founded in Concepción in 1966, has kept its distance from the capital. Radio Beethoven, closed in 2019 and rescued by the Catholic University, looks after classical music.",
     history:
-      "The first broadcast was organized by the University of Chile on 19 August 1922. On 11 September 1973, Radio Magallanes transmitted Salvador Allende’s farewell speech from the besieged palace. When the earthquake of February 2010 cut power and telephones, Bío-Bío kept talking through the night and helped people find each other.",
+      "On 19 August 1922 two professors of the University of Chile, Enrique Sazié and Arturo Salazar, sent the country’s first broadcast from the university to the offices of the newspaper El Mercurio. On the morning of 11 September 1973, with troops around the palace, President Salvador Allende spoke to the nation for the last time over Radio Magallanes. After the earthquake of 27 February 2010 Bío-Bío was among the first to return to the air, with listeners phoning in reports while people worried about their relatives.",
     sound:
-      "Violeta Parra collected country songs and presented them on Radio Chilena in the 1950s, which prepared the ground for Víctor Jara and nueva canción. Cueca is unavoidable in September. Los Prisioneros belong to everyone over forty, and trap from Santiago’s suburbs to everyone under twenty.",
+      "From January to September 1954 Violeta Parra had a program of her own on Radio Chilena, and she and Víctor Jara became the great names of the new song movement. The cueca is the national dance and has a day of its own, 17 September. Los Prisioneros gave the 1980s a voice, and their El baile de los que sobran was sung again in the protests of 2019. In 1993 Mapuche activists in Santiago started Wixage anai!, the country’s first fully bilingual program in Spanish and Mapudungun.",
   },
   CO: {
     broadcaster: "RTVC (Radio Nacional de Colombia, Radiónica)",
-    languages: ["Spanish", "Wayuunaiki", "Nasa Yuwe"],
+    languages: ["Spanish"],
     today:
-      "Caracol and RCN, rivals since the 1940s, still dominate Colombian mornings with teams of reporters who talk over one another at speed. Public Radio Nacional explores regional culture and Radiónica plays new music. Hundreds of community stations, and others set up under the peace agreement of 2016, serve rural districts.",
+      "Caracol and RCN, both founded in the late 1940s, have been rivals ever since, and Blu Radio joined them in 2012. Public Radio Nacional plays the music of the regions, and Radiónica has looked after new bands since 2005. Under the peace agreement of 2016 with the FARC guerrillas, twenty public stations went on the air in regions that the war had hit. More than twenty others belong to Indigenous communities.",
     history:
-      "In 1947 a young priest, José Joaquín Salcedo, built a transmitter in the mountain village of Sutatenza and used it to teach farmers to read. His network grew into one of the largest distance-learning projects in the world. From 1994 the program Las voces del secuestro let families send messages to relatives held hostage in the jungle.",
+      "In 1947 the priest José Joaquín Salcedo opened a station in the mountain town of Sutatenza to teach farmers to read, with a 90-watt transmitter that his brother had built. By 1978 Radio Sutatenza was the largest network for rural education in Latin America. In 1994 the journalist Herbin Hoyos, who had been a hostage himself for 17 days, started Las voces del secuestro, in which families sent messages to relatives held in the jungle. It was on the air until 2018.",
     sound:
-      "Vallenato, all accordion and heartbreak, comes from the Caribbean side, as does cumbia. Cali dances salsa faster than anyone, Cartagena has champeta and its giant sound systems, and the Pacific coast plays currulao on the marimba. Medellín contributes reggaetón for export.",
+      "Vallenato, all accordion and storytelling, comes from the Caribbean side and is on UNESCO’s list of traditions in need of urgent protection. Cumbia began on the same coast, and Cartagena has champeta. Cali calls itself the capital of salsa. On the Pacific the currulao is played on the marimba, a wooden xylophone that resembles the African balafon.",
   },
   EC: {
     broadcaster: "Radio Pública del Ecuador",
     languages: ["Spanish", "Kichwa", "Shuar"],
     today:
-      "Three landscapes shape the dial. Guayaquil’s stations are fast and fond of football, Quito’s more formal, and in the Andes Kichwa-language community radio, such as that of the ERPE schools in Riobamba, mixes news with farming advice. In the Amazon, stations relay messages from families in river settlements.",
+      "More than three hundred stations share the dial. ERPE in Riobamba, founded in 1962 by Bishop Leonidas Proaño as a school on the air for farmers, became a training ground for Kichwa-speaking broadcasters, and during the uprising of 1990 Indigenous leaders occupied its studios. In the Amazon the Shuar have had a station of their own, La Voz de Arutam in Sucúa. HCJB, the “Voice of the Andes”, still broadcasts from Quito, in Spanish and partly in Kichwa.",
     history:
-      "HCJB, the first missionary station in the world, went on air in Quito on Christmas Day 1931. In February 1949, Radio Quito staged The War of the Worlds as if it were news. When listeners discovered that the Martians were actors, a mob burned the building down, and several people died.",
+      "HCJB, the first Christian missionary station in the world, made its first broadcast in Quito on Christmas Day 1931, when only six receivers in the country could pick it up. In February 1949 Radio Quito staged The War of the Worlds as if it were news and set off a panic. When the truth came out, hundreds of people attacked the station and the newspaper that owned it, and people died in the fire. It was two years before Radio Quito returned to the air.",
     sound:
-      "The pasillo, slow, sad and in waltz time, is the national song. Julio Jaramillo, who recorded thousands of songs, is still requested daily, and his birthday, 1 October, is the day of the pasillo. The Andes add sanjuanito for the June solstice, and Esmeraldas the marimba.",
+      "The pasillo, a descendant of the waltz, is considered the national style and has been on UNESCO’s list since 2021. Julio Jaramillo recorded more than 2,200 songs, and his birthday, 1 October, is the day of the pasillo. The Andes add the sanjuanito, a dance linked above all with the people of Otavalo, and Esmeraldas on the coast the marimba, which is sometimes even played in church.",
   },
   GY: {
     broadcaster: "NCN (National Communications Network)",
-    languages: ["English", "Guyanese Creole", "Hindi", "Makushi"],
+    languages: ["English", "Makushi"],
     today:
-      "Guyana faces the Caribbean rather than South America, and its radio follows cricket, soca and Bollywood. State-owned NCN runs Voice of Guyana and several other channels, and private stations are still fairly new. Inland, Radio Paiwomak in Annai broadcasts to Makushi villages in the savannah.",
+      "Guyana is the only country in South America with English as its official language, and its radio looks toward the Caribbean. State-owned NCN runs Voice of Guyana, the music station Hot FM and a second channel. In Annai, in the savannas of the interior, Radio Paiwomak serves the villages in Makushi. It is known as the country’s first Indigenous community station.",
     history:
-      "Station ZFY served British Guiana from the late 1930s, and Radio Demerara joined it in 1951. After both were nationalized, the state was the only broadcaster for about thirty years. Private licenses were finally issued in 2011.",
+      "In the 1920s the BBC reached British Guiana’s listeners through telephone lines. Shortwave broadcasting came back in 1935 because people wanted cricket commentary. In 1938 two small stations merged into ZFY, which was later renamed Radio Demerara. The government took over the second service in 1968 and Radio Demerara in 1979. In 2009 the Court of Appeal ruled that the state’s monopoly was unlawful, and private licenses followed from 2011, amid complaints about who received them.",
     sound:
-      "Early mornings start with devotional music for Hindus, Muslims and Christians, in fair turns. Chutney keeps weddings going, calypso comments on politics before Mashramani in February, and Eddy Grant, born in Plaisance on the coast, is claimed with pride.",
+      "Calypso singers comment on politics in yearly contests, and Mashramani on 23 February fills the streets with costumes, steel bands and calypso. Chutney flourished mostly in Trinidad at first, because the media at home gave Indian culture little room in the 1970s and 1980s. Eddy Grant, born in Plaisance, made Electric Avenue a world hit.",
   },
   PY: {
     broadcaster: "Radio Nacional del Paraguay",
     languages: ["Guaraní", "Spanish"],
     today:
-      "Paraguay is the one country in the Americas where most people, whatever their ancestry, speak an Indigenous language. On air that means Guaraní, Spanish and above all jopará, a mixture of both. Ñandutí and Monumental lead the news in Asunción, and rural stations open before sunrise, when the first mate goes round.",
+      "Radio is the main source of news in Paraguay, and it comes in two languages: Radio Nacional broadcasts in Spanish and in Guaraní. Most Paraguayans, whatever their ancestry, understand Guaraní, and in everyday life many speak jopará, named after the Guaraní word for mixture, which borrows freely from Spanish. Monumental in Asunción has a short news bulletin every hour and interviews in between.",
     history:
-      "Humberto Rubin’s Radio Ñandutí let ordinary people speak on air under the dictatorship of Alfredo Stroessner. It was attacked by a crowd, jammed and finally closed in 1987. It reopened after the regime fell in February 1989 and has been a national institution since.",
+      "Humberto Rubin’s Radio Ñandutí was a thorn in the side of the dictator Alfredo Stroessner. In the spring of 1986 men from the ruling party attacked it, the government had it closed for thirty days, and at the end of the year a phantom transmitter drowned its commercials in Christmas music. In January 1987 Rubin suspended the broadcasts. After the coup of February 1989 the station came back and was soon the leading source of news again.",
     sound:
-      "The harp is the national instrument, and it can imitate a bellbird or a train. José Asunción Flores invented the guarania in 1925, a slow, dreamlike song style that UNESCO recognized in 2024. The Paraguayan polka, which has little to do with Bohemia, gets people out of their chairs.",
+      "The harp, brought by the Spaniards and adopted in the Jesuit missions, is the national instrument. José Asunción Flores created the guarania in 1925, a slow and dreamy style that UNESCO recognized in December 2024. The Paraguayan polka has little to do with the European one: it sets a rhythm of three against a rhythm of two.",
   },
   PE: {
     broadcaster: "Radio Nacional del Perú (IRTP)",
     languages: ["Spanish", "Quechua", "Aymara", "Asháninka"],
     today:
-      "RPP is the station a taxi driver has on when something happens, and it has correspondents everywhere. Radio Nacional broadcasts the news program Ñuqanchik in Quechua, and in the Amazon stations send messages between settlements that have no road. Lima’s FM is split between cumbia, salsa, ballads and rock in Spanish.",
+      "RPP turned from radio dramas to news in 1978, and its signal covers 97 percent of the country. The public broadcaster has a news program in Quechua, Ñuqanchik, which was the first of its kind at the end of 2016, another in Aymara and a magazine in Asháninka. Radio Filarmonía in Lima keeps classical music going with the help of its listeners.",
     history:
-      "Station OAX opened in Lima in June 1925. In the 1950s, migrants from the Andes rented airtime in the hours before dawn, when it was cheap, to play huaynos and announce parties in their home villages. That made them visible in a capital that preferred not to notice.",
+      "Station OAX in Lima was opened by President Augusto B. Leguía on 20 June 1925, soon went bankrupt and was taken over by the state in September 1926. It is the ancestor of today’s Radio Nacional. For people who had moved down from the Andes the capital had little airtime at first: the pioneering program of Andean folk music went out before dawn and without a sponsor. Yet huayno records sold so well among them that the genre came to lead the market.",
     sound:
-      "When Andean melodies met electric guitars and Colombian cumbia, the result was chicha, the sound of the new Lima. Oil towns in the jungle developed their own psychedelic version. Afro-Peruvian music, with its wooden box drum, the cajón, and criollo waltzes complete the national program.",
+      "In the 1960s bands in the oil towns of the Amazon joined the five-note melodies of the Andes to cumbia and the electric guitar. The result is called chicha, and Juaneco y Su Combo from Pucallpa are among its classic names. The coast has the criollo waltz, adapted from the European one, and the cajón, a wooden box on which the player sits, the most widely used instrument of Afro-Peruvian music.",
   },
   SR: {
     broadcaster: "SRS (Stichting Radio-omroep Suriname)",
-    languages: ["Dutch", "Sranan Tongo", "Sarnami", "Javanese", "Saramaccan"],
+    languages: ["Dutch", "Sranan Tongo", "Javanese"],
     today:
-      "Turn the dial in Paramaribo and you cross continents: Dutch news, Hindi film songs on Radika, Javanese programs on Garuda, Sranan Tongo jokes on Apintie. Stations were often founded by or for one community, but everybody borrows from the others. Listeners in the Netherlands follow online.",
+      "Turn the dial in Paramaribo and you cross continents. Apintie speaks Dutch and Sranan Tongo, the creole language that everybody understands. Garuda is made for the descendants of immigrants from Java and carries programs from Indonesia, and Radika plays music from Indian films.",
     history:
-      "Regular radio started with AVROS in the 1930s. Radio Apintie, named after a drum that Maroons use to send messages, opened in 1958. In December 1982 the military burned down two stations and killed fifteen opponents, among them the broadcaster and sportsman André Kamperveen.",
+      "Charles Vervuurt and his son Eddy founded Radio Apintie, named after a talking drum, in August 1958. In September 1982 the military rulers took it off the air. On the night of 7 December soldiers burned down two private stations, ABC and Radika, and in the hours that followed fifteen opponents were killed in Fort Zeelandia, among them the owner of ABC, André Kamperveen, a former football star and minister. Apintie returned in 1984.",
     sound:
-      "Kaseko, with its rolling snare and brass, is the national party music and a cousin of calypso and jazz. Kawina is older and sung in call and response. Baithak gana came with laborers from India, and aleke with Maroon youth on the Cottica river.",
+      "Kaseko is the national dance music, with a very large bass drum called skratji, snare drum, saxophone and trumpet. Its name probably comes from French words for breaking the body. Kawina goes back to the 1860s, after the abolition of slavery, and is played on many drums. Baithak gana mixes Hindustani folk music with the Caribbean, and Maroon musicians have aleke.",
   },
   UY: {
     broadcaster: "Radio Uruguay (Radiodifusión Nacional, SODRE)",
     languages: ["Spanish"],
     today:
-      "Uruguay takes its radio slowly. El Espectador, Sarandí, Carve and Del Sol offer hours of conversation, and public service Radio Uruguay has separate channels for news, classical music, tango and folklore, and new Uruguayan music. Radio Clarín plays nothing but tango and folk songs, as it has for generations.",
+      "Sarandí has long been a leader in news and conversation. The public broadcaster runs four stations, among them Clásica and Babel, which plays music from all over the world. Radio Clarín, on 580 AM, has specialized in tango and folk music since 1958 and gives Carlos Gardel a place in every even hour.",
     history:
-      "The state founded its broadcasting service SODRE in 1929, with an orchestra and a record library, one of the earliest public cultural broadcasters in the Americas. Everyone knows the voice of Carlos Solé, whose commentary on Uruguay’s victory over Brazil in the World Cup of 1950 is replayed to this day.",
+      "The state founded its broadcasting service SODRE in 1929, with a symphony orchestra, a ballet and a choir, and its first station went on the air on 1 April 1930. The voice of football was Carlos Solé. In 1950 he described the World Cup final in Rio de Janeiro, in which Uruguay beat Brazil, and he worked for Radio Sarandí until his death in 1975.",
     sound:
-      "Candombe, three sizes of drum walking down a street, was brought by enslaved Africans and is played in Montevideo every weekend. Carnival lasts more than a month and has its own art form, the murga, a satirical choir in face paint. La cumparsita, the best-known tango of all, was written here.",
+      "Candombe is played on three drums called chico, repique and piano, goes back to enslaved Africans and has been on UNESCO’s list since 2009. In February the drummers parade through Montevideo. Carnival also has the murga, a form of musical theater. La cumparsita, the best-known tango of all, was written in 1916 by Gerardo Matos Rodríguez, an architecture student of eighteen, and first played in a Montevideo café.",
   },
   VE: {
     broadcaster: "RNV (Radio Nacional de Venezuela)",
-    languages: ["Spanish", "Wayuunaiki", "Warao"],
+    languages: ["Spanish"],
     today:
-      "The state runs a large network, including channels for classical, folk and Indigenous music, beside what remains of a once powerful private sector. Many commercial stations have lost their licenses since 2009, and news programs have moved to the internet. Baseball season, from October to January, is the time of truce.",
+      "Radio Nacional, founded in 1936, is run by the information ministry. Private news radio has lost much of its ground: the organization Espacio Público counted about 180 news stations that went off the air between 2009 and 2019, and more were closed in the years that followed, 2026 included. In the far west, Radio Fe y Alegría in Paraguaipoa works to keep the culture of the Wayuu people alive.",
     history:
-      "Regular broadcasting began in Caracas around 1930, and Radio Nacional followed in 1936. The golden age had comedies, serials and live orchestras in studios with seats for the public. In 2009 the regulator closed more than thirty stations in a single weekend.",
+      "Broadcasting began in Caracas in 1926, with a station called AYRE that did not last long. Radio Caracas went on the air in December 1930 and was the oldest station in the country until the government had it shut down in 2023. At the beginning of August 2009 the authorities ordered 32 radio and two television stations off the air. They spoke of licensing rules, the Committee to Protect Journalists of a pretext for silencing critical voices.",
     sound:
-      "Joropo from the plains needs only harp, cuatro and maracas to sound like horses. Simón Díaz collected its milking songs and wrote Caballo viejo. From October to Christmas, gaita from Maracaibo takes over completely, with the furro, a drum that growls when its stick is rubbed.",
+      "Joropo, born on the plains and played with harp and maracas, joined UNESCO’s list in 2025. Simón Díaz made the milking songs of the plains famous and wrote Caballo viejo. Gaita from Maracaibo is the sound of Christmas, driven by the furro, a drum covered with goatskin.",
   },
   BZ: {
     broadcaster: "No public radio since 1998; Love FM and KREM lead",
-    languages: ["English", "Belizean Kriol", "Spanish", "Garifuna", "Q’eqchi’"],
+    languages: ["English", "Spanish", "Garifuna"],
     today:
-      "Belize is the only English-speaking country in Central America, and its radio leans toward the Caribbean. Love FM covers the whole country, KREM is outspoken, and smaller stations speak Spanish in the north, Garifuna in Dangriga and Mayan languages in Toledo. Announcers slide into Kriol as soon as the formal part is over.",
+      "Belize is the only country in Central America with English as its official language, though many people speak Kriol, Spanish or a Mayan language at home. Love FM, on the air since Valentine’s Day 1993, was the first private station to cover the whole country, and KREM is its great rival. In Dangriga the National Garifuna Council set up Radio Hamalali in 2002 to promote the Garifuna language every day.",
     history:
-      "Government radio began in the 1930s and was known to generations as Radio Belize. KREM became the first private station in November 1989, Love FM followed in the early 1990s, and the public broadcaster went off the air at noon on 30 November 1998.",
+      "The government’s station signed on in the 1930s as ZIK 2 and was later called Radio Belize. KREM opened on 17 November 1989 and calls itself the country’s first private station. In the autumn of 1998 Radio Belize guided the nation through Hurricane Mitch, and at noon on 30 November it was shut down for good.",
     sound:
-      "Punta rock, invented in Dangriga around 1980, plugs Garifuna drums into electric guitars. Andy Palacio returned to the acoustic roots on his album Wátina in 2007, months before his death. Brukdown, played on accordion, banjo and the jawbone of an ass, comes from the logging camps.",
+      "Punta rock was created by Pen Cayetano in Dangriga, the first Garifuna settlement in the country. Andy Palacio went back to the roots with Garifuna musicians of several generations on his album Wátina in 2007 and died in January 2008. Brukdown comes from the logging camps, with banjo, accordion and the jawbone of a donkey.",
   },
   CR: {
     broadcaster: "SINART (Radio Nacional de Costa Rica)",
-    languages: ["Spanish", "Limonese Creole", "Bribri"],
+    languages: ["Spanish", "Bribri"],
     today:
-      "Football, traffic and polite argument keep Costa Rican radio busy. Monumental and Columbia are the news and sports names, public Radio Nacional plays Latin American music that nobody else does, and a network of small cultural stations serves farming and Indigenous areas in the voices of the people who live there.",
+      "Columbia, on the air since 1947, is the station for football. When the state put the frequencies up for auction in 2025, Columbia and many others refused to pay the price, and in February 2026 the constitutional court annulled the whole procedure. Small cultural stations serve the regions: in the south, La Voz de Talamanca has been working for the language and the culture of the Bribri people since 1979.",
     history:
-      "Amando Céspedes Marín, a photographer in the town of Heredia, started a tiny shortwave station, TI4NRH, in the late 1920s. Letters from listeners arrived from all over the world. After the civil war of 1948 the country abolished its army, and radio schools became one of its peaceful projects.",
+      "Amando Céspedes Marín of Heredia began in January 1927 with five watts, and hardly anybody heard him. In May 1928 he turned to shortwave, and his TI4NRH, one of the first shortwave broadcasting stations in Latin America, was heard far away. Listeners helped to pay for stronger transmitters. After a civil war in 1948 the country abolished its army.",
     sound:
-      "Marimba is for patron-saint festivals in Guanacaste. The Caribbean port of Limón has a calypso of its own, and Walter Ferguson, who recorded his songs on cassettes in Cahuita, is its great poet. Cumbia here is danced as swing criollo, with small jumps, and is now national heritage.",
+      "Guanacaste in the northwest has the best-known folk traditions, and the marimba is popular all over the country. The Caribbean port of Limón has a calypso of its own, and Walter Ferguson of Cahuita, who recorded his songs on cassettes one by one, was its king. Cumbia mixed with American swing became the swing criollo. Both have been national heritage since 2012.",
   },
   SV: {
     broadcaster: "Radio Nacional de El Salvador",
     languages: ["Spanish"],
     today:
-      "About three hundred stations fit into a country you can cross in a few hours. YSKL owns football, others live on ballads, cumbia, evangelical preaching or news from relatives in the United States, where a large part of the nation now lives. Community stations in the former war zones have kept their independence.",
+      "Hundreds of commercial stations share a small country. YSUCA, the station of the Jesuit university, stands for human rights and memory. The community stations united in ARPAS are in trouble: a law of May 2025 takes thirty percent of all support from abroad, and several of them were about to close.",
     history:
-      "In the late 1970s, the Sunday sermons of Archbishop Óscar Romero, broadcast by the Catholic station YSAX, were heard in most homes, and the transmitter was bombed repeatedly. During the civil war, the rebels’ Radio Venceremos worked from caves in Morazán. Its equipment is now in a museum at Perquín.",
+      "The state station went on the air on 1 March 1926. In the late 1970s the Sunday sermons of Archbishop Óscar Romero, broadcast by the church station YSAX, were the most popular program in the country, except when the transmitter had been bombed off the air. He was murdered in March 1980. Radio Venceremos, the voice of the rebels, began in January 1981 and worked from a cave for a time. A studio with its original equipment can be seen in the museum at Perquín.",
     sound:
-      "Salvadoran cumbia is brassy and quick, with Orquesta San Vicente as the classic name. In the east, chanchona groups are named after the big bass that anchors their fiddles and guitars. The xuc, a dance created in the 1940s, returns every year for school festivals.",
+      "Salvadoran cumbia has its classics in Orquesta San Vicente and the Hermanos Flores. In the east, chanchona groups are named after their double bass, which joins two guitars and two violins. The xuc, created by Paquito Palaviccini, was declared the national dance in the 1940s.",
   },
   GT: {
     broadcaster: "TGW (La Voz de Guatemala)",
-    languages: ["Spanish", "K’iche’", "Q’eqchi’", "Kaqchikel", "Mam"],
+    languages: ["Spanish", "Kaqchikel", "Mam", "K’iche’", "Achi"],
     today:
-      "Guatemala speaks more than twenty Mayan languages, but the law long gave their speakers no place on the dial. In 2021 the Inter-American Court of Human Rights ordered the state to change that. Meanwhile village stations carry on with small transmitters, beside big commercial networks such as Emisoras Unidas and Sonora.",
+      "More than a hundred community stations broadcast in Guatemala, many of them in Mayan languages, but the law gives Indigenous communities no explicit right to a frequency. In 2021 the Inter-American Court of Human Rights decided in favor of four Maya communities whose stations had been denied licenses or raided, and told the state to change its rules. Emisoras Unidas, which began in Retalhuleu in 1964, and Sonora are the big names for news.",
     history:
-      "TGW, the state’s Voice of Guatemala, opened in September 1930. In 1954 the CIA used a fake rebel station, La Voz de la Liberación, to spread rumors of an advancing army, and the elected president resigned within days. The case is still studied as a lesson in propaganda.",
+      "TGW, the Voice of Guatemala, was opened by President Lázaro Chacón on 15 September 1930. In May 1954 the CIA put a station called La Voz de la Liberación on the air. It claimed to be hidden in the Guatemalan jungle, but its programs were made in Miami. It reported on rebel troops closing in on the capital, while the state’s own transmitter was silent for weeks because of a new antenna. On 27 June President Jacobo Árbenz stepped down in a speech on the radio.",
     sound:
-      "The marimba is the national instrument, played by up to seven people at a time, and TGW has always broadcast it. Look for Sara Curruchich, who sings in Kaqchikel, for Garifuna drums from Livingston on the Caribbean coast, and for the tortoise shells and carols of the December posadas.",
+      "Modern marimba bands use two instruments, one for three players and one for four, with drums and a string bass. Luna de Xelajú by Paco Pérez is a kind of unofficial anthem. Sara Curruchich sings in Kaqchikel and Spanish. Rattles made of tortoise shells go back to the Maya.",
   },
   HN: {
     broadcaster: "Radio Nacional de Honduras",
-    languages: ["Spanish", "Garifuna", "Miskito"],
+    languages: ["Spanish"],
     today:
-      "HRN and Radio América are the national giants, with news in the morning and football at night. Outside the cities, Jesuit-run Radio Progreso and small Garifuna and Lenca stations report on land and rivers, at some risk. Along the northern coast the music turns Caribbean.",
+      "HRN, on the air since 1933, is the best-known name for news. The Jesuits’ Radio Progreso in the town of El Progreso stands up for human rights and has paid for it: its people have been threatened again and again, and in 2014 its marketing manager was murdered. Garifuna and Lenca organizations run small stations of their own. One of them, Faluma Bimetu in Triunfo de la Cruz, was looted and set on fire in January 2010 and rebuilt with help from abroad.",
     history:
-      "The first transmitter belonged to a banana company, in 1928. HRN, the most famous name on the dial, was founded in Tegucigalpa on 1 November 1933 by a married couple, Rafael Ferrari and Rosario Sagastume. During the coup of June 2009, Radio Globo went on criticizing the new authorities until soldiers took its equipment, and then continued on the internet.",
+      "In 1928 a banana company, the Tela Railroad Company, opened a station for its own announcements, with pianists, singers and marimba bands. HRN followed in Tegucigalpa on 1 November 1933: Rafael Ferrari had sold everything he owned to get it started. After the army had removed the president in June 2009, Radio Globo went on criticizing the new rulers. On 28 September soldiers and police raided it and took its equipment, and it continued on the internet from a hidden studio.",
     sound:
-      "Punta is Garifuna mourning music that became a dance hit: Banda Blanca’s Sopa de caracol went to the top of the Latin charts in 1991. Guillermo Anderson wrote the gentle songs that Hondurans sing abroad. Conjunto de cuerdas, rustic strings and fiddle, holds on in the highlands.",
+      "Punta, the music of the Garifuna, became an international hit with Banda Blanca’s Sopa de caracol, a song by the Belizean Chico Ramos that reached the top of the Latin charts in the United States in 1991. Guillermo Anderson’s En mi país is something like a second national anthem.",
   },
   NI: {
     broadcaster: "Radio Nicaragua",
-    languages: ["Spanish", "Miskito", "Creole English"],
+    languages: ["Spanish"],
     today:
-      "Two Nicaraguas share the airwaves. The Pacific side is Spanish-speaking and close to the government, whose Radio Ya leads the ratings. On the Caribbean coast stations use Miskito and Creole English. Many independent and Catholic stations have been closed since 2018, and their journalists now broadcast online from Costa Rica.",
+      "Radio is the greatest source of news for most Nicaraguans. Radio Nicaragua, La Nueva Radio Ya and Radio Sandino all stand on the side of the Sandinista government. Others have had to go: in August 2022 the authorities closed at least 17 local radio and television stations, Catholic ones among them, and many journalists have fled, most of them to Costa Rica. On the Caribbean coast the university URACCAN runs community stations in several towns.",
     history:
-      "Radio Sandino was the rebels’ hidden station in the last years of the Somoza dictatorship, telling fighters where to go and listeners how to clean a rifle. After victory in 1979, radio was used for the literacy campaign that sent students into the countryside.",
+      "Radio Sandino began in 1977 or 1978 as the voice of the Sandinista rebels. Songs by Carlos Mejía Godoy explained how to use, take apart and reassemble the rifles captured from Somoza’s National Guard. Radio Ya was founded in April 1990 on the side of the Sandinistas. When its director broke with them, the party took the station over in 1999.",
     sound:
-      "Even weapons training came with music by the brothers Carlos and Luis Enrique Mejía Godoy, who also wrote a peasant mass. The arched marimba belongs to Masaya, and in May the port of Bluefields dances around a tree to palo de mayo. Older listeners love the country tales of Pancho Madrigal.",
+      "Carlos Mejía Godoy also composed a peasant mass, which was first performed in 1975 and banned from church services within days. In May the port of Bluefields dances to palo de mayo, an Afro-Nicaraguan tradition. Generations grew up with the country tales of Pancho Madrigal, written for the radio by Fabio Gadea Mantilla.",
   },
   PA: {
     broadcaster: "SERTV (Radio Nacional, Crisol FM)",
-    languages: ["Spanish", "Ngäbere", "Guna", "Panamanian Creole"],
+    languages: ["Spanish", "Guna"],
     today:
-      "A long, thin country with a canal through the middle has two capitals of sound. Panama City listens to news, salsa and urban music, while the inland provinces live on accordions. State radio covers culture and the regions, and Guna and Ngäbe communities have programs in their own languages.",
+      "The public broadcaster SERTV has two radio stations, Radio Nacional and Crisol FM, beside more than a hundred commercial ones. Guna broadcasters speak Dulegaya, their own language, as well as Spanish. In 2021 the ministry of education gave school lessons in Guna over Radio Nacional. In the Ngäbe-Buglé region young people have been setting up community stations.",
     history:
-      "For most of the twentieth century there were two radio worlds here. The American forces’ station in the Canal Zone broadcast in English until the bases closed in 1999, and young Panamanians picked up jazz, rock and soul from it.",
+      "Broadcasting began in 1922. For most of the twentieth century there was a second radio world here, made by and for the American forces in the Canal Zone. NBC sent programs to a station in Panama from September 1941, and the military network was later called the Southern Command Network. It stopped broadcasting on 1 July 1999, half a year before the canal was handed over to Panama.",
     sound:
-      "Descendants of West Indian canal workers translated Jamaican dancehall into Spanish in the 1980s. Nando Boom and El General made the records, and Puerto Rico turned the idea into reggaetón. Música típica, with accordion and a wailing female voice called the saloma, is the other national passion, and Rubén Blades belongs to both worlds.",
+      "Descendants of the West Indian workers who built the canal turned Jamaican dancehall into reggae en español in the 1980s, with El General and Nando Boom as pioneers, and Puerto Rico later made reggaeton out of it. Típico, also called pindín, has relied on the accordion since the 1940s. In the tamborito a woman leads the song and a clapping chorus answers over three drums. Rubén Blades, born in Panama City, is the great name of salsa.",
   },
   MX: {
     broadcaster: "IMER and Radio Educación",
-    languages: ["Spanish", "Nahuatl", "Maya", "Mixtec", "Zapotec"],
+    languages: ["Spanish", "Nahuatl", "Mixtec", "Tlapanec"],
     today:
-      "Mexico has close to two thousand stations. Grupera and norteño formats lead almost everywhere, news networks such as Fórmula and W fight for the morning, and public IMER covers jazz, rock and classical music. More than twenty stations broadcast in Indigenous languages, the first of them since 1979 in the mountains of Guerrero.",
+      "Mexico has about two thousand stations, most of them commercial. The federal government runs the stations of IMER, Radio Educación and a network of cultural stations that speak thirty-one Indigenous languages. The first of these opened in May 1979 in the mountains of Guerrero, in Nahuatl, Mixtec, Tlapanec and Spanish. W Radio and Radio Fórmula stand for news and talk. On Sunday evenings at ten all stations carry La Hora Nacional, which has been on the air since 25 July 1937.",
     history:
-      "The first broadcasts took place in Mexico City and Monterrey in the autumn of 1921. XEW opened in September 1930, called itself the voice of Latin America and launched Agustín Lara and Pedro Vargas. Near the American border, giant transmitters sold miracle cures and later rock and roll to the whole continent.",
+      "In the autumn of 1921 there were broadcasts in Mexico City on 27 September and in Monterrey on 9 October. XEW, “the Voice of Latin America from Mexico”, opened in September 1930, the month in which Agustín Lara began his career on the radio. John R. Brinkley, who had grown rich by transplanting goat glands into men, began the era of the border blasters: giant transmitters on the Mexican side that covered large parts of the United States, to the annoyance of the stations there.",
     sound:
-      "Every region has its instrument: harp and jarana in Veracruz, violins in the Huasteca, tuba and clarinets in Sinaloa, accordion along the northern border. Young singers have rebuilt the corrido with trombones and streetwise lyrics. On Sunday nights at ten, all stations carry La Hora Nacional, on air since 1937.",
+      "Veracruz has the harp and a small guitar called jarana, the Huasteca the violin, Sinaloa its brass bands with tuba, and the northern border the accordion. Since the late 2010s young singers such as Natanael Cano and Peso Pluma have brought old corrido instruments together with rap: this is called corridos tumbados.",
   },
 };
