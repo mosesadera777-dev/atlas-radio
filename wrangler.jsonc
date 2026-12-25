@@ -1,11 +1,17 @@
 // Cloudflare deployment settings for Atlas Radio.
 // "name" must match the Worker name you give in the Cloudflare dashboard.
 {
+  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "atlas-radio",
+  "main": "./worker/index.ts",
   "workers_dev": true,
   "compatibility_date": "2026-12-04",
   "assets": {
     "directory": "./out",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Pages and files are served straight from the edge. Only the
+    // now-playing service runs code.
+    "run_worker_first": ["/api/*"]
   }
 }
