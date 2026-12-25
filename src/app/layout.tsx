@@ -19,7 +19,11 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   manifest: "/manifest.webmanifest",
-  icons: { apple: [{ url: "/icons/v2-apple-touch-icon.png", sizes: "180x180" }] },
+  // Next.js adds favicon.ico, which ends at 48 pixels. Google recommends a larger icon for its results.
+  icons: {
+    icon: [{ url: "/icons/v2-favicon-192.png", sizes: "192x192", type: "image/png" }],
+    apple: [{ url: "/icons/v2-apple-touch-icon.png", sizes: "180x180" }],
+  },
   appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: "black-translucent" },
   formatDetection: { telephone: false },
 };

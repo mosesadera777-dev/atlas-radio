@@ -132,6 +132,10 @@ for (const path of listed) {
   for (const key of ["og:title", "og:description", "og:image", "og:url", "twitter:card"]) if (!page.meta(key)[0]) report(path, `has no ${key}`);
   if (page.meta("og:url")[0] !== url) report(path, `og:url is ${page.meta("og:url")[0]}`);
 
+  const icons = (page.head.match(/<link\b[^>]*rel="icon"[^>]*>/gi) ?? []).map((t) => ({ file: attribute(t, "href")?.split("?")[0] ?? "", size: parseInt(attribute(t, "sizes") ?? "", 10) }));
+  if (!icons.some((i) => i.size > 48)) report(path, "names no icon larger than 48 pixels, which Google recommends");
+  for (const { file } of icons) if (!existsSync(join(OUT, file))) report(path, `names an icon that does not exist: ${file}`);
+
   if (!page.head.includes(`client=ca-${publisher}`)) report(path, "has no AdSense script in the head");
   if (!page.meta("impact-site-verification").length && !/impact-site-verification/.test(page.head)) report(path, "lost the Impact verification tag");
 
