@@ -1,5 +1,6 @@
 import type Hls from "hls.js";
 import type { Station } from "@/types/station";
+import { claimsHls, isHlsAddress, prefersOwnHls } from "@/lib/hls";
 import { resolveStream } from "@/lib/radio-api";
 import { usePlayer, type PlayerStatus } from "@/store/player";
 import { useLibrary } from "@/store/library";
@@ -22,6 +23,7 @@ const get = usePlayer.getState;
 let audio: HTMLAudioElement | null = null;
 let hls: Hls | null = null;
 let hlsRecoveries = 0;
+let ownHls = false; // hls.js could not read the stream, so the browser's own player gets a try
 let loadId = 0; // identifies the latest stream load (cancels stale work)
 let wantPlaying = false; // what the listener asked for
 let retries = 0;
@@ -84,10 +86,6 @@ function halt(status: PlayerStatus) {
   set({ status, attempt: 0 });
 }
 
-function isHlsStream(station: Station, url: string): boolean {
-  return station.hls === 1 || /\.m3u8(\?|#|$)/i.test(url);
-}
-
 function startStream(url: string) {
   const station = get().current;
   if (!station) return;
@@ -104,9 +102,7 @@ function startStream(url: string) {
   }, 300);
   armWatchdog();
 
-  // Safari plays HLS natively. Chrome and Firefox need the hls.js library.
-  const nativeHls = a.canPlayType("application/vnd.apple.mpegurl") !== "";
-  if (isHlsStream(station, url) && !nativeHls) {
+  if ((station.hls === 1 || isHlsAddress(url)) && !ownHls && !prefersOwnHls(a)) {
     // hls.js feeds the player through the browser's own buffer, which the
     // visualizer can read without any CORS setting on the audio element.
     pendingCors = false;
@@ -119,7 +115,8 @@ function startStream(url: string) {
       .then(({ default: HlsLib }) => {
         if (mine !== loadId || !wantPlaying) return; // superseded or stopped
         if (!HlsLib.isSupported()) {
-          scheduleReconnect();
+          if (claimsHls(a)) playDirectly(a, url, station, mine);
+          else scheduleReconnect();
           return;
         }
         const h = new HlsLib();
@@ -137,7 +134,14 @@ function startStream(url: string) {
             h.recoverMediaError();
             return;
           }
-          if (wantPlaying) scheduleReconnect();
+          if (!wantPlaying) return;
+          if (data.type === HlsLib.ErrorTypes.NETWORK_ERROR && claimsHls(a)) {
+            // Some servers do not let scripts read their playlists.
+            ownHls = true;
+            startStream(url);
+          } else {
+            scheduleReconnect();
+          }
         });
 
         h.loadSource(url);
@@ -149,6 +153,10 @@ function startStream(url: string) {
     return;
   }
 
+  playDirectly(a, url, station, mine);
+}
+
+function playDirectly(a: HTMLAudioElement, url: string, station: Station, mine: number) {
   // Ask for CORS access so the visualizer can read the audio. If the server
   // refuses, the 'error' handler retries once without it: playback always wins.
   const useCors = visualizerSupported() && !noCors.has(station.stationuuid);
@@ -180,8 +188,8 @@ function onPlayError(err: unknown) {
 }
 
 function pickUrl(station: Station): string {
-  // Retry the same URL first, then alternate with the freshly looked-up one.
-  return altUrl && retries % 2 === 0 ? altUrl : station.url_resolved;
+  // The address on the page can be weeks old. If it fails, today's is the best bet; after that, take turns.
+  return altUrl && retries % 2 === 1 ? altUrl : station.url_resolved;
 }
 
 function scheduleReconnect() {
@@ -196,6 +204,7 @@ function scheduleReconnect() {
     return;
   }
 
+  ownHls = false;
   retries += 1;
   const delay = Math.min(1000 * 2 ** (retries - 1), 16000); // 1,2,4,8,16 s
   set({ status: "reconnecting", attempt: retries });
@@ -217,6 +226,10 @@ function attach(a: HTMLAudioElement) {
     // Visualizer: only streams loaded with CORS access can be analysed.
     if (loadedWithCors) connectVisualizer(a, loadId);
     else disconnectVisualizer();
+
+    // The station has moved and today's address works: keep that one.
+    const station = get().current;
+    if (station && lastUrl === altUrl) set({ current: { ...station, url_resolved: lastUrl } });
 
     // Save to Recently Played, once per play request, only on real success.
     const cur = get().current;
@@ -317,6 +330,7 @@ export function playStation(station: Station) {
   clearTimers();
   retries = 0;
   altUrl = null;
+  ownHls = false;
   wantPlaying = true;
   set({ current: station, status: "loading", attempt: 0 });
 

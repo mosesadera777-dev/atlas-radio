@@ -2,48 +2,37 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronDown, Globe, Search } from "lucide-react";
-import type { CountryInfo } from "@/types/station";
-import { flagEmoji } from "@/lib/radio-api";
+import { COUNTRIES, getCountry } from "@/lib/countries";
+import { useDismiss } from "@/lib/use-dismiss";
+import CountryPlate from "./CountryPlate";
 
 interface Props {
-  countries: CountryInfo[];
   selected: string; // ISO code, or "" for worldwide
   onSelect: (code: string) => void;
+  /** Shown while no country is selected. Without it the list offers "Any country". */
+  label?: string;
 }
 
-export default function CountryPicker({ countries, selected, onSelect }: Props) {
+const fold = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+export default function CountryPicker({ selected, onSelect, label }: Props) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
-  const boxRef = useRef<HTMLDivElement>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
+  const box = useRef<HTMLDivElement>(null);
+  const input = useRef<HTMLInputElement>(null);
+  useDismiss(open, () => setOpen(false), box);
 
-  // Close on outside click or Escape; focus the search box when opened.
   useEffect(() => {
-    if (!open) return;
-    const onDown = (e: MouseEvent) => {
-      if (boxRef.current && !boxRef.current.contains(e.target as Node)) setOpen(false);
-    };
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
-    };
-    document.addEventListener("mousedown", onDown);
-    document.addEventListener("keydown", onKey);
-    inputRef.current?.focus();
-    return () => {
-      document.removeEventListener("mousedown", onDown);
-      document.removeEventListener("keydown", onKey);
-    };
+    if (open) input.current?.focus();
   }, [open]);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return countries;
-    return countries.filter(
-      (c) => c.name.toLowerCase().includes(q) || c.iso_3166_1.toLowerCase() === q
-    );
-  }, [countries, query]);
+    const q = fold(query.trim());
+    if (!q) return COUNTRIES;
+    return COUNTRIES.filter((c) => fold(c.name).includes(q) || c.code.toLowerCase() === q || fold(c.capital).startsWith(q));
+  }, [query]);
 
-  const current = countries.find((c) => c.iso_3166_1 === selected);
+  const current = getCountry(selected);
 
   function pick(code: string) {
     onSelect(code);
@@ -51,66 +40,55 @@ export default function CountryPicker({ countries, selected, onSelect }: Props) 
     setQuery("");
   }
 
-  const row =
-    "flex w-full items-center gap-3 px-3 py-2 text-left text-sm hover:bg-slate-100 dark:hover:bg-slate-800";
+  const row = "flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-line";
 
   return (
-    <div ref={boxRef} className="relative">
+    <div ref={box} className="relative">
       <button
+        type="button"
         onClick={() => setOpen((o) => !o)}
         aria-haspopup="listbox"
         aria-expanded={open}
-        className="flex h-11 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 text-sm font-medium hover:border-indigo-400 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-indigo-500"
+        className="key min-h-11 w-full justify-start"
       >
-        {current ? (
-          <span className="text-lg leading-none">{flagEmoji(current.iso_3166_1)}</span>
-        ) : (
-          <Globe className="h-4 w-4 text-indigo-500" />
-        )}
-        <span className="max-w-[10rem] truncate">{current ? current.name : "Worldwide"}</span>
-        <ChevronDown className="h-4 w-4 text-slate-400" />
+        {current ? <CountryPlate code={current.code} /> : <Globe className="size-[1.1rem] text-muted" aria-hidden="true" />}
+        <span className="min-w-0 flex-1 truncate text-left">{current ? current.name : (label ?? "Any country")}</span>
+        <ChevronDown className="size-4 text-muted" aria-hidden="true" />
       </button>
 
       {open && (
-        <div className="absolute left-0 z-30 mt-2 w-80 max-w-[90vw] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl dark:border-slate-700 dark:bg-slate-900">
-          <div className="flex items-center gap-2 border-b border-slate-200 px-3 dark:border-slate-700">
-            <Search className="h-4 w-4 text-slate-400" />
+        <div className="panel rise absolute left-0 z-30 mt-2 w-80 max-w-[calc(100vw-2rem)] overflow-hidden bg-raised shadow-xl">
+          <label className="flex items-center gap-2 border-b border-line px-3">
+            <Search className="size-4 text-muted" aria-hidden="true" />
+            <span className="sr-only">Search countries or capitals</span>
             <input
-              ref={inputRef}
+              ref={input}
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search countries…"
-              className="h-11 w-full bg-transparent text-sm outline-none placeholder:text-slate-400"
+              placeholder="Country or capital"
+              className="h-11 w-full bg-transparent text-base outline-none placeholder:text-muted"
             />
-          </div>
-
-          <ul role="listbox" className="max-h-72 overflow-y-auto py-1">
-            {!query && (
-              <li>
-                <button className={row} onClick={() => pick("")}>
-                  <Globe className="h-5 w-5 text-indigo-500" />
-                  <span className="flex-1 font-medium">Worldwide</span>
-                  {selected === "" && <Check className="h-4 w-4 text-indigo-500" />}
+          </label>
+          <ul role="listbox" aria-label="Countries" className="max-h-72 overflow-y-auto py-1">
+            {!query && !label && (
+              <li role="option" aria-selected={selected === ""}>
+                <button type="button" className={row} onClick={() => pick("")}>
+                  <Globe className="size-[1.1rem] text-muted" aria-hidden="true" />
+                  <span className="flex-1 font-medium">Any country</span>
+                  {selected === "" && <Check className="size-4 text-needle" aria-hidden="true" />}
                 </button>
               </li>
             )}
             {filtered.map((c) => (
-              <li key={c.iso_3166_1}>
-                <button className={row} onClick={() => pick(c.iso_3166_1)}>
-                  <span className="text-lg leading-none">{flagEmoji(c.iso_3166_1)}</span>
-                  <span className="flex-1 truncate">{c.name}</span>
-                  <span className="text-xs text-slate-400">
-                    {c.stationcount.toLocaleString()}
-                  </span>
-                  {selected === c.iso_3166_1 && <Check className="h-4 w-4 text-indigo-500" />}
+              <li key={c.code} role="option" aria-selected={selected === c.code}>
+                <button type="button" className={row} onClick={() => pick(c.code)}>
+                  <CountryPlate code={c.code} />
+                  <span className="min-w-0 flex-1 truncate">{c.name}</span>
+                  {selected === c.code && <Check className="size-4 text-needle" aria-hidden="true" />}
                 </button>
               </li>
             ))}
-            {filtered.length === 0 && (
-              <li className="px-3 py-6 text-center text-sm text-slate-400">
-                No country matches “{query}”
-              </li>
-            )}
+            {filtered.length === 0 && <li className="px-3 py-6 text-center text-muted">No country matches “{query}”.</li>}
           </ul>
         </div>
       )}

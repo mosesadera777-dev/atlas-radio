@@ -1,4 +1,5 @@
 import type { Station } from "@/types/station";
+import { useNowPlaying } from "@/store/now-playing";
 import { usePlayer } from "@/store/player";
 
 interface Handlers {
@@ -11,41 +12,32 @@ interface Handlers {
 
 let started = false;
 
-function artworkFor(station: Station): MediaImage[] {
-  const out: MediaImage[] = [];
-
-  const fav = (station.favicon ?? "").trim();
-  if (/^https?:\/\//i.test(fav)) {
-    out.push({ src: fav.replace(/^http:\/\//i, "https://"), sizes: "256x256" });
-  }
-
-  try {
-    const host = new URL(station.homepage).hostname;
-    if (host) {
-      out.push({
-        src: `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=256`,
-        sizes: "256x256",
-      });
-    }
-  } catch {
-    /* no valid homepage */
-  }
-
-  return out;
+function artworkFor(station: Station, cover: string | null): MediaImage[] {
+  if (cover) return [{ src: cover, sizes: "600x600" }];
+  const favicon = (station.favicon ?? "").trim();
+  const own = { src: "/icons/v2-icon-512.png", sizes: "512x512", type: "image/png" };
+  return /^https?:\/\//i.test(favicon)
+    ? [{ src: favicon.replace(/^http:\/\//i, "https://"), sizes: "256x256" }, own]
+    : [own];
 }
 
-function updateMetadata(station: Station | null) {
+/** Lock screens show the song when the station names it, otherwise the station. */
+function updateMetadata() {
   const ms = navigator.mediaSession;
+  const station = usePlayer.getState().current;
   if (!station) {
     ms.metadata = null;
     return;
   }
+  const { stationuuid, track } = useNowPlaying.getState();
+  const song = stationuuid === station.stationuuid ? track : null;
+  const name = station.name.trim();
   try {
     ms.metadata = new MediaMetadata({
-      title: station.name.trim(),
-      artist: station.country || "Live radio",
-      album: "Atlas Radio",
-      artwork: artworkFor(station),
+      title: song?.title ?? name,
+      artist: song ? (song.artist ?? name) : station.country || "Live radio",
+      album: song ? name : "Atlas Radio",
+      artwork: artworkFor(station, song?.artwork ?? null),
     });
   } catch {
     /* some browsers reject odd artwork values; the audio still plays */
@@ -83,13 +75,14 @@ export function initMediaSession(h: Handlers) {
   bind("nexttrack", h.next);
 
   usePlayer.subscribe((state, prev) => {
-    if (state.current !== prev.current) updateMetadata(state.current);
+    if (state.current !== prev.current) updateMetadata();
     if (state.status !== prev.status || state.current !== prev.current) {
       updateState(state.status);
     }
   });
 
-  const s = usePlayer.getState();
-  updateMetadata(s.current);
-  updateState(s.status);
+  useNowPlaying.subscribe(updateMetadata);
+
+  updateMetadata();
+  updateState(usePlayer.getState().status);
 }

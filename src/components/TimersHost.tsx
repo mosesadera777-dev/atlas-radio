@@ -1,18 +1,10 @@
 "use client";
 
 import { useEffect } from "react";
+import { AlarmClock } from "lucide-react";
 import { useTimers } from "@/store/timers";
-import {
-  dismissAlarm,
-  initTimers,
-  snoozeAlarm,
-  startBlockedAlarm,
-  stopAlarm,
-} from "@/lib/timers";
+import { dismissAlarm, initTimers, snoozeAlarm, startBlockedAlarm, stopAlarm } from "@/lib/timers";
 import { initAmbience } from "@/lib/ambience";
-
-const btn =
-  "rounded-full px-4 py-1.5 text-sm font-medium transition-colors";
 
 export default function TimersHost() {
   const alarmState = useTimers((s) => s.alarmState);
@@ -27,60 +19,49 @@ export default function TimersHost() {
   if (alarmState === "idle") return null;
 
   const name = station?.name.trim();
+  const ringing = alarmState === "ringing";
 
   return (
     <div
       role="alertdialog"
       aria-live="assertive"
       aria-label="Alarm"
-      className="fixed inset-x-3 top-3 z-[60] mx-auto max-w-md rounded-2xl bg-indigo-600 p-4 text-white shadow-2xl"
+      className="panel rise fixed inset-x-3 top-3 z-[60] mx-auto max-w-md bg-raised p-4 shadow-2xl"
     >
-      {alarmState === "ringing" ? (
-        <>
-          <p className="text-lg font-bold">⏰ Good morning!</p>
-          <p className="mt-1 text-sm text-indigo-100">
-            {name ? `${name} is fading in…` : "Your radio is starting…"}
-          </p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <button className={`${btn} bg-white text-indigo-700 hover:bg-indigo-50`} onClick={stopAlarm}>
-              Stop
+      <p className="flex items-center gap-2 text-lg font-semibold">
+        <AlarmClock className="size-5 text-needle" aria-hidden="true" />
+        {ringing ? "Good morning" : "Your alarm is due"}
+      </p>
+      <p className="mt-1 text-muted">
+        {ringing
+          ? name
+            ? `${name} is fading in.`
+            : "Your radio is starting."
+          : station
+            ? "Your browser blocked automatic playback. Press Start radio."
+            : "No station was chosen. Pick one and press play."}
+      </p>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {ringing ? (
+          <button type="button" className="key key-main" onClick={stopAlarm}>
+            Stop
+          </button>
+        ) : (
+          station && (
+            <button type="button" className="key key-main" onClick={startBlockedAlarm}>
+              Start radio
             </button>
-            <button className={`${btn} bg-indigo-500 hover:bg-indigo-400`} onClick={snoozeAlarm}>
-              Snooze 5 min
-            </button>
-            <button className={`${btn} text-indigo-100 hover:text-white`} onClick={dismissAlarm}>
-              Keep listening
-            </button>
-          </div>
-        </>
-      ) : (
-        <>
-          <p className="text-lg font-bold">⏰ Alarm!</p>
-          <p className="mt-1 text-sm text-indigo-100">
-            {station
-              ? "Your browser blocked automatic playback. Tap to start the radio."
-              : "No station was chosen. Open Atlas Radio and press play."}
-          </p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {station && (
-              <button
-                className={`${btn} bg-white text-indigo-700 hover:bg-indigo-50`}
-                onClick={startBlockedAlarm}
-              >
-                Start radio
-              </button>
-            )}
-            {station && (
-              <button className={`${btn} bg-indigo-500 hover:bg-indigo-400`} onClick={snoozeAlarm}>
-                Snooze 5 min
-              </button>
-            )}
-            <button className={`${btn} text-indigo-100 hover:text-white`} onClick={dismissAlarm}>
-              Dismiss
-            </button>
-          </div>
-        </>
-      )}
+          )
+        )}
+        {(ringing || station) && (
+          <button type="button" className="key" onClick={snoozeAlarm}>
+            Snooze 5 min
+          </button>
+        )}
+        <button type="button" className="key" onClick={dismissAlarm}>
+          {ringing ? "Keep listening" : "Dismiss"}
+        </button>
+      </div>
     </div>
   );
 }

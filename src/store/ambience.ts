@@ -1,13 +1,14 @@
+import { CarFront, CloudRain, Coffee, Disc3, type LucideIcon } from "lucide-react";
 import { create } from "zustand";
 
 export const AMBIENCE_IDS = ["rain", "vinyl", "cafe", "traffic"] as const;
 export type AmbienceId = (typeof AMBIENCE_IDS)[number];
 
-export const AMBIENCE_META: Record<AmbienceId, { label: string; emoji: string }> = {
-  rain: { label: "Rain", emoji: "🌧️" },
-  vinyl: { label: "Vinyl crackle", emoji: "💿" },
-  cafe: { label: "Café chatter", emoji: "☕" },
-  traffic: { label: "Night traffic", emoji: "🚗" },
+export const AMBIENCE_META: Record<AmbienceId, { label: string; Icon: LucideIcon }> = {
+  rain: { label: "Rain", Icon: CloudRain },
+  vinyl: { label: "Vinyl crackle", Icon: Disc3 },
+  cafe: { label: "Café chatter", Icon: Coffee },
+  traffic: { label: "Night traffic", Icon: CarFront },
 };
 
 interface AmbienceState {

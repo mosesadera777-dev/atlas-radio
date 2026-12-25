@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { CaptionsIcon, X } from "lucide-react";
 import { useCaptions } from "@/store/captions";
 import { usePlayer } from "@/store/player";
 import { LOCALES, localeLabel, resolveLocale } from "@/lib/locales";
@@ -27,19 +28,14 @@ export function CaptionsButton() {
       aria-pressed={open}
       aria-label="Live captions (experimental)"
       title="Live captions (experimental)"
-      className={`rounded-md border px-1.5 py-0.5 text-xs font-bold tracking-wide transition-colors ${
-        open
-          ? "border-indigo-600 bg-indigo-600 text-white"
-          : "border-slate-400 text-slate-500 hover:border-indigo-500 hover:text-slate-900 dark:border-slate-500 dark:text-slate-400 dark:hover:text-white"
-      }`}
+      className={`key-flat ${open ? "bg-line text-ink" : ""}`}
     >
-      CC
+      <CaptionsIcon className={`size-[1.2rem] ${open ? "text-needle" : ""}`} aria-hidden="true" />
     </button>
   );
 }
 
-const small =
-  "rounded-md border border-white/20 px-2 py-1 text-xs text-slate-200 hover:border-white/50 hover:text-white";
+const small = "key min-h-9 px-2.5 text-sm";
 
 export function CaptionsPanel() {
   const open = useCaptions((s) => s.open);
@@ -79,19 +75,19 @@ export function CaptionsPanel() {
     <div
       role="region"
       aria-label="Live captions"
-      className="absolute inset-x-0 bottom-full z-30 border-t border-white/10 bg-slate-950/90 text-white backdrop-blur-md"
+      className="absolute inset-x-0 bottom-full z-30 border-t border-line bg-surface"
     >
       <div className="mx-auto max-w-3xl px-4 py-3">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="mr-auto text-xs font-semibold uppercase tracking-wide text-indigo-300">
-            Live captions · experimental
-          </span>
+          <h2 className="mr-auto text-sm font-semibold">
+            Live captions <span className="font-normal text-muted">(experimental)</span>
+          </h2>
 
           <select
             value={locale}
             onChange={(e) => setCaptionLocale(e.target.value)}
             aria-label="Caption language"
-            className="max-w-[10rem] rounded-md border border-white/20 bg-slate-900 px-2 py-1 text-xs text-white"
+            className="field min-h-9 max-w-[11rem]"
           >
             <option value="auto">Auto ({detected})</option>
             {LOCALES.map((l) => (
@@ -102,34 +98,34 @@ export function CaptionsPanel() {
           </select>
 
           {onDeviceAvailable && (
-            <label className="flex items-center gap-1 text-xs text-slate-200">
+            <label className="flex items-center gap-1.5 text-sm">
               <input
                 type="checkbox"
                 checked={onDevice}
                 onChange={(e) => void setOnDevice(e.target.checked)}
-                className="accent-indigo-500"
+                className="size-4 accent-[var(--needle)]"
               />
               Private
             </label>
           )}
 
-          <button onClick={cycleCaptionSize} className={small} aria-label="Change text size">
+          <button type="button" onClick={cycleCaptionSize} className={small} aria-label="Change text size">
             Aa
           </button>
-          <button onClick={copy} disabled={speech.length === 0} className={`${small} disabled:opacity-40`}>
+          <button type="button" onClick={copy} disabled={speech.length === 0} className={small}>
             {copied ? "Copied" : "Copy"}
           </button>
-          <button onClick={clearCaptions} disabled={lines.length === 0} className={`${small} disabled:opacity-40`}>
+          <button type="button" onClick={clearCaptions} disabled={lines.length === 0} className={small}>
             Clear
           </button>
-          <button onClick={closeCaptions} className={small} aria-label="Turn captions off">
-            ✕
+          <button type="button" onClick={closeCaptions} className={`${small} w-9 px-0`} aria-label="Turn captions off">
+            <X className="size-4" aria-hidden="true" />
           </button>
         </div>
 
         <div className="mt-3 min-h-[4.5rem]">
           {status === "unsupported" && (
-            <p className="text-sm text-slate-300">
+            <p className="text-[0.95rem] text-muted">
               Live captions need desktop Chrome, Edge or Opera (version 135 or newer). They
               transcribe the radio’s audio directly, so no microphone is needed. This browser
               can’t do that yet.
@@ -137,7 +133,7 @@ export function CaptionsPanel() {
           )}
 
           {status === "needs-consent" && (
-            <div className="space-y-3 text-sm text-slate-200">
+            <div className="space-y-3 text-[0.95rem]">
               <p>
                 Captions send the station’s audio to your browser’s speech service (Google for
                 Chrome, Microsoft for Edge) to turn it into text. Turn on <strong>Private</strong>{" "}
@@ -147,11 +143,11 @@ export function CaptionsPanel() {
               <div className="flex gap-2">
                 <button
                   onClick={acceptConsent}
-                  className="rounded-full bg-indigo-600 px-4 py-1.5 text-sm font-medium text-white hover:bg-indigo-500"
+                  className="key key-main"
                 >
                   Turn on captions
                 </button>
-                <button onClick={closeCaptions} className={small}>
+                <button type="button" onClick={closeCaptions} className={small}>
                   Cancel
                 </button>
               </div>
@@ -159,26 +155,26 @@ export function CaptionsPanel() {
           )}
 
           {status === "waiting" && (
-            <p className="text-sm text-slate-300">
+            <p className="text-[0.95rem] text-muted">
               {message || "Press play on a station and captions will appear here."}
             </p>
           )}
 
           {status === "unreadable" && (
-            <p className="text-sm text-slate-300">
+            <p className="text-[0.95rem] text-muted">
               This station doesn’t allow its audio to be transcribed. Many don’t. Try another
               station, ideally a talk or news one.
             </p>
           )}
 
           {status === "downloading" && (
-            <p className="text-sm text-slate-300">{message || "Downloading the language pack…"}</p>
+            <p className="text-[0.95rem] text-muted">{message || "Downloading the language pack…"}</p>
           )}
 
           {status === "error" && (
             <div className="space-y-2 text-sm">
-              <p className="text-red-300">{message}</p>
-              <button onClick={restartCaptions} className={small}>
+              <p className="text-alert">{message}</p>
+              <button type="button" onClick={restartCaptions} className={small}>
                 Try again
               </button>
             </div>
@@ -187,7 +183,7 @@ export function CaptionsPanel() {
           {status === "listening" && (
             <>
               {shown.length === 0 && !interim ? (
-                <p className="text-sm text-slate-300">
+                <p className="text-[0.95rem] text-muted">
                   Listening in {localeLabel(resolveLocale(locale, station))}… captions work best on
                   talk and news, not music.
                 </p>
@@ -196,7 +192,7 @@ export function CaptionsPanel() {
                   <div role="log" aria-live="polite" className="space-y-1">
                     {shown.map((l) =>
                       l.marker ? (
-                        <p key={l.id} className="text-xs text-slate-400">
+                        <p key={l.id} className="text-sm text-muted">
                           {l.text}
                         </p>
                       ) : (
@@ -205,13 +201,13 @@ export function CaptionsPanel() {
                     )}
                   </div>
                   {interim && (
-                    <p aria-hidden="true" className="italic text-slate-400">
+                    <p aria-hidden="true" className="italic text-muted">
                       {interim}
                     </p>
                   )}
                 </div>
               )}
-              {message && <p className="mt-2 text-xs text-amber-300">{message}</p>}
+              {message && <p className="mt-2 text-sm text-needle-ink">{message}</p>}
             </>
           )}
         </div>

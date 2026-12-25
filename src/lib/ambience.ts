@@ -82,7 +82,7 @@ type Channel = { gain: GainNode; stop: () => void };
 
 let ctx: AudioContext | null = null;
 let master: GainNode | null = null;
-let channels: Partial<Record<AmbienceId, Channel>> = {};
+const channels: Partial<Record<AmbienceId, Channel>> = {};
 let fadeHooked = false;
 let suspendTimer: ReturnType<typeof setTimeout> | null = null;
 

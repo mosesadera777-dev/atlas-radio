@@ -2,7 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { Play, Pause, Loader2, Radio, ExternalLink, Volume2, VolumeX } from "lucide-react";
+import type Hls from "hls.js";
+import { Loader2, Pause, Play, Volume2, VolumeX } from "lucide-react";
+import { claimsHls, isHlsAddress, prefersOwnHls } from "@/lib/hls";
+import { LogoMark } from "./brand/Logo";
+import StationLogo from "./StationLogo";
 
 function safeHttpUrl(value: string): string {
   try {
@@ -13,6 +17,29 @@ function safeHttpUrl(value: string): string {
   }
 }
 
+/** Points the audio element at a stream. hls.js is loaded only for stations that need it. */
+async function connect(audio: HTMLAudioElement, stream: string, onFatal: () => void): Promise<Hls | null> {
+  const HlsLib = isHlsAddress(stream) && !prefersOwnHls(audio) ? (await import("hls.js")).default : null;
+  if (!HlsLib || (!HlsLib.isSupported() && claimsHls(audio))) {
+    audio.src = stream;
+    return null;
+  }
+  const hls = new HlsLib();
+  hls.on(HlsLib.Events.ERROR, (_event, data) => {
+    if (!data.fatal) return;
+    hls.destroy();
+    if (data.type !== HlsLib.ErrorTypes.NETWORK_ERROR || !claimsHls(audio)) return onFatal();
+    // Some servers do not let scripts read their playlists. The browser's own player may still manage.
+    audio.src = stream;
+    audio.play().catch((e: DOMException) => {
+      if (e.name !== "AbortError") onFatal();
+    });
+  });
+  hls.loadSource(stream);
+  hls.attachMedia(audio);
+  return hls;
+}
+
 export default function EmbedPlayer() {
   const params = useSearchParams();
   const name = params.get("name") || "Atlas Radio Live";
@@ -21,6 +48,8 @@ export default function EmbedPlayer() {
   const favicon = safeHttpUrl(params.get("favicon") || "");
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const hlsRef = useRef<Hls | null>(null);
+  const turn = useRef(0); // number of the newest press, so that an older one cannot start the sound
   const [status, setStatus] = useState<"idle" | "loading" | "playing" | "error">("idle");
   const [muted, setMuted] = useState(false);
 
@@ -44,6 +73,8 @@ export default function EmbedPlayer() {
       audio.removeEventListener("pause", onPause);
       audio.removeEventListener("waiting", onWaiting);
       audio.removeEventListener("error", onError);
+      hlsRef.current?.destroy();
+      hlsRef.current = null;
       audio.pause();
       audio.removeAttribute("src");
       audio.load();
@@ -53,6 +84,9 @@ export default function EmbedPlayer() {
   const stop = () => {
     const audio = audioRef.current;
     if (!audio) return;
+    turn.current++;
+    hlsRef.current?.destroy();
+    hlsRef.current = null;
     audio.pause();
     // Drop the connection so a live stream does not keep buffering
     audio.removeAttribute("src");
@@ -69,10 +103,14 @@ export default function EmbedPlayer() {
       return;
     }
 
+    const mine = ++turn.current;
     try {
       setStatus("loading");
-      audio.src = stream;
       audio.muted = muted;
+      hlsRef.current?.destroy();
+      const hls = await connect(audio, stream, () => setStatus("error"));
+      if (mine !== turn.current) return hls?.destroy();
+      hlsRef.current = hls;
       await audio.play();
     } catch (err) {
       if (err instanceof DOMException && err.name === "AbortError") return;
@@ -88,76 +126,52 @@ export default function EmbedPlayer() {
   };
 
   return (
-    <div className="flex h-screen w-full items-center justify-between gap-3 bg-slate-950 px-4 text-white">
-      <div className="flex min-w-0 items-center gap-3">
-        {favicon ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={favicon}
-            alt={name}
-            className="h-11 w-11 shrink-0 rounded-xl border border-slate-800 bg-slate-900 object-cover"
+    <div className="flex h-dvh w-full items-center gap-3 overflow-hidden border border-line bg-surface px-3">
+      <StationLogo name={name} favicon={favicon} size={48} />
+
+      <div className="min-w-0 flex-1">
+        <h1 className="truncate font-semibold leading-tight">{name}</h1>
+        <p className="mt-1 flex items-center gap-2 text-xs text-muted">
+          <span
+            aria-hidden="true"
+            className={`lamp ${
+              status === "playing" ? "lamp-on" : status === "loading" ? "lamp-busy" : status === "error" ? "lamp-error" : ""
+            }`}
           />
+          <span className="truncate">{status === "error" ? "Stream unavailable" : country || "Live radio"}</span>
+        </p>
+      </div>
+
+      <a
+        href="https://atlas-radio.com"
+        target="_blank"
+        rel="noopener"
+        aria-label="Open Atlas Radio"
+        title="Atlas Radio"
+        className="shrink-0 rounded-sm"
+      >
+        <LogoMark size={26} />
+      </a>
+
+      <button type="button" onClick={toggleMute} aria-label={muted ? "Unmute" : "Mute"} className="key-flat shrink-0">
+        {muted ? <VolumeX className="size-[1.1rem]" aria-hidden="true" /> : <Volume2 className="size-[1.1rem]" aria-hidden="true" />}
+      </button>
+
+      <button
+        type="button"
+        onClick={togglePlay}
+        disabled={!stream}
+        aria-label={status === "playing" ? "Pause" : "Play"}
+        className="key size-12 shrink-0 rounded-full p-0"
+      >
+        {status === "loading" ? (
+          <Loader2 className="size-5 animate-spin" aria-hidden="true" />
+        ) : status === "playing" ? (
+          <Pause className="size-5" fill="currentColor" aria-hidden="true" />
         ) : (
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-slate-800 bg-indigo-500/15 text-indigo-400">
-            <Radio className="h-5 w-5" />
-          </div>
+          <Play className="size-5 translate-x-px" fill="currentColor" aria-hidden="true" />
         )}
-
-        <div className="min-w-0">
-          <div className="flex items-center gap-1.5">
-            <span
-              className={`h-2 w-2 shrink-0 rounded-full ${
-                status === "playing"
-                  ? "animate-pulse bg-emerald-400"
-                  : status === "error"
-                  ? "bg-rose-500"
-                  : "bg-slate-500"
-              }`}
-            />
-            <p className="truncate text-sm font-semibold text-white">{name}</p>
-          </div>
-          <div className="mt-0.5 flex items-center gap-2 text-[11px] text-slate-400">
-            {country && <span className="truncate">{country}</span>}
-            {status === "error" && <span className="text-rose-400">Stream unavailable</span>}
-            <a
-              href="https://atlas-radio.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex shrink-0 items-center gap-1 font-medium text-indigo-400 hover:text-indigo-300"
-            >
-              Powered by Atlas Radio
-              <ExternalLink className="h-2.5 w-2.5" />
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div className="flex shrink-0 items-center gap-2">
-        <button
-          type="button"
-          onClick={toggleMute}
-          aria-label={muted ? "Unmute" : "Mute"}
-          className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-800 bg-slate-900 text-slate-300 transition-colors hover:bg-slate-800 hover:text-white"
-        >
-          {muted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
-        </button>
-
-        <button
-          type="button"
-          onClick={togglePlay}
-          disabled={!stream}
-          aria-label={status === "playing" ? "Pause" : "Play"}
-          className="flex h-10 w-10 items-center justify-center rounded-full bg-indigo-600 text-white shadow-sm transition-colors hover:bg-indigo-500 disabled:opacity-40"
-        >
-          {status === "loading" ? (
-            <Loader2 className="h-4 w-4 animate-spin" />
-          ) : status === "playing" ? (
-            <Pause className="h-4 w-4 fill-current" />
-          ) : (
-            <Play className="h-4 w-4 translate-x-px fill-current" />
-          )}
-        </button>
-      </div>
+      </button>
     </div>
   );
 }

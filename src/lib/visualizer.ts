@@ -53,7 +53,7 @@ export function prepareVisualizer() {
       analyser.smoothingTimeConstant = 0.8;
       data = makeBuffer(analyser.frequencyBinCount);
 
-      // Silent output path so the browser always keeps analysing.
+      // Silent output path so the browser always keeps analyzing.
       const mute = ctx.createGain();
       mute.gain.value = 0;
       analyser.connect(mute);
