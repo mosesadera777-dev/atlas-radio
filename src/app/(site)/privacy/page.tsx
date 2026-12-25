@@ -73,6 +73,11 @@ export default function PrivacyPage() {
           of the song and, as with any request, your IP address.
         </li>
         <li>
+          <strong>Visitor statistics.</strong> Cloudflare may add a small script to a page that counts the visit and measures
+          how fast the page loads. According to Cloudflare, it does{" "}
+          <Out href="https://developers.cloudflare.com/web-analytics/about/">not collect or use personal data</Out>.
+        </li>
+        <li>
           <strong>Live captions.</strong> If you turn captions on, your browser may send the station&rsquo;s audio to its own
           speech service, run by Google or Microsoft. The player asks for your permission first. It never uses your
           microphone.
