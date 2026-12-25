@@ -6,6 +6,9 @@
   "main": "./worker/index.ts",
   "workers_dev": true,
   "compatibility_date": "2026-12-04",
+  // Branches get a preview of their own under a workers.dev address. The block
+  // can be empty, but Cloudflare cannot build previews without it.
+  "previews": {},
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",

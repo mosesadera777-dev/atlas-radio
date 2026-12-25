@@ -81,7 +81,7 @@ NEXT_PUBLIC_SHOW_AD_SLOTS=1 npm run build
 
 ## Deployment
 
-Cloudflare Workers, configured in `wrangler.jsonc`. The build command is `npm run build` and the deploy command `npx wrangler deploy`. Headers for static files are in `public/_headers`.
+Cloudflare Workers, configured in `wrangler.jsonc`. The build command is `npm run build` and the deploy command `npx wrangler deploy`. Other branches get a preview address of their own through `npx wrangler preview`, which search engines are told to skip. Headers for static files are in `public/_headers`.
 
 ## Author
 
