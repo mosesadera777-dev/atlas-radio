@@ -67,7 +67,7 @@ To give a station its own page, add a note to `src/content/stations` and run the
 
 ### Song titles
 
-Browsers cannot read the titles inside a radio stream, so the player asks `/api/now-playing`. The Worker opens the stream for a moment, reads the title, looks up the song on iTunes and MusicBrainz and keeps the answer at the edge for a few seconds, so a thousand listeners of one station cause one request. It stores nothing about listeners and refuses addresses that are not public.
+Browsers cannot read the titles inside a radio stream, so the player asks `/api/now-playing`. The Worker opens the stream for a moment, reads the title, looks up the song on iTunes and MusicBrainz and keeps the answer at the edge for a few seconds, so a thousand listeners of one station cause one request. iTunes often refuses the addresses that Cloudflare’s customers share, so when the Worker returns without a cover, the browser asks iTunes once itself. It stores nothing about listeners and refuses addresses that are not public.
 
 ### Advertising
 

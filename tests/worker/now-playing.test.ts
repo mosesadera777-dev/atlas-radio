@@ -190,7 +190,7 @@ describe("GET /api/now-playing", () => {
     expect(asked).toEqual(["itunes.apple.com"]);
   });
 
-  it("asks again after a minute when a catalog was busy, and only then", async () => {
+  it("asks again after a few minutes when a catalog was busy, and only then", async () => {
     const remembered = () => {
       const [key] = [...stored.keys()].filter((k) => k.includes("/api/song/"));
       return stored.get(key)?.headers.get("Cache-Control");
@@ -201,12 +201,12 @@ describe("GET /api/now-playing", () => {
 
     catalogs = { "itunes.apple.com": busy, "musicbrainz.org": busy };
     expect((await ask(`${radio.origin}/icy`)).body).toMatchObject({ status: "track", artist: "FELA KUTI" });
-    expect(remembered()).toBe("public, max-age=60");
+    expect(remembered()).toBe("public, max-age=300");
 
     stored.clear();
     catalogs = { "itunes.apple.com": busy, "musicbrainz.org": knowsWithoutCover };
     expect((await ask(`${radio.origin}/icy`)).body).toMatchObject({ artist: "Fela Kuti", artworkSource: "station" });
-    expect(remembered()).toBe("public, max-age=60");
+    expect(remembered()).toBe("public, max-age=300");
 
     stored.clear();
     catalogs = { "itunes.apple.com": () => Response.json({ results: [] }), "musicbrainz.org": knowsWithoutCover };

@@ -1,7 +1,8 @@
 import { LIVE_FALLBACK, type NowPlaying } from "../src/types/now-playing";
-import { lookUp, type Details, type LookUp } from "./enrich";
+import { fold, searchTerms, type SongDetails } from "../src/lib/song-search";
+import { lookUp, type LookUp } from "./enrich";
 import { guardFor, readStation, type Guard } from "./sources";
-import { cleanText, fold, parseTrack } from "./track";
+import { cleanText, parseTrack } from "./track";
 
 /*
  * GET /api/now-playing?url=<stream>&station=<name>
@@ -16,7 +17,7 @@ const TRACK_SECONDS = 15;
 const LIVE_SECONDS = 60; // stations without titles rarely start sending them
 const SONG_SECONDS = 7 * 24 * 3600;
 const UNKNOWN_SONG_SECONDS = 24 * 3600;
-const BUSY_SECONDS = 60; // a catalog did not answer and may know more in a minute
+const BUSY_SECONDS = 5 * 60; // a catalog did not answer and may know more later
 const STATION_TIMEOUT_MS = 7000;
 
 type Context = Pick<ExecutionContext, "waitUntil">;
@@ -35,7 +36,7 @@ const LIVE = (): NowPlaying => ({
 });
 
 /** Songs repeat, so covers are remembered for a week. */
-async function detailsFor(artist: string, title: string, ctx: Context): Promise<Details | null> {
+async function detailsFor(artist: string, title: string, ctx: Context): Promise<SongDetails | null> {
   const cache = caches.default;
   const key = `https://atlas-radio.com/api/song/${encodeURIComponent(fold(artist))}/${encodeURIComponent(fold(title))}`;
   const hit = await cache.match(key);
@@ -52,7 +53,8 @@ async function ask(url: URL, station: string, guard: Guard, ctx: Context): Promi
   const track = found && parseTrack(found.text, [station, found.stationName]);
   if (!track) return LIVE();
 
-  const details = track.artist && track.title ? await detailsFor(track.artist, track.title, ctx).catch(() => null) : null;
+  const terms = searchTerms(track);
+  const details = terms && (await detailsFor(...terms, ctx).catch(() => null));
   const artwork = details?.artwork ?? found.cover;
   return {
     status: "track",

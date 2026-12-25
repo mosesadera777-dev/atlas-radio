@@ -69,6 +69,8 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>Cover art.</strong> Album covers load from Apple or the Cover Art Archive when a song is recognized.
+          If our service finds no cover, your browser asks Apple&rsquo;s iTunes Search for one. Apple then receives the name
+          of the song and, as with any request, your IP address.
         </li>
         <li>
           <strong>Live captions.</strong> If you turn captions on, your browser may send the station&rsquo;s audio to its own

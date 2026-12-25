@@ -12,7 +12,7 @@ export const absoluteUrl = (path = "/") => (path === "/" ? SITE_URL : `${SITE_UR
 export const PAGES_UPDATED = {
   about: "2026-12-25",
   contact: "2026-12-25",
-  privacy: "2026-12-24",
+  privacy: "2026-12-25",
   terms: "2026-12-24",
   dmca: "2026-12-25",
 } as const;

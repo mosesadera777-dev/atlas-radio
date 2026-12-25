@@ -16,6 +16,12 @@ describe("parseTrack", () => {
     expect(names("Mc Sultan - Der Bauch - Mc Sultan")).toEqual(["Mc Sultan", "Der Bauch"]);
     expect(names("Capital FM - Drake - One Dance", "Capital FM")).toEqual(["Drake", "One Dance"]);
   });
+  it("takes the quotes off a title, but not out of it", () => {
+    expect(names("Franz Gruber - 'Silent Night'")).toEqual(["Franz Gruber", "Silent Night"]);
+    expect(names("Nena - “99 Luftballons”")).toEqual(["Nena", "99 Luftballons"]);
+    expect(names("Patti Smith - 'Til Victory")).toEqual(["Patti Smith", "'Til Victory"]);
+    expect(names("Guns N' Roses - Knockin' on Heaven's Door")).toEqual(["Guns N' Roses", "Knockin' on Heaven's Door"]);
+  });
   it("keeps text it cannot split as a title", () => {
     expect(names("The Morning Show with Jane")).toEqual([null, "The Morning Show with Jane"]);
   });
@@ -32,6 +38,10 @@ describe("parseTrack", () => {
       expect(names(junk), junk).toBeNull();
     }
     expect(names("Unknown Artist - Yellow")).toEqual([null, "Yellow"]);
+  });
+  it("knows what streaming software leaves behind", () => {
+    for (const text of ["no desc", "No Description", "segment_00123.ts", "chunk-7.aac?token=x", "media_w1.m4s"]) expect(parseTrack(text), text).toBeNull();
+    expect(parseTrack("Fally Ipupa - Eloko Oyo.mp3")).toMatchObject({ artist: "Fally Ipupa", title: "Eloko Oyo" });
   });
   it("does not mistake the station's own name for a song", () => {
     expect(names("Capital FM", "Capital FM")).toBeNull();

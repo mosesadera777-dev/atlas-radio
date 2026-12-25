@@ -1,3 +1,5 @@
+import { fold } from "../src/lib/song-search";
+
 /** Making sense of the free text that stations send as "the current song". */
 export interface Track {
   raw: string;
@@ -6,6 +8,9 @@ export interface Track {
 }
 
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
+
+const AUDIO_FILE = /\.(mp3|m4a|aac|ogg|opus|wav|flac|wma)$/i; // "Artist - Title.mp3"
+const SEGMENT = /^\S+\.(ts|m4s|mp4|aac)(\?\S*)?$/i; // part of an HLS stream, not a song
 
 export function cleanText(text: string): string {
   return text
@@ -17,23 +22,13 @@ export function cleanText(text: string): string {
     .replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060\ufeff\ufffd]/g, " ")
     .replace(/_{2,}/g, " ")
     .replace(/\s+/g, " ")
-    .trim();
+    .trim()
+    .replace(AUDIO_FILE, "");
 }
-
-/** Letters and digits only, so that "Beyoncé" equals "BEYONCE" and "Don't" equals "Dont". */
-export const fold = (text: string): string =>
-  text
-    .normalize("NFKD")
-    .replace(/\p{M}/gu, "")
-    .toLowerCase()
-    .replace(/&/g, " and ")
-    .replace(/['’`´]/g, "")
-    .replace(/[^\p{L}\p{N}]+/gu, " ")
-    .trim();
 
 /** Placeholders of playout software, ad breaks and station idents: anything but a song or a show. */
 const JUNK =
-  /^(unknown( artist)?|untitled|no (title|name|data|artist|info(rmation)?)|n ?a|null|undefined|none|title|track ?\d*|audio ?\d*|test|live|live stream|stream|on air|onair|now playing|radio|music|offline|airtime offline|autodj|auto dj|default|station id|sweeper|jingle|liner|promo|ident|commercials?|commercial break|ad ?break|adbreak|advert(isement|ising|s)?|ads?|ad|spots?|spot block( end)?|stop ?set|break|werbung|publicit[ea]|pub|reklam[ae]?|pubblicita|publicidad|anuncios?|comerciales?)$/;
+  /^(unknown( artist)?|untitled|no (title|name|data|artist|info(rmation)?|desc(ription)?)|n ?a|null|undefined|none|title|track ?\d*|audio ?\d*|test|live|live stream|stream|on air|onair|now playing|radio|music|offline|airtime offline|autodj|auto dj|default|station id|sweeper|jingle|liner|promo|ident|commercials?|commercial break|ad ?break|adbreak|advert(isement|ising|s)?|ads?|ad|spots?|spot block( end)?|stop ?set|break|werbung|publicit[ea]|pub|reklam[ae]?|pubblicita|publicidad|anuncios?|comerciales?)$/;
 const AD_MARKERS = /spotInstanceId=["\\]*[1-9]|song_spot=["\\]*T|adContext|adw_ad=['"]?true|\bcommercial break\b|\bspot block\b|\badvert:|\bAD_BREAK\b/i;
 
 /** iHeart and others put a whole record into the title: Drake - text="One Dance" song_spot="M" ... */
@@ -54,8 +49,11 @@ function split(text: string): [string, string] {
   return [text.slice(0, at).trim(), text.slice(at + separator.length).trim()];
 }
 
+/** Classic FM sends 'Silent Night', quotes included. */
+const unquote = (text: string): string => /^(['"])(.+)\1$/.exec(text)?.[2] ?? /^[‘“«](.+)[’”»]$/.exec(text)?.[1].trim() ?? text;
+
 export function parseTrack(input: string, stationNames: string[] = []): Track | null {
-  if (AD_MARKERS.test(input)) return null;
+  if (AD_MARKERS.test(input) || SEGMENT.test(input.trim())) return null;
 
   // Many stations send their own name or slogan when they have no title.
   const own = stationNames.map(fold).filter((n) => n.length > 2);
@@ -76,6 +74,7 @@ export function parseTrack(input: string, stationNames: string[] = []): Track | 
     // "Drake - One Dance - Drake"
     const tail = title.lastIndexOf(" - ");
     if (artist && tail > 0 && fold(title.slice(tail)) === fold(artist)) title = title.slice(0, tail).trim();
+    title = unquote(title);
   }
 
   const useful = (part: string) => {

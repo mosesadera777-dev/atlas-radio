@@ -1,4 +1,5 @@
 import type { NowPlaying } from "@/types/now-playing";
+import type { SongDetails } from "@/lib/song-search";
 import { useNowPlaying } from "@/store/now-playing";
 import { usePlayer } from "@/store/player";
 
@@ -26,6 +27,32 @@ let started = false;
 let timer: ReturnType<typeof setTimeout> | null = null;
 let request: AbortController | null = null;
 let lastCheck = 0;
+let lookedUp: { raw: string; details: SongDetails | null } | null = null; // the latest song this browser asked about
+
+const withDetails = (answer: NowPlaying): NowPlaying =>
+  !answer.artwork && lookedUp?.details && lookedUp.raw === answer.raw ? { ...answer, ...lookedUp.details } : answer;
+
+/**
+ * Apple often turns away the edge, because thousands of services share its
+ * addresses, but it answers browsers. So if a song arrives without a cover,
+ * ask once from here, with nothing but the name of the song.
+ */
+async function lookUp(answer: NowPlaying) {
+  const { raw, artwork } = answer;
+  if (!raw || artwork || lookedUp?.raw === raw) return;
+  lookedUp = { raw, details: null };
+  try {
+    const { searchITunes, searchTerms } = await import("@/lib/song-search");
+    const terms = searchTerms(answer);
+    const details = terms && (await searchITunes(...terms, { credentials: "omit", referrerPolicy: "no-referrer" }));
+    if (!details || lookedUp.raw !== raw) return;
+    lookedUp = { raw, details };
+    const { track } = useNowPlaying.getState();
+    if (track?.raw === raw) useNowPlaying.setState({ track: withDetails(track) });
+  } catch {
+    /* blocked or busy: this song stays without a cover */
+  }
+}
 
 function stop() {
   if (timer) clearTimeout(timer);
@@ -54,9 +81,10 @@ async function check() {
     if (!res.ok) throw new Error(String(res.status));
     const answer = (await res.json()) as NowPlaying;
     if (mine.signal.aborted) return;
-    const track = answer.status === "track" ? answer : null;
+    const track = answer.status === "track" ? withDetails(answer) : null;
     useNowPlaying.setState({ stationuuid: current.stationuuid, track });
     plan(track ? WITH_TRACK_MS : WITHOUT_TRACK_MS);
+    if (track) void lookUp(track);
   } catch {
     if (mine.signal.aborted) return;
     // Offline, or the edge had a problem: keep the fallback text, try later.
