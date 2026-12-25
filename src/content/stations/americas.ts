@@ -12,7 +12,7 @@ export const americas: StationNote[] = [
     formats: ["indie", "alternative rock", "hip hop", "world music", "public radio"],
     about:
       "A public station in Seattle whose DJs pick their own records and talk about them as if they were telling you a secret. KEXP began as a student station in 1972 and has become a place that bands from everywhere want to visit: its live sessions, filmed in a room hung with little lights, have introduced millions to groups they had never heard of. Listeners pay for most of it.",
-    tip: "The morning show at seven, Seattle time. Saturday and Sunday have programs for reggae, blues, African music and roots.",
+    tip: "Look up one of the filmed live sessions first, then leave the station on. The weekly programs for reggae, blues and African music are worth finding in the schedule.",
   },
   {
     slug: "soma-fm-groove-salad",
@@ -24,7 +24,7 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["chillout", "ambient", "downtempo", "electronic"],
     about:
-      "“A nicely chilled plate of ambient/downtempo beats and grooves” is how SomaFM describes its best-known channel, and it cannot be put better. The network was started in San Francisco in 2000 by Rusty Hodge, has never carried a commercial and lives on small donations. Programmers all over the world write code to this. It has some thirty sister channels, from space music to the songs of the 1970s.",
+      "“A nicely chilled plate of ambient/downtempo beats and grooves” is how SomaFM describes its best-known channel, and it cannot be put better. The network was started in San Francisco in 2000 by Rusty Hodge, has never carried a commercial and lives on small donations. This is music for writing code, for reading or for staring out of the window. It has some thirty sister channels, from space music to the songs of the 1970s.",
     tip: "For concentrated work, all day. If you like it, look for Drone Zone when you need even less to happen.",
   },
   {
@@ -62,7 +62,7 @@ export const americas: StationNote[] = [
     formats: ["classical", "opera", "public radio"],
     about:
       "New York’s classical station goes back to an engineer’s experiments in the 1930s and for a long time belonged to The New York Times. Since 2009 it has been public radio. It broadcasts from Carnegie Hall, keeps the Metropolitan Opera’s Saturday matinees on the air and plays the great works in performances by people who are likely to be in town this week.",
-    tip: "Saturday at one in the afternoon, New York time, for the opera, from December to June.",
+    tip: "Saturday afternoon, New York time, for the opera, from December into spring.",
   },
   {
     slug: "kcrw",
@@ -74,8 +74,8 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["news", "indie", "electronic", "talk", "public radio"],
     about:
-      "In the 1970s this was a junior college station with old equipment in Santa Monica. Then came NPR news and a daily music program, Morning Becomes Eclectic, that turned Los Angeles on to one unknown artist after another and is scanned to this day by the people who choose music for films. Good radio about food, design and politics belongs to the picture, as does a certain light.",
-    tip: "Morning Becomes Eclectic starts at nine, Los Angeles time, on weekdays. Friday and Saturday nights are for the DJs.",
+      "In the 1970s this was a junior college station with old equipment in Santa Monica. Then came NPR news and a daily music program, Morning Becomes Eclectic, that has turned Los Angeles on to one unknown artist after another. Good radio about film, food, design and politics belongs to the picture, as does a certain light.",
+    tip: "Morning Becomes Eclectic is the program to start with. If you hear a song you cannot place, that is how it is meant to be.",
   },
   {
     slug: "wwoz",
@@ -87,7 +87,7 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["jazz", "blues", "funk", "zydeco", "community radio"],
     about:
-      "New Orleans has more music of its own than most countries, and WWOZ has been its station since December 1980. Volunteer presenters play brass bands, traditional jazz, rhythm and blues, zydeco, gospel and Mardi Gras Indian chants, read out who is performing where tonight, and get sidetracked by stories. The first studio was above a bar, and performances were heard through a microphone lowered through the floor.",
+      "New Orleans has more music of its own than most countries, and WWOZ has been its station since December 1980. Volunteer presenters play brass bands, traditional jazz, rhythm and blues, zydeco, gospel and Mardi Gras Indian chants, read out who is performing where tonight, and get sidetracked by stories. For a while in the early years the studio was above the club Tipitina’s, and performances were heard through a microphone lowered through the floor.",
     tip: "Carnival season and the Jazz & Heritage Festival in spring, which is broadcast live. Otherwise, any morning with coffee.",
   },
   {
@@ -100,7 +100,7 @@ export const americas: StationNote[] = [
     formats: ["jazz", "blues", "public radio"],
     about:
       "The jazz station of the New York area sits in Newark, New Jersey, the city of Sarah Vaughan and Wayne Shorter. WBGO became public radio in 1979, plays jazz around the clock, and sends concerts out from clubs across the river. Its presenters include working musicians, and they speak of the great names as of colleagues. Blues and Latin jazz have their hours, and so does local news.",
-    tip: "Weekday evenings and Saturday mornings. Late at night it is the sound of the city with the lights on.",
+    tip: "Late at night it is the sound of the city with the lights on. Look out for the concerts sent out from the clubs.",
   },
   {
     slug: "kjazz",
@@ -112,8 +112,8 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["jazz", "blues", "public radio"],
     about:
-      "Southern California’s jazz and blues station is based at the state university in Long Beach. KJazz plays the long line from Count Basie to the present and leaves room for the West Coast sound, cool, sunlit and a little lazy. Musicians who live in Los Angeles drop in. The blues get the weekend afternoons, and there is a legendary number of cars in which nothing else is ever on.",
-    tip: "Saturday and Sunday afternoons, Los Angeles time, for the blues. Evenings for ballads in traffic.",
+      "Southern California’s jazz and blues station is based at the state university in Long Beach. KJazz plays the long line from Count Basie to the present and leaves room for the West Coast sound, cool, sunlit and a little lazy. The blues get the weekend afternoons, with a program called Nothin’ But the Blues that runs for hours.",
+    tip: "Saturday and Sunday from two in the afternoon, Los Angeles time, for the blues. On any other day, jazz for a slow drive.",
   },
   {
     slug: "kutx",
@@ -126,8 +126,8 @@ export const americas: StationNote[] = [
     formats: ["indie", "alternative rock", "soul", "americana", "public radio"],
     homepage: "https://kutx.org",
     about:
-      "Austin calls itself the live music capital of the world, and KUTX, public radio from the University of Texas, keeps an ear on it. Local bands stand next to Willie Nelson, soul, indie rock, hip hop and Latin music, picked by presenters who will be at one of the shows that night. A different Austin musician is presented every month, and a studio is always being set up for a live session.",
-    tip: "March, for South by Southwest, when half of the world’s new bands are in town. Weekday mornings are good all year.",
+      "Austin calls itself the live music capital of the world, and KUTX, public radio from the University of Texas, keeps an ear on it. Local bands stand next to Willie Nelson, soul, indie rock, hip hop and Latin music. Every month one musician from Texas is presented as artist of the month, usually with a live session in the station’s own studio.",
+    tip: "March, for South by Southwest, when new bands from everywhere are in town. The studio sessions are good all year.",
   },
   {
     slug: "wbur",
@@ -138,8 +138,8 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["news", "talk", "public radio"],
     about:
-      "Boston’s NPR news station belongs to Boston University and has exported a good part of its brain power: On Point and Here & Now, two of the leading public affairs programs in the United States, are produced here. The local newsroom is large and takes hospitals, universities and city politics as seriously as Washington. The stream also carries the BBC at night.",
-    tip: "Ten in the morning in Boston, weekdays, for On Point: one subject, an hour, real questions from callers.",
+      "Boston’s NPR news station belongs to Boston University and has exported a good part of its brain power: On Point and Here & Now, two public affairs programs heard on hundreds of stations across the United States, are produced here. The local newsroom is large and takes hospitals, universities and city politics as seriously as Washington.",
+    tip: "Look for On Point: one subject, one hour and guests who know it well.",
   },
   {
     slug: "wnyc",
@@ -152,7 +152,7 @@ export const americas: StationNote[] = [
     homepage: "https://www.wnyc.org",
     about:
       "WNYC went on the air in 1924 as the city of New York’s own station, and Mayor La Guardia once read the comics over it during a newspaper strike. Independent since the 1990s, it is one of the most important public radio stations in America. Brian Lehrer’s morning call-in program, a daily town meeting for eight million people, has been running since 1989.",
-    tip: "Ten to noon in New York, weekdays. You will hear a whole city argue, politely.",
+    tip: "Weekday mornings in New York, for Brian Lehrer’s program. You will hear a whole city argue, politely.",
   },
   {
     slug: "kpfa",
@@ -165,7 +165,7 @@ export const americas: StationNote[] = [
     formats: ["news", "talk", "culture", "community radio"],
     about:
       "In April 1949 a pacifist named Lewis Hill started a station in Berkeley, California, that would take no advertising and ask its listeners for money instead. Nobody had done that before, and all of America’s public radio has learned from it. KPFA has been to the left of nearly everything since, with investigative news, poetry, lectures, African American and Latin American music, and frequent internal battles.",
-    tip: "Late mornings for music, late afternoon for the news. Allen Ginsberg’s “Howl” was broadcast here early on.",
+    tip: "Look for the music and the poetry between the politics. Allen Ginsberg’s “Howl” was broadcast here in the 1950s.",
   },
   {
     slug: "kdfc",
@@ -178,7 +178,7 @@ export const americas: StationNote[] = [
     formats: ["classical", "public radio"],
     about:
       "KDFC has played classical music to San Francisco since the 1940s, for most of that time as a commercial station and since 2011 as a public one that its listeners pay for. It favors warmth over completeness: beautiful movements, short explanations, broadcasts of the San Francisco Symphony and presenters who sound as if they were smiling. Many people in the Bay Area have it on from breakfast to bedtime.",
-    tip: "Evenings for whole concerts. By day it is the quietest traffic companion on the Bay Bridge.",
+    tip: "Look out for the broadcasts of the San Francisco Symphony. On an ordinary day it is the quietest traffic companion on the Bay Bridge.",
   },
   {
     slug: "the-current",
@@ -215,8 +215,8 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["hip hop", "rnb"],
     about:
-      "In the early 1990s this New York dance station decided to put all its money on hip hop, and became the most important rap station in the world. Careers were made here in one night of freestyling, rivals answered each other over the air, and a Funkmaster Flex premiere, with its explosions and restarts, was for decades a genre of its own. New hosts came in after 2025. The job is the same.",
-    tip: "Evenings, New York time, for the mix shows. Summer Jam, the station’s own concert, is a family reunion with very large speakers.",
+      "In the early 1990s this New York dance station decided to put all its money on hip hop, and became the most important rap station in the world. Careers were made here in one night of freestyling, rivals answered each other over the air, and a Funkmaster Flex premiere, with its explosions and restarts, was for decades a genre of its own. In 2026 many of its hosts and DJs were laid off, so the voices are new. The history stays.",
+    tip: "Listen for the mix shows. Summer Jam, the station’s own concert, has its own place in the history of hip hop.",
   },
   {
     slug: "wrek",
@@ -227,8 +227,8 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["experimental", "jazz", "electronic", "punk", "student radio"],
     about:
-      "The engineering students of Georgia Tech in Atlanta built this station in 1968 and have used it to broadcast whatever interests them: free jazz, Krautrock, hardcore, field recordings, electronic music and long stretches in which no one says a word. The transmitter is unusually strong for a student station, which means that a great many Georgians have been startled by it on the way home.",
-    tip: "Sunday nights and weekday evenings for the specialty shows. By day, let it surprise you.",
+      "The students of Georgia Tech in Atlanta built this station in 1968 and have used it to broadcast whatever interests them: free jazz, Krautrock, hardcore, field recordings, electronic music and long stretches in which no one says a word. With 100,000 watts, the transmitter is unusually strong for a student station, which means that a great many Georgians have been startled by it on the way home.",
+    tip: "Let it surprise you. If the record is not for you, wait for the next one, because it will be something else entirely.",
   },
   {
     slug: "kili-radio",
@@ -241,7 +241,7 @@ export const americas: StationNote[] = [
     formats: ["powwow", "country", "rock", "sports", "community radio"],
     about:
       "KILI, the Voice of the Lakota Nation, broadcasts from a hill near Porcupine on the Pine Ridge Reservation in South Dakota. It has been doing so since 1983 and belongs to the people it serves. There are programs in Lakota, powwow songs, high school basketball with passionate commentary, blizzard warnings, funeral notices and birthday greetings, along with rock and country.",
-    tip: "Listen for drum groups in the morning. In August, when powwows are held, whole evenings come from the arena.",
+    tip: "Listen for the drum groups: one big drum, several singers and one voice. In early August KILI goes to the great powwow of the Oglala Lakota.",
   },
   {
     slug: "wdvx",
@@ -253,7 +253,7 @@ export const americas: StationNote[] = [
     formats: ["bluegrass", "country", "blues", "gospel", "community radio"],
     about:
       "In November 1997 this station went on the air from a 14-foot camping trailer in the hills of East Tennessee. It lives in Knoxville now and still sounds as if the door were open. Bluegrass, old-time, country, blues and gospel, much of it by musicians from the neighborhood, are played by people who were raised with it. Volunteers and donations keep it going.",
-    tip: "Blue Plate Special, a free live concert at lunchtime in Knoxville, on the air since the early years. Bring your lunch.",
+    tip: "Blue Plate Special, a free concert at lunchtime in Knoxville, goes out live. Bring your lunch.",
   },
   {
     slug: "dublab",
@@ -267,7 +267,7 @@ export const americas: StationNote[] = [
     homepage: "https://www.dublab.com",
     about:
       "Since 1999 a loose collective of DJs and artists in Los Angeles has run one of the oldest internet stations in the world, and probably the most relaxed. dublab is what happens when record collectors are given time: ambient, Brazilian music, dub, spiritual jazz, new electronic music from around the corner. It is a nonprofit, organizes concerts and films, and has relatives in Cologne, Tokyo and São Paulo.",
-    tip: "Late afternoon in Los Angeles, when the sun gets low, seems to have been invented for it.",
+    tip: "When the sun gets low is the moment for it, wherever you live. It seems to have been invented for that hour.",
   },
   {
     slug: "marfa-public-radio",
@@ -280,8 +280,8 @@ export const americas: StationNote[] = [
     formats: ["news", "talk", "public radio"],
     homepage: "https://www.marfapublicradio.org",
     about:
-      "Marfa has fewer than 2,000 people, world-famous modern art, mysterious lights on the horizon and its own public radio station, which covers a piece of West Texas larger than several states. Ranching, the border with Mexico, wildfires and gallery openings are all local news here. In the evening volunteers from the town play records that go very well with a straight road.",
-    tip: "Weekday evenings, Texas time, for the local music shows. The weather report covers enormous distances in a friendly voice.",
+      "Marfa has fewer than 2,000 people, world-famous modern art, mysterious lights on the horizon and its own public radio station, which has been on the air since 2007 and serves the wide, thinly settled Big Bend region of West Texas. Ranching, the border with Mexico, wildfires and gallery openings are all local news here. In the evening volunteers from the region play records that go very well with a straight road.",
+    tip: "Weekday evenings from seven, Texas time, for the volunteer DJs. The weather report covers enormous distances in a friendly voice.",
   },
   {
     slug: "cbc-radio-one-toronto",
@@ -293,7 +293,7 @@ export const americas: StationNote[] = [
     formats: ["news", "talk", "culture", "public radio"],
     about:
       "Canada’s public broadcaster was founded in 1936 to hold a very large country together, and Radio One is still where that happens. This is the Toronto station. Local programs take care of the morning and the afternoon; in between come national institutions such as The Current, Q and Ideas, and in the evening As It Happens, which has been telephoning the world for interviews since 1968.",
-    tip: "As It Happens, at half past six in Toronto. Look out for the puns at the end of the items.",
+    tip: "As It Happens, on weekdays at half past six in the evening, Toronto time. Look out for the puns.",
   },
   {
     slug: "ckua",
@@ -305,8 +305,8 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["folk", "blues", "jazz", "classical", "public radio"],
     about:
-      "CKUA began at the University of Alberta in Edmonton in 1927 and can call itself Canada’s first public broadcaster. When public money ran out in 1997 and the station went silent, listeners collected enough to reopen it within weeks, and they have paid for it since. The presenters choose from one of the largest record libraries in the country: folk, blues, roots, jazz, classical, and much by musicians from Alberta.",
-    tip: "Weekends, for programs whose presenters have been at it for decades. It sounds as wide as the prairie.",
+      "CKUA began at the University of Alberta in Edmonton in 1927 and can call itself Canada’s first public broadcaster. When the money ran out in March 1997 the station went silent for five weeks, came back in the hands of its listeners and has lived mainly on their donations since. The presenters choose from one of the largest record libraries in the country: folk, blues, roots, jazz and classical, with much by musicians from Alberta.",
+    tip: "Give it an hour. A folk song, a string quartet and a blues band from Alberta may follow one another, and it sounds as wide as the prairie.",
   },
   {
     slug: "wefunk-radio",
@@ -317,7 +317,7 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["funk", "soul", "hip hop"],
     about:
-      "Every Friday at midnight, since 1996, two DJs in Montréal have gone on the air with raw funk, soul and underground hip hop. The program started at McGill University’s campus station and was one of the first to be streamed over the internet. Around it grew this channel, which plays the archive, more than a thousand shows of it, day and night. The samples and the songs made out of them often stand side by side.",
+      "On Friday nights, since 1996, two DJs in Montréal have gone on the air with raw funk, soul and underground hip hop. The program started at CKUT, the campus station of McGill University, and has been online since 1999. Around it grew this channel, which plays from the archive day and night. The samples and the songs made out of them often stand side by side.",
     tip: "Start anywhere. If you recognize a drum break, that is the idea.",
   },
   {
@@ -330,7 +330,7 @@ export const americas: StationNote[] = [
     formats: ["news", "talk", "culture", "public radio"],
     about:
       "Radio-Canada’s talk channel is the voice of public life in French-speaking Canada. From Montréal it offers a morning show that sets the topics of the day, debates about language and identity, science, books, humor, and long conversations of the sort that make people stay in the parked car. The French is Québécois: fast, inventive and full of words that Paris forgot three centuries ago.",
-    tip: "Weekday mornings in Montréal. The great year-end satire is worth asking a Québécois to explain.",
+    tip: "Try a long conversation first, because the accent needs a little time. After an hour it begins to open up.",
   },
   {
     slug: "vocm",
@@ -343,7 +343,7 @@ export const americas: StationNote[] = [
     formats: ["talk", "news", "folk"],
     about:
       "The Voice of the Common Man has spoken from St. John’s since 1936, when Newfoundland was still a country of its own. Open-line shows are its specialty, and there can hardly be a premier, fisherman or grandmother on the island who has not been on one. Between the calls there is news, weather, of which Newfoundland has plenty, and local songs with accordion and fiddle.",
-    tip: "Weekday mornings for Open Line. Newfoundland is half an hour ahead of the rest of Atlantic Canada, and proud of it.",
+    tip: "Try one of the open-line shows. Newfoundland is half an hour ahead of the rest of Atlantic Canada, and proud of it.",
   },
   {
     slug: "reactor-105-7",
@@ -355,7 +355,7 @@ export const americas: StationNote[] = [
     formats: ["alternative rock", "indie", "rock", "public radio"],
     about:
       "A public station devoted to rock: Reactor belongs to the Mexican Radio Institute and has been, under earlier names too, the place where Mexico City’s bands were taken seriously before the industry did. Rock en español, indie, hip hop, metal and electronic music are presented by people who know the scene from inside. Commercials are rare, strong opinions are not.",
-    tip: "Evenings, Mexico City time. In March, during the Vive Latino festival, there is hardly anything else to talk about.",
+    tip: "In March, around the Vive Latino festival, there is hardly anything else to talk about. At any other time, wait for a band you do not know.",
   },
   {
     slug: "radio-unam",
@@ -367,7 +367,7 @@ export const americas: StationNote[] = [
     formats: ["classical", "jazz", "culture", "student radio"],
     about:
       "The National Autonomous University of Mexico is a city within the city, and since June 1937 it has had its own station. Radio UNAM broadcasts concerts by the university’s orchestra, jazz, lectures, poetry in many languages, and programs about science and human rights. Generations of Mexican writers have worked at its microphones, and the archive of their readings is a treasure that the station is glad to open.",
-    tip: "Sunday for concerts from the Nezahualcóyotl hall on the campus. The stream carries the 96.1 FM channel.",
+    tip: "Sunday at noon, Mexico City time, is when the university’s orchestra plays in the Nezahualcóyotl hall on the campus. The stream carries the 96.1 FM channel.",
   },
   {
     slug: "w-radio-mexico",
@@ -379,7 +379,7 @@ export const americas: StationNote[] = [
     formats: ["news", "talk", "sports"],
     about:
       "XEW, “the Voice of Latin America from Mexico”, opened in September 1930, and there is no overstating what it did: Agustín Lara, Pedro Infante, Jorge Negrete and many more became famous on its stage, and boleros and radio dramas went out over a transmitter that reached half the continent. Its successor is a news and talk network, with interviews in the morning and football at night.",
-    tip: "Weekday mornings, Mexico City time. If somebody says “la W”, everyone in the country over fifty hears the chime.",
+    tip: "Say “la W” to a Mexican over fifty and wait for the stories. Then listen to the interviews, which set the tone today.",
   },
   {
     slug: "emisoras-unidas",
@@ -390,8 +390,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["news", "talk", "sports"],
     about:
-      "Guatemala’s leading news network was put together from a chain of local stations in the 1960s, and its reporters have covered earthquakes, coups, peace accords and corruption trials ever since. It is on in buses, kitchens and ministries. The morning program is where politicians explain themselves, and when a volcano erupts, which happens rather often, listeners phone in what they see.",
-    tip: "Six to nine in the morning, Guatemala time. In football season the commentary is a work of art.",
+      "Guatemala’s leading news network began in October 1964 with a single station in Retalhuleu, near the Pacific coast, and its reporters have covered earthquakes, coups, peace accords and corruption trials ever since. It is on in buses, kitchens and ministries. The morning program is where politicians explain themselves, and when a volcano erupts, which happens rather often, this is where the country turns.",
+    tip: "Start with the news, which comes in clear, unhurried Spanish. In football season the commentary is a work of art.",
   },
   {
     slug: "radio-ysuca",
@@ -403,7 +403,7 @@ export const americas: StationNote[] = [
     formats: ["news", "talk", "latin", "culture"],
     about:
       "The radio station of the Jesuit university in San Salvador went on the air in 1991, two years after soldiers had murdered six of its priests, their housekeeper and her daughter on the campus. YSUCA has taken human rights, migration and the memory of the civil war as its subjects, treats them calmly, and adds Latin American song with something to say.",
-    tip: "24 March recalls Archbishop Óscar Romero, who used radio like nobody else. Mornings have the interviews.",
+    tip: "24 March recalls Archbishop Óscar Romero, who used radio like nobody else. 16 November recalls the murder on the campus.",
   },
   {
     slug: "hrn-honduras",
@@ -415,8 +415,8 @@ export const americas: StationNote[] = [
     formats: ["news", "talk", "sports"],
     homepage: "https://www.radiohrn.hn",
     about:
-      "“The Voice of Honduras” opened in Tegucigalpa in November 1933 as the country’s first commercial station and has remained its leading news channel through hurricanes, coups and elections. News, sport and opinion come on at fixed hours, as they have for generations, and listeners in villages without electricity still trust it more than any screen.",
-    tip: "Early morning and noon in Tegucigalpa are news hours. During a match of the national team everything else stops.",
+      "“The Voice of Honduras” opened in Tegucigalpa in November 1933, is often called the country’s first commercial station and has remained a leading news channel through hurricanes, coups and elections. News, sport and opinion come on at fixed hours, as they have for generations, and many listeners still trust it more than any screen.",
+    tip: "The news is read with ceremony, which helps if you are learning Spanish. During a match of the national team everything else stops.",
   },
   {
     slug: "radio-columbia",
@@ -427,8 +427,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["sports", "football", "news", "talk"],
     about:
-      "Costa Rica abolished its army in 1948 and puts the energy into football. Radio Columbia, one of the oldest networks in the country, is where one hears it: league matches, the national team and long discussions afterward about the referee. News, politics and conversation occupy the rest of the week, in the courteous Spanish of San José.",
-    tip: "Sunday from eleven in the morning, San José time, for the league. The goals last as long as the commentator’s breath.",
+      "Costa Rica abolished its army in 1948 and puts the energy into football. Radio Columbia, on the air since 1947, is where one hears it: league matches, the national team and long discussions afterward about the referee. News, politics and conversation occupy the rest of the week, in the courteous Spanish of San José.",
+    tip: "A league match is the best time. The goals last as long as the commentator’s breath.",
   },
   {
     slug: "radio-reloj",
@@ -440,8 +440,8 @@ export const americas: StationNote[] = [
     formats: ["news"],
     homepage: "https://www.radioreloj.cu",
     about:
-      "Tick, tick, tick. Behind the voices of this Havana station a clock has been beating the seconds since July 1947, and at every full minute the letters R R are heard in Morse code. Two announcers take turns reading short news items, without pause and without music, twenty-four hours a day. The news is that of the state. The form is unique in the world.",
-    tip: "Two minutes are enough to be fascinated, ten to be hypnotized. The time given is always exact.",
+      "Tick, tick, tick. Behind the voices of this Havana station a clock has been beating the seconds since July 1947, and at every full minute the letters R R are heard in Morse code. Announcers read short news items, without pause and without music, twenty-four hours a day. The news is that of the state. There is hardly another station like it.",
+    tip: "Two minutes are enough to be fascinated, ten to be hypnotized. The clock is exact, the stream arrives a few seconds later.",
   },
   {
     slug: "radio-rebelde",
@@ -453,7 +453,7 @@ export const americas: StationNote[] = [
     formats: ["news", "sports", "talk"],
     about:
       "On 24 February 1958, Che Guevara’s group put a transmitter on the air in the Sierra Maestra, and the rebels told the island their version of the war every night. After the victory the station moved to Havana. It has been a mainstay of state radio ever since, with news, farming and music, and above all with baseball, on which Cubans disagree more freely than on other matters.",
-    tip: "Evenings in the baseball season. The commentators assume that you know every batter’s average.",
+    tip: "A baseball night is the moment to listen. The commentators assume that you know every batter’s average.",
   },
   {
     slug: "cmbf-radio-musical",
@@ -465,7 +465,7 @@ export const americas: StationNote[] = [
     formats: ["classical", "culture"],
     about:
       "Cuba’s classical station has been on the air since 1948. Along with the European repertoire it plays what one hardly ever hears abroad: the contradanzas and danzones of nineteenth-century Havana, Ernesto Lecuona at the piano, Leo Brouwer’s guitar and the orchestras and choirs of an island that gives its musicians a thorough education. The announcements have an old-fashioned elegance.",
-    tip: "In the evening come the concerts. Hear Lecuona played by a Cuban once, and the rhythm explains itself.",
+    tip: "Hear Lecuona played by a Cuban once, and the rhythm explains itself. Then wait for Leo Brouwer’s guitar.",
   },
   {
     slug: "z101",
@@ -476,7 +476,7 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["talk", "news", "sports"],
     about:
-      "Z101 is the loud heart of Dominican politics. From six in the morning, El Gobierno de la Mañana, “the morning government”, seats half a dozen commentators around a table, and they do not wait for one another to finish. Presidents have governed with one ear on it. In the afternoon come more debates, news, and baseball, over which the country can at least quarrel happily.",
+      "Z101 is the loud heart of Dominican politics. On weekdays from early morning until eleven, El Gobierno de la Mañana, “the morning government”, seats its commentators around a table, and they do not wait for one another to finish. In the afternoon come more debates, news and baseball, over which the country can at least quarrel happily.",
     tip: "Weekday mornings in Santo Domingo, for anyone who thinks that talk radio is dying.",
   },
   {
@@ -488,8 +488,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["salsa", "latin"],
     about:
-      "Salsa, and nothing else: this San Juan station has been the home of the hard, brass-driven sort since the 1980s. Héctor Lavoe, El Gran Combo, Cheo Feliciano and Willie Rosario are played as if they had just left the studio. Once a year Z 93 fills a stadium for the Día Nacional de la Zalsa, spelled with its own letter, to which people bring cowbells from home.",
-    tip: "The Zalsa day is in March. On any other day, clear some space on the kitchen floor.",
+      "Salsa above all: this San Juan station has been the home of the hard, brass-driven sort since the 1980s. Héctor Lavoe, El Gran Combo, Cheo Feliciano and Willie Rosario are played as if they had just left the studio. Once a year Z 93 holds the Día Nacional de la Zalsa, spelled with its own letter, an open-air concert that lasts all day and draws many thousands.",
+    tip: "Clear some space on the kitchen floor. The date of the Zalsa day changes, so listen for the announcement.",
   },
   {
     slug: "irie-fm",
@@ -501,7 +501,7 @@ export const americas: StationNote[] = [
     formats: ["reggae", "roots reggae", "dancehall", "talk"],
     about:
       "It is hard to believe that Jamaica had no reggae station until August 1990. Irie FM, based at a recording studio in Ocho Rios, was the first to play nothing but the island’s own music, and it won over the country in months. Roots, dancehall, dub, ska and lovers rock go hand in hand with call-in programs on politics, farming and the legacy of slavery.",
-    tip: "Sunday for roots and culture. For the newest dancehall listen on Friday night, Kingston time.",
+    tip: "Listen for the difference between the roots of the 1970s and the dancehall of this week. Both are at home here.",
   },
   {
     slug: "rjr-94-fm",
@@ -512,8 +512,8 @@ export const americas: StationNote[] = [
     languages: ["English", "Jamaican Patois"],
     formats: ["news", "talk", "reggae"],
     about:
-      "Radio Jamaica has been on the air since July 1950 and introduced the island to itself. It broadcast the hopes of independence in 1962, gave local records their early chances, somewhat reluctantly at first, and is one of the two poles of Jamaican talk radio today. Its midday and late-afternoon programs take calls from every parish, in English and patois.",
-    tip: "Weekdays from late morning, Kingston time. Any patois you do not understand is probably about the roads.",
+      "Radio Jamaica has been on the air since July 1950 and introduced the island to itself. It lived through independence in 1962, gave local musicians a stage in its studios and is one of the main addresses of Jamaican talk radio today. Its call-in program Hotline takes calls from every parish, in English and patois.",
+    tip: "Wait for one of the call-in programs. Any patois you do not understand is probably about the roads.",
   },
   {
     slug: "radio-tele-caraibes",
@@ -524,8 +524,8 @@ export const americas: StationNote[] = [
     languages: ["Haitian Creole", "French"],
     formats: ["news", "talk", "politics"],
     about:
-      "Radio in Haiti is not an accompaniment, it is the public square, and Caraïbes, on the air in Port-au-Prince since 1949, is where much of the country gathers. Politics is discussed for hours in Creole, with callers from Brooklyn and Montréal. When gangs took over its street in the city center the station had to leave the building in which it had grown old, and it kept talking.",
-    tip: "Weekday mornings for Premye Okazyon and Saturdays for Ranmase, the debates everyone quotes. The music in between is kompa.",
+      "Radio in Haiti is not an accompaniment, it is the public square, and Caraïbes, on the air in Port-au-Prince since 1949, is where much of the country gathers. Politics is discussed for hours in Creole, and other stations from Miami to Montréal pass the debates on. Gang violence drove the station out of its old building in the city center, which was set on fire in March 2025. It kept talking.",
+    tip: "Look for Ranmase, the debate everyone quotes. The music in between is kompa.",
   },
   {
     slug: "radio-4veh",
@@ -537,8 +537,8 @@ export const americas: StationNote[] = [
     formats: ["christian", "gospel", "news", "talk"],
     homepage: "https://radio4veh.org",
     about:
-      "From a mission outside Cap-Haïtien, “La Voix Évangélique” has been broadcasting to the north of Haiti since 1950. The mission used to hand out small solar-powered receivers fixed to its frequency, and in the hurricane season these little boxes have saved lives. Sermons, hymns in Creole and French, health advice, school programs and news fill the day.",
-    tip: "Sunday morning for choirs. Haitian hymn singing starts gently and does not stay that way.",
+      "From a mission outside Cap-Haïtien, “La Voix Évangélique” has been broadcasting to the north of Haiti since 1950. For decades the mission has handed out small solar-powered receivers that are fixed to its frequency, tens of thousands of them, so that villages without electricity can listen. Sermons, hymns in Creole and French, advice on health and farming, and news fill the day.",
+    tip: "Wait for a choir. Haitian hymn singing starts gently and does not stay that way.",
   },
   {
     slug: "sangeet-106",
@@ -549,8 +549,8 @@ export const americas: StationNote[] = [
     formats: ["chutney", "bollywood", "soca"],
     homepage: "",
     about:
-      "More than a third of Trinidadians are descended from people who came from India to cut cane, and they brought their music with them. Sangeet plays what became of it: Bollywood classics, devotional songs and above all chutney, in which Bhojpuri wedding songs meet soca and electric keyboards. Greetings for birthdays and anniversaries are sent out by the dozen.",
-    tip: "The weeks before Carnival, when the new chutney soca songs compete for the crown. Early mornings are devotional.",
+      "More than a third of Trinidadians are descended from people who came from India to cut cane, and they brought their music with them. Sangeet, on the air since 1995, plays what became of it: Bollywood classics, devotional songs and above all chutney, in which Bhojpuri wedding songs meet soca and electric keyboards.",
+    tip: "The weeks before Carnival, when the new chutney soca songs compete for the crown.",
   },
   {
     slug: "voice-of-barbados",
@@ -561,8 +561,8 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["talk", "news", "soca", "easy listening"],
     about:
-      "VOB has been on the air since 1981, and at eleven in the morning Barbados stops work, or pretends not to, and listens to Down to Brass Tacks. The call-in program covers buses, cricket, ministers, sargassum on the beaches and the price of flying fish. Soft Caribbean and American music, death notices and dependable news surround it.",
-    tip: "Eleven to one in Bridgetown, weekdays, and Sundays for the longer discussions.",
+      "VOB has been on the air since 1981, and when Down to Brass Tacks begins, Barbados stops work, or pretends not to, and listens. The call-in program covers buses, cricket, ministers, sargassum on the beaches and the price of flying fish. Soft Caribbean and American music and dependable news surround it.",
+    tip: "Down to Brass Tacks has a longer edition on Sunday, from eleven in the morning, Bridgetown time.",
   },
   {
     slug: "rci-guadeloupe",
@@ -573,8 +573,8 @@ export const americas: StationNote[] = [
     languages: ["French", "Guadeloupean Creole"],
     formats: ["news", "zouk", "kompa", "dancehall"],
     about:
-      "Radio Caraïbes International began on Saint Lucia in 1961, beaming French radio at the islands from outside the reach of French law, and is now the leading private station of Guadeloupe and Martinique. News moves quickly between Creole and French. The music is the best argument for staying: zouk, invented here at the turn of the 1980s, kompa, biguine and dancehall.",
-    tip: "Seven in the morning in Pointe-à-Pitre for news, any evening for zouk. In February the carnival bands take over.",
+      "Radio Caraïbes International began on Saint Lucia in the early 1960s, beaming French radio at the islands from outside France, and is now the leading private station of Guadeloupe and Martinique. News moves quickly between Creole and French. The music is the best argument for staying: zouk, invented here at the turn of the 1980s, kompa, biguine and dancehall.",
+    tip: "Zouk first, then the news in Creole. Around carnival the marching bands take over.",
   },
   {
     slug: "nbc-radio-svg",
@@ -585,7 +585,7 @@ export const americas: StationNote[] = [
     languages: ["English"],
     formats: ["news", "soca", "talk", "public radio"],
     about:
-      "The national station of Saint Vincent and the Grenadines was given its present form on 1 July 1986. When the volcano La Soufrière erupted in April 2021 and ash covered the island, NBC Radio told people where to go, which shelters had water and when it was safe to return. In calmer times it has news, parliament, sea conditions, soca, and more than one program about farming.",
+      "The national station of Saint Vincent and the Grenadines was given its present form on 1 July 1986. When the volcano La Soufrière erupted in April 2021 and ash covered the island, NBC Radio carried the scientists’ reports and the government’s announcements day after day. In calmer times it has news, parliament, sea conditions and soca, and more than one program about farming.",
     tip: "June and July bring Vincy Mas, the carnival, with new soca every day.",
   },
   {
@@ -609,8 +609,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["alternative rock", "indie", "electronic", "public radio"],
     about:
-      "Colombia’s public broadcaster created Radiónica in 2005 for young people who wanted something other than charts. It has done a great deal for the country’s independent bands since then: cumbia turned electronic, hip hop from Medellín, rock from Bogotá and marimba music from the Pacific coast, side by side with the best from abroad. Its annual concert is free.",
-    tip: "Weekday mornings in Bogotá for the conversation, evenings for the genres.",
+      "Colombia’s public broadcaster created Radiónica in 2005 for young people who wanted something other than charts. It has done a great deal for the country’s independent bands since then: cumbia turned electronic, hip hop from Medellín, rock from Bogotá and marimba music from the Pacific coast, side by side with the best from abroad.",
+    tip: "Listen for the Colombian names between the imports. This is the quickest way to get to know them.",
   },
   {
     slug: "blu-radio",
@@ -621,8 +621,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["news", "talk", "sports"],
     about:
-      "Blu Radio was launched in 2012 by one of Colombia’s big media groups and in a few years talked its way into a market that two old giants had divided between themselves. News, interviews, football and humor make up the day. Mañanas Blu, the long morning program, regularly has the president on the line and half the country commenting on what was said.",
-    tip: "Six to ten in the morning, Bogotá time. The accent is one of the clearest for learners of Spanish.",
+      "Blu Radio was launched in 2012 by one of Colombia’s big media groups and in a few years talked its way into a market that older giants had divided between themselves. News, interviews, football and humor make up the day. Mañanas Blu, the long morning program, is where politicians are questioned and listeners say what they think of the answers.",
+    tip: "Start with Mañanas Blu. The accent of Bogotá is one of the clearest for learners of Spanish.",
   },
   {
     slug: "radio-nacional-de-colombia",
@@ -634,7 +634,7 @@ export const americas: StationNote[] = [
     formats: ["cumbia", "vallenato", "latin", "news", "public radio"],
     about:
       "The public station of a country that is one of the most musical on earth, and often one of the least peaceful. Founded in 1940, Radio Nacional has put up transmitters in regions that the war had cut off and lets people there speak for themselves. The music is Latin American and for the most part Colombian: cumbia, bullerengue, joropo, bambuco, currulao, vallenato.",
-    tip: "Weekends come live from regional festivals. If you want to know what a gaita is, this will tell you.",
+    tip: "If you want to know what a gaita is, this will tell you: a long flute from the Caribbean coast that is played in pairs.",
   },
   {
     slug: "olimpica-stereo",
@@ -645,7 +645,7 @@ export const americas: StationNote[] = [
     formats: ["vallenato", "salsa", "reggaeton", "latin"],
     about:
       "The party of the Caribbean coast, exported to the whole of Colombia. Olímpica comes from Barranquilla, a city with one of the biggest carnivals in the world, and plays vallenato, salsa, champeta, merengue and reggaeton in proportions only it knows. The presenters shout greetings over the introductions as at a street sound system. Resistance is possible but looks silly.",
-    tip: "December, when Colombia dances for a month, and the four days of Barranquilla’s carnival in February.",
+    tip: "December, when Colombia dances for a month, and the four days of Barranquilla’s carnival, just before Ash Wednesday.",
   },
   {
     slug: "radio-rumbos",
@@ -656,8 +656,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["news", "talk", "sports", "oldies"],
     about:
-      "Radio Rumbos opened in Caracas in 1949 and for decades its newscast was simply the news for millions of Venezuelans. Today’s station has to work in difficult conditions, as all Venezuelan media do. It offers information, opinion, sport and the music that people in their fifties remember, and it is heard by many of the Venezuelans who now live in Bogotá, Lima, Santiago or Miami.",
-    tip: "Mornings in Caracas for the news. Baseball season runs from October to January.",
+      "Radio Rumbos has been on 670 AM in Caracas for generations, and for decades its newscast was simply the news for millions of Venezuelans. In December 2020 a court ruling took its programs off the air for a time. Today’s station works in the difficult conditions that all Venezuelan media know, with information, opinion, sport and music, and it is heard by many of the Venezuelans who now live abroad.",
+    tip: "Start with the news from Caracas. Baseball season runs from October to January.",
   },
   {
     slug: "hcjb",
@@ -680,8 +680,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["news", "talk", "sports"],
     about:
-      "Radio Programas del Perú started in 1963 with soap operas and became, from 1979, the country’s all-news station. It covers a land where one side of a mountain may be under fog and the other under snow, with correspondents in all of its 25 regions. Taxi drivers in Lima, shopkeepers in Cusco and fishermen in Iquitos all quote it. Politics here is never short of plot.",
-    tip: "Six to nine in the morning, Lima time. When the earth shakes, the microphones open for callers at once.",
+      "Radio Programas del Perú started in 1963 with radio dramas and turned to news at the end of the 1970s. It covers a land where one side of a mountain may be under fog and the other under snow, and its signal reaches nearly all of it. Taxi drivers in Lima, shopkeepers in Cusco and fishermen in Iquitos all quote it. Politics here is never short of plot.",
+    tip: "When the earth shakes in Peru, this is where people turn first. On a quiet day, start with the interviews.",
   },
   {
     slug: "radio-filarmonia",
@@ -692,8 +692,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["classical", "jazz", "culture"],
     about:
-      "Peru’s only classical station, 102.7 in Lima, is run by a nonprofit that has rescued it from closing more than once. Besides Bach and Mozart it has a rare specialty: the baroque music written in the cathedrals and missions of the Andes, some of it in Quechua. Jazz, Peruvian songs and children’s programs fill in the edges.",
-    tip: "Evenings in Lima. When you hear a choir with drums and a harp, you may be in Cusco around 1650.",
+      "Peru’s classical station, 102.7 in Lima, has been on the air since 1984 and has had to fight for its survival more than once, most recently in 2019, when it asked listeners and companies for help. Besides Bach and Mozart it has room for the baroque music that was written in the cathedrals and missions of the Andes. Jazz and Peruvian songs fill in the edges.",
+    tip: "When you hear a choir with drums and a harp, you may be in Cusco around 1650.",
   },
   {
     slug: "radio-fides",
@@ -704,8 +704,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["news", "talk", "sports", "catholic"],
     about:
-      "The Jesuits founded Radio Fides in La Paz in 1939, and it is one of the best-known news networks in Bolivia. It has been silenced in the course of the country’s many coups, and returning to the air was a point of honor. News in Spanish, reports from miners, coca growers and city councils, football at 3,600 meters and Mass on Sunday are its business.",
-    tip: "Early morning, La Paz time. Before Christmas Fides collects toys for children, a tradition older than many of its listeners.",
+      "The Jesuits founded Radio Fides in La Paz in 1939, and it is one of the best-known news stations in Bolivia. During the coup of July 1980 armed men fired on the station and destroyed its equipment, and it had to fall silent. It came back. News in Spanish, reports from miners, coca growers and city councils, football at 3,600 meters and Mass on Sunday are its business.",
+    tip: "Start with the news from La Paz. Before Christmas the station collects toys for children.",
   },
   {
     slug: "radio-sarandi",
@@ -716,8 +716,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["news", "talk", "sports"],
     about:
-      "Montevideo listens to the radio in the morning with a gourd of mate in one hand, and Sarandí is one of the main reasons. The station has existed since the 1930s and has long been a leader in news and conversation: unhurried interviews, politicians of all parties who know one another from school, and football, which a nation of three and a half million takes quite personally.",
-    tip: "Seven to noon, Montevideo time. Spanish at the River Plate is sung as much as spoken.",
+      "Montevideo listens to the radio in the morning with a gourd of mate in one hand, and Sarandí is one of the main reasons. The station on 690 AM has long been a leader in news and conversation: unhurried interviews, politicians of all parties, and football, which a nation of three and a half million takes quite personally.",
+    tip: "Spanish at the River Plate is sung as much as spoken. An interview is the best place to hear it.",
   },
   {
     slug: "babel-fm",
@@ -728,7 +728,7 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["world music", "public radio"],
     about:
-      "Babel 97.1 is a public station in Montevideo with a simple idea: music from the whole world, around the clock, in as many languages as possible. English gets no head start. A Portuguese fado may be followed by Senegalese guitar, French chanson, a Turkish singer or a Japanese band. The host tells you where you have landed, and then the trip goes on.",
+      "Babel 97.1 is a public station in Montevideo with a simple idea: music from the whole world, around the clock, sung in many languages or not sung at all. English gets no head start. A Portuguese fado may be followed by Senegalese guitar, French chanson, a Turkish singer or a Japanese band.",
     tip: "Good for cooking and for finding out what you like. Take notes.",
   },
   {
@@ -741,7 +741,7 @@ export const americas: StationNote[] = [
     formats: ["pop", "hits", "entertainment"],
     about:
       "Buenos Aires has fought radio wars for decades, and La 100, at 99.9, has won many of them. It plays the hits of the past forty years in Spanish and English, romantic ones above all, and hands the microphone to well-known entertainers from television. The morning show is a mixture of gossip, tenderness and jokes that Argentines take to work with them.",
-    tip: "Weekday mornings, Buenos Aires time. In the evening come the love songs.",
+    tip: "Half an hour tells you what Argentina sings along to in the car.",
   },
   {
     slug: "rock-and-pop",
@@ -753,7 +753,7 @@ export const americas: StationNote[] = [
     formats: ["rock", "alternative rock", "talk"],
     about:
       "Argentina came out of a dictatorship in 1983, and in January 1985 this station gave its youth a sound: loud, funny and disrespectful. Rock & Pop brought the great foreign bands to Buenos Aires and treated the local ones as equals, which they were. Serious journalists and shameless comedians worked side by side in its programs, and a whole generation speaks in their catchphrases.",
-    tip: "Afternoon and evening. When Argentine rock is on, turn it up: Sumo, Los Redondos, Charly García.",
+    tip: "When Argentine rock is on, turn it up: Sumo, Los Redondos, Charly García.",
   },
   {
     slug: "la-folklorica",
@@ -765,7 +765,7 @@ export const americas: StationNote[] = [
     formats: ["folk", "public radio"],
     about:
       "Argentina is much larger than tango. This channel of the public Radio Nacional, 98.7 in Buenos Aires, plays the music of the provinces: zambas and chacareras from the northwest, chamamé with accordion from the rivers, tonadas from the wine country, and singers from Mercedes Sosa and Atahualpa Yupanqui to people you will not find in any shop.",
-    tip: "Late January, for live broadcasts from the great festival in Cosquín. Sunday lunchtime is for barbecues and chacareras.",
+    tip: "Late January is festival time in Cosquín, and the public radio is there. For the rest of the year, listen for the chacareras.",
   },
   {
     slug: "la-2x4",
@@ -777,7 +777,7 @@ export const americas: StationNote[] = [
     formats: ["tango", "public radio"],
     about:
       "The city of Buenos Aires owns a tango station, as is only right. It has been called La 2x4, after the old two-four beat, since October 2000, and it plays nothing but tango: Gardel, Troilo, Pugliese and Piazzolla along with orchestras that were formed last year. The presenters treat singers who died in 1935 as if they had just stepped out for a coffee.",
-    tip: "After midnight in Buenos Aires, when the dance halls fill. August has the tango world championship.",
+    tip: "August brings the tango world championship to the city. On any other night, push the table aside.",
   },
   {
     slug: "futurock",
@@ -789,7 +789,7 @@ export const americas: StationNote[] = [
     formats: ["talk", "politics", "culture", "indie"],
     about:
       "An internet station from Buenos Aires, founded by a group of journalists and comedians who had been working for larger media and wanted to see what would happen without bosses. Subscribers pay for it. Politics from a progressive and feminist point of view, laughter, books, football and new Argentine music are mixed with a good deal of self-mockery.",
-    tip: "Weekday mornings and early evenings. A fast course in porteño slang is included.",
+    tip: "A fast course in porteño slang is included. If you learn Spanish, keep a notebook handy.",
   },
   {
     slug: "cadena-3",
@@ -800,8 +800,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["news", "talk", "sports", "cuarteto"],
     about:
-      "Most Argentine media are run from Buenos Aires, and this one emphatically is not. Cadena 3 grew out of an old station in Córdoba, LV3, and its network now covers a large part of the country. News, traffic, village anniversaries, folk music and cuarteto, the unstoppable dance music of Córdoba, are presented in the singsong accent for which the city is loved and teased.",
-    tip: "Seven to noon on weekdays. If a piano and a bass seem to be running a race, that is cuarteto.",
+      "Most Argentine media are run from Buenos Aires, and this one emphatically is not. Cadena 3 grew out of LV3, a station founded in Córdoba in 1930, and its network now covers a large part of the country. News, traffic, village anniversaries and folk music are presented in the singsong accent for which the city is loved and teased. Cuarteto, the unstoppable dance music of Córdoba, was first heard on LV3 in June 1943.",
+    tip: "If a piano and a bass seem to be running a race, that is cuarteto. You are listening at its birthplace.",
   },
   {
     slug: "radio-cooperativa",
@@ -813,8 +813,8 @@ export const americas: StationNote[] = [
     formats: ["news", "talk", "sports"],
     homepage: "https://www.cooperativa.cl",
     about:
-      "“Cooperativa is on the air” and a short drum signal: under the Pinochet dictatorship these seconds made hearts beat faster in Chile, because the station would now report what others kept quiet. It was closed several times for it. Founded in Valparaíso in 1935, it is still one of the country’s most trusted news stations, with sharp interviews, football and good Chilean music.",
-    tip: "Seven to nine in the morning, Santiago time. 11 September still brings back the archive.",
+      "A drumroll, then breaking news: under the Pinochet dictatorship these seconds made hearts beat faster in Chile, because the station would now report what others kept quiet. It was suspended for it. Founded in Valparaíso in 1935, it is still one of the country’s best-known news stations, with sharp interviews, football and good Chilean music.",
+    tip: "Start with the news program El Diario de Cooperativa. Around 11 September the archive speaks.",
   },
   {
     slug: "radio-bio-bio",
@@ -825,8 +825,8 @@ export const americas: StationNote[] = [
     languages: ["Spanish"],
     formats: ["news", "talk"],
     about:
-      "A family founded this station in Concepción in 1966, far from the capital, and it has kept a southern distance from Santiago. When the earthquake of February 2010 cut off the region, Bío-Bío went on broadcasting and passed on messages from people looking for one another. It is among the most listened-to news stations of Chile, never belonged to a political camp and annoys all of them.",
-    tip: "On the hour for news. The opinionated morning commentaries have made several ministers late for work.",
+      "A family founded this station in Concepción in 1966, far from the capital, and it has kept a southern distance from Santiago. When the earthquake of February 2010 cut off the region, Bío-Bío was among the voices that went on broadcasting. It is one of the most listened-to news stations of Chile and prides itself on belonging to no political camp, which annoys all of them.",
+    tip: "Start with the news, then stay for the opinions. They are not whispered.",
   },
   {
     slug: "radio-beethoven",
@@ -838,8 +838,8 @@ export const americas: StationNote[] = [
     formats: ["classical", "opera", "jazz"],
     homepage: "https://www.beethovenfm.cl",
     about:
-      "When its owners closed Santiago’s classical station in 2019 after 38 years, listeners collected signatures, and the Catholic University stepped in and brought it back in 2020 with many of the old voices. Radio Beethoven plays the classical repertoire with pleasure and without solemnity, and makes room for Chilean composers, jazz and long programs on opera.",
-    tip: "Late evening in Santiago for the quiet programs. For the ninth symphony, wait until New Year.",
+      "When its owners closed Santiago’s classical station at the end of November 2019, after almost four decades, the protest was loud, and the Catholic University stepped in. Since 1 April 2020 Radio Beethoven has been back on a new frequency. It plays the classical repertoire with pleasure and without solemnity, and makes room for Chilean composers, jazz and long programs on opera.",
+    tip: "The Ninth will come sooner or later. Until then, listen for the Chilean composers in between.",
   },
   {
     slug: "jovem-pan",
@@ -851,7 +851,7 @@ export const americas: StationNote[] = [
     formats: ["pop", "dance", "talk", "news"],
     about:
       "Jovem Pan began in São Paulo in the 1940s as Rádio Panamericana, was devoted to sport for years, and is now two things at once: a youth network with pop, dance and comedy, and one of the most opinionated talk operations in Brazil, whose conservative line supporters and critics discuss at equal volume. This is the São Paulo station.",
-    tip: "Weekday mornings and lunchtime for the humor. The time checks, rattled off on the minute, are a Brazilian legend.",
+    tip: "Music, comedy or an argument about politics: you may get any of the three, so give it ten minutes before you decide.",
   },
   {
     slug: "cbn-sao-paulo",
@@ -863,8 +863,8 @@ export const americas: StationNote[] = [
     formats: ["news", "talk", "sports"],
     homepage: "https://cbn.globo.com",
     about:
-      "The slogan, “the radio that plays news”, was a novelty in Brazil in October 1991, when the Globo group started the country’s first all-news network. CBN lets its people explain things: economics before breakfast, wine at lunchtime, football at night. In a city where a drive to work may take two hours, that is a service to mental health.",
-    tip: "Six to nine in the morning, São Paulo time. Take the traffic report as poetry.",
+      "The slogan, “the radio that plays news”, was a novelty in Brazil in October 1991, when the Globo group started the country’s first all-news network. CBN lets its people explain things, from the economy to wine to football. In a city where a drive to work may take two hours, that is a service to mental health.",
+    tip: "Take the traffic report as poetry. The names of the avenues alone are worth it.",
   },
   {
     slug: "radio-gaucha",
@@ -876,7 +876,7 @@ export const americas: StationNote[] = [
     formats: ["news", "sports", "football", "talk"],
     about:
       "In the far south of Brazil people drink mate, ride horses, barbecue whole ribs and listen to Gaúcha. The station from Porto Alegre was founded in 1927. It reports on everything in Rio Grande do Sul, from soybeans to the terrible floods of May 2024, and it is a power in football, where neutrality between Grêmio and Internacional is the hardest job in journalism.",
-    tip: "Derby days, known as Gre-Nal. On ordinary mornings, news with a southern accent.",
+    tip: "Derby days, known as Gre-Nal. On ordinary days, news with a southern accent.",
   },
   {
     slug: "radio-itatiaia",
@@ -888,7 +888,7 @@ export const americas: StationNote[] = [
     formats: ["sports", "football", "news", "talk"],
     about:
       "Itatiaia, from Belo Horizonte, has been the radio of Minas Gerais since the early 1950s, and people in the state say that you can walk down a street and not miss a word. Football is a religion, with Atlético and Cruzeiro as the two rites. News, service for listeners who have lost their documents or their dogs, and mineiro good humor fill the hours between matches.",
-    tip: "Wednesday and Sunday for football. The commentators draw out the word gol until neighbors join in.",
+    tip: "Pick a match day. The commentators draw out the word gol until neighbors join in.",
   },
   {
     slug: "cultura-fm",
@@ -900,8 +900,8 @@ export const americas: StationNote[] = [
     formats: ["classical", "choro", "jazz", "public radio"],
     homepage: "https://cultura.uol.com.br/radio",
     about:
-      "Public radio at its best: Cultura FM, on 103.3 in São Paulo, has been looking after classical music in Brazil’s largest city since the 1970s. It broadcasts the concerts of the state symphony orchestra, explains Villa-Lobos, plays the baroque of Minas Gerais, choro and jazz, and has presenters who would rather tell you one good story than three dates.",
-    tip: "Saturday afternoon for the orchestra. Late in the evening the station plays new music, with a guide.",
+      "Public radio at its best: Cultura FM, on 103.3 in São Paulo, looks after classical music in Brazil’s largest city and belongs to the foundation that also runs the public television channel TV Cultura. It broadcasts concerts by the state symphony orchestra, explains Villa-Lobos, plays the baroque of Minas Gerais, choro and jazz, and has presenters who would rather tell you one good story than three dates.",
+    tip: "Look for the concerts of the state orchestra. If you only know Villa-Lobos by name, this is the place to change that.",
   },
   {
     slug: "radio-mec",
@@ -912,8 +912,8 @@ export const americas: StationNote[] = [
     languages: ["Portuguese"],
     formats: ["classical", "culture", "public radio"],
     about:
-      "Brazilian radio began with this station. In 1923 the anthropologist Edgard Roquette-Pinto founded the Rádio Sociedade in Rio de Janeiro as a school without walls, and in 1936 he gave it to the ministry of education on the condition that it never carry advertising. Rádio MEC still keeps to that. It plays classical music, choro, samba and jazz, a good part of it from its own archive.",
-    tip: "Weekday afternoons in Rio. Choro, played by people who have known each other for forty years, is the thing to wait for.",
+      "Brazilian radio began with this station. In 1923 the anthropologist Edgard Roquette-Pinto founded the Rádio Sociedade in Rio de Janeiro as a school without walls, and in 1936 he gave it to the ministry of education on the condition that it stay educational and carry no commercials. The public station still keeps to that. It plays classical music, choro, samba and jazz, a good part of it from its own archive.",
+    tip: "Wait for the choro: flute, guitars and a small guitar called cavaquinho, played by people who seem to have known each other for forty years.",
   },
   {
     slug: "nacional-da-amazonia",
@@ -925,7 +925,7 @@ export const americas: StationNote[] = [
     formats: ["news", "forró", "brega", "talk", "public radio"],
     about:
       "Since 1977 this station has been speaking to people who live a day’s boat ride from the nearest road. It broadcasts on shortwave from Brasília to the whole Amazon basin: news for riverside villages, malaria and vaccination advice, children’s stories, requests, and messages such as “Maria, your brother arrived safely.” Forró, brega and carimbó supply the music.",
-    tip: "Early in the morning, Brasília time, when half the forest is getting up. The messages are unforgettable.",
+    tip: "Wait for the messages, because they are unforgettable. The signal was made for places that no road reaches.",
   },
   {
     slug: "frei-caneca-fm",
@@ -936,7 +936,7 @@ export const americas: StationNote[] = [
     languages: ["Portuguese"],
     formats: ["mpb", "brazilian music", "culture", "public radio"],
     about:
-      "Recife decided in 1960 that it wanted a public radio station and got one 56 years later. Frei Caneca, 101.5, named after a rebellious friar who was executed in 1825, belongs to the city and plays the music of Pernambuco: frevo, maracatu, coco, manguebeat and whatever the young bands of the suburbs have recorded this month. Hardly anything on it is played by commercial stations.",
+      "Recife decided in 1960 that it wanted a public radio station and waited more than half a century for it. Frei Caneca, 101.5, named after a rebellious friar who was executed in 1825, belongs to the city and has had a full program since 2018. It plays the music of Pernambuco: frevo, maracatu, coco, manguebeat and whatever the young bands of the suburbs have recorded this month. Hardly anything on it is played by commercial stations.",
     tip: "Carnival, when Recife and Olinda dance for a week and the station is among them.",
   },
   {
@@ -949,7 +949,7 @@ export const americas: StationNote[] = [
     formats: ["easy listening", "classic hits", "pop"],
     about:
       "Soft, polished and almost free of talk: Antena 1 plays international ballads and pop from the 1970s to now for Brazilians who have had enough noise for one day. The São Paulo station has cultivated the same calm for decades, with announcements that sound as if somebody were closing a car door gently. It is a popular stream in offices far beyond Brazil.",
-    tip: "Evenings, or the São Paulo rush hour. Song titles are shown, which settles arguments about who sang that.",
+    tip: "Put it on for the São Paulo rush hour, or for your own. If a song title escapes you, look at the player.",
   },
   {
     slug: "voice-of-guyana",
@@ -961,6 +961,6 @@ export const americas: StationNote[] = [
     formats: ["news", "chutney", "soca", "reggae", "public radio"],
     about:
       "The national station of the only English-speaking country in South America. Voice of Guyana reaches from the coast, where nearly everybody lives, to Amerindian villages in the savannas, with news, cricket, messages, agriculture and educational programs. The music tells the country’s story: chutney from Indian families, soca and calypso, reggae, and gospel on Sundays.",
-    tip: "Early mornings for the greetings and death announcements. When the West Indies bat, that is all there is.",
+    tip: "Listen for the greetings and the death announcements, which tell you more than any brochure. When the West Indies bat, that is all there is.",
   },
 ];

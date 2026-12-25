@@ -10,8 +10,8 @@ export const europeEast: StationNote[] = [
     languages: ["Greek"],
     formats: ["news", "talk", "sports"],
     about:
-      "Private radio came to Greece only at the end of the 1980s, and Skai was among the first to use the chance. The Athens station is all talk: politics in the morning, call-ins, economics, and football in the evening, at a volume that suits the subject. Its newsroom also feeds a television channel and one of the country’s large news sites.",
-    tip: "Mornings in Athens. Greek political interviews are a contact sport.",
+      "Private radio came to Greece only at the end of the 1980s, and Skai was among the first to use the chance, in 1989. The Athens station is all talk: politics, call-ins, economics and football, at a volume that suits the subject. It belongs to a media group that also has a national television channel and one of the country’s large news sites.",
+    tip: "Greek political interviews are a contact sport. You can hear that even without knowing a word of the language.",
   },
   {
     slug: "pepper-966",
@@ -22,8 +22,8 @@ export const europeEast: StationNote[] = [
     languages: ["Greek"],
     formats: ["soul", "funk", "jazz", "blues"],
     about:
-      "Soul, funk, jazz, blues and well-chosen pop from Athens, put together by presenters who evidently buy records. Pepper belongs to a small group of Greek stations that treat music as something to be curated rather than rotated, and it has the late, warm, slightly smoky sound of a bar that is not in the guidebooks.",
-    tip: "After ten in the evening, Athens time, when the city is only starting to go out.",
+      "Soul, funk, jazz, blues and well-chosen pop from Athens. Pepper is counted among the stations of the city that mix their music widely instead of playing forty hits in a circle, even if it has moved a little closer to the mainstream. It has the late, warm, slightly smoky sound of a bar that is not in the guidebooks.",
+    tip: "It suits the hours after dinner, when Athens is only starting to go out.",
   },
   {
     slug: "kral-fm",
@@ -34,8 +34,8 @@ export const europeEast: StationNote[] = [
     languages: ["Turkish"],
     formats: ["arabesk", "turkish pop", "pop"],
     about:
-      "Kral means king, and the kingdom is arabesk and Turkish pop. The station started in the early 1990s, soon after private radio appeared in Turkey, and made room for music that state radio had kept off the air because it was thought too sad, too oriental and too popular. Its songs about fate, exile and faithless lovers are sung along to by taxi drivers and by people who would not admit it.",
-    tip: "Late at night in Istanbul is the hour of the great ballads. Look for the names of Müslüm Gürses and Ferdi Tayfur.",
+      "Kral means king, and the kingdom is arabesk and Turkish pop. The station started in the early 1990s, soon after private radio appeared in Turkey. State radio had kept most arabesk singers off the air in the decades before, although half the country was listening to their cassettes. Kral played them all day and was the most popular station in Turkey for years. The songs about fate, exile and faithless lovers are sung along to by taxi drivers and by people who would not admit it.",
+    tip: "Look for the names of Müslüm Gürses and Ferdi Tayfur, two of the great voices of arabesk.",
   },
   {
     slug: "trt-turku",
@@ -46,8 +46,8 @@ export const europeEast: StationNote[] = [
     languages: ["Turkish"],
     formats: ["folk", "turkish folk music", "public radio"],
     about:
-      "Türkü is the word for a Turkish folk song, and Turkish Radio has been collecting them since the 1930s, when musicologists traveled from village to village with recording machines. This channel plays nothing else. You hear the long-necked bağlama, laments from the east, dances from the Black Sea in odd meters and love songs from the Aegean, each announced with its region.",
-    tip: "Songs change with every region, so an hour is a trip through Anatolia. Mornings are the liveliest.",
+      "Türkü is the word for a Turkish folk song. From 1937 on, musicologists led by Muzaffer Sarısözen traveled through the country with recording machines to collect them, and much of what Turkish Radio sings and plays goes back to those trips. This channel, on the air since 2009, plays nothing else. You hear the long-necked bağlama, laments from the east, dances from the Black Sea in odd meters and love songs from the Aegean.",
+    tip: "Songs change with every region, so an hour is a trip through Anatolia.",
   },
   {
     slug: "trt-nagme",
@@ -57,8 +57,8 @@ export const europeEast: StationNote[] = [
     languages: ["Turkish"],
     formats: ["ottoman classical music", "public radio"],
     about:
-      "The classical music of the Ottoman court and of old Istanbul has a channel of its own on Turkish public radio. Nağme plays works for ney, tanbur, kemençe and voice in the makams, the modes that give each piece its color and are said to suit different times of day. Many recordings come from the radio’s own ensembles, some of them half a century old.",
-    tip: "Evening, with tea. If your ear stumbles over notes between the notes, those are intended.",
+      "The classical music of the Ottoman court and of old Istanbul has had a channel of its own on Turkish public radio since 2009. Nağme plays works for ney, tanbur, kemençe and voice in the makams, the modes that give each piece its color. Muezzins know them too: the call to prayer changes its makam with the time of day.",
+    tip: "Try it in the evening, with tea. If your ear stumbles over notes between the notes, those are intended.",
   },
   {
     slug: "apacik-radyo",
@@ -70,8 +70,8 @@ export const europeEast: StationNote[] = [
     formats: ["talk", "culture", "jazz", "world music", "community radio"],
     homepage: "https://acikradyo.com.tr",
     about:
-      "Açık means open, and since 1995 this listener-supported Istanbul station has been open to ecology, human rights, jazz, literature and any music that is not on elsewhere, with programs made by some hundreds of volunteers. In October 2024 the regulator took away its FM license. The station went on over the internet with a new name that raises the stakes: Apaçık Radyo, “wide open radio”.",
-    tip: "The morning program reads the world’s papers from an environmental point of view. Evenings are for music.",
+      "Açık means open, and since November 1995 this listener-supported Istanbul station has been open to ecology, human rights, jazz, literature and any music that is not on elsewhere, with programs made by hundreds of volunteers. In 2024 the regulator withdrew its license after the words “Armenian genocide” had been spoken on the air, and on 16 October it had to leave FM. Three weeks later it was back on the internet with a name that raises the stakes: Apaçık Radyo, “wide open radio”.",
+    tip: "Açık Gazete, “the open newspaper”, is the news program that cost the station its license. It is still being made.",
   },
   {
     slug: "radio-357",
@@ -95,7 +95,7 @@ export const europeEast: StationNote[] = [
     formats: ["talk", "culture", "folk", "jazz"],
     about:
       "Nowy Świat means New World and is also the name of an elegant street in Warsaw. The station went on the air in July 2020, the first of two founded by people who had left public radio, and is paid for by its audience. Conversation, literature, satire and carefully selected music from folk to jazz give it the air of a café where nobody asks you to hurry up.",
-    tip: "Weekday mornings, Warsaw time, and Sunday for the slower, more literary programs.",
+    tip: "The talk is half the pleasure. Without any Polish, the music between the conversations is reason enough to stay.",
   },
   {
     slug: "trojka",
@@ -106,8 +106,8 @@ export const europeEast: StationNote[] = [
     languages: ["Polish"],
     formats: ["rock", "alternative rock", "culture", "public radio"],
     about:
-      "The third program of Polish Radio, founded in 1962, was a miracle of the communist decades: a state station with good jokes and Western rock. Its listeners’ chart, begun in 1982, became a weekly institution. In May 2020 a song critical of the ruling party’s leader reached number one, the result was withdrawn, and much of the staff resigned. The station has been trying to win its people back since.",
-    tip: "Evenings for concerts and album programs. The archive of live recordings is a national treasure.",
+      "The third program of Polish Radio, on the air since 1 April 1962, was a miracle of the communist decades: a state station with good jokes and Western rock. Its listeners’ chart, begun in 1982, became a weekly institution. In May 2020 a song critical of the ruling party’s leader reached number one, the result was withdrawn, and much of the staff resigned. The station has been trying to win its people back since.",
+    tip: "The song that started it all was “Twój ból jest lepszy niż mój” by Kazik. The title means “Your pain is better than mine”.",
   },
   {
     slug: "rmf-fm",
@@ -118,8 +118,8 @@ export const europeEast: StationNote[] = [
     languages: ["Polish"],
     formats: ["pop", "hits", "news"],
     about:
-      "On 15 January 1990, a few months after the fall of communism, a station in Kraków with French help and borrowed equipment became the first private radio in Poland. RMF still broadcasts from a hill above that city, and it has been the country’s most popular station for many years. Hits, competitions and a fast newsroom with reporters in yellow and blue cars are the recipe.",
-    tip: "On the hour for news. The weekday morning show wakes about as many Poles as all alarm clocks together.",
+      "On 15 January 1990, a few months after the fall of communism, a station in Kraków became the first private radio in Poland. The first song was “Africa” by Toto. RMF still broadcasts from the foot of the Kościuszko Mound, a hill that the city once built for a national hero, and it has been the country’s most popular station for most of the time since. Hits, competitions and a fast newsroom are the recipe.",
+    tip: "The three letters stand for Radio Muzyka Fakty: radio, music, facts. That is also the order of business.",
   },
   {
     slug: "cesky-rozhlas-radiozurnal",
@@ -131,7 +131,7 @@ export const europeEast: StationNote[] = [
     formats: ["news", "talk", "public radio"],
     about:
       "Regular broadcasting in Prague began on 18 May 1923, from a tent on an airfield, which makes Czech Radio one of the oldest in Europe. Twice the building was fought over, in May 1945 and in August 1968, when announcers kept talking as the tanks came down the street. Radiožurnál is its news channel: bulletins, interviews, sport and calm music in between.",
-    tip: "Interviews with politicians run in the morning. On 21 August the recordings of 1968 are played, and they still raise the hair.",
+    tip: "The address, Vinohradská 12, has been the home of Czech Radio since 1933. Every Czech knows it from the history books.",
   },
   {
     slug: "radio-1-prague",
@@ -142,8 +142,8 @@ export const europeEast: StationNote[] = [
     languages: ["Czech"],
     formats: ["alternative rock", "electronic", "indie", "drum and bass"],
     about:
-      "In October 1990 a pirate station began broadcasting from the vaults under the hill where Prague’s gigantic Stalin monument had stood. It called itself Radio Stalin, was closed within days, and soon returned legally as Radio 1. It has been the city’s alternative station ever since, with DJs who choose their own music, from post-punk to drum and bass, and a decades-old indifference to charts.",
-    tip: "Evening shows belong to individual DJs, some of whom have had the same hour since the 1990s.",
+      "On 19 October 1990 a pirate station began broadcasting from the vaults under the hill where Prague’s gigantic Stalin monument had stood. It called itself Radio Stalin, had its transmitter confiscated, came back under another name and has been legal since March 1991 as Radio 1. It has been the city’s alternative station ever since, with DJs who choose their own music, from post-punk to drum and bass, and a decades-old indifference to charts.",
+    tip: "The programs belong to their DJs, so try different hours. Each has a sound of its own.",
   },
   {
     slug: "radio-expres",
@@ -154,8 +154,8 @@ export const europeEast: StationNote[] = [
     languages: ["Slovak"],
     formats: ["pop", "hits", "traffic"],
     about:
-      "Slovakia’s most popular station has been on the air since 2000. What made it indispensable were its traffic reports, phoned in by an army of drivers who know every police camera between Bratislava and Košice. Hits from the past forty years, a talkative morning show and news on the hour do the rest, and the presenters are better known than most of the singers they play.",
-    tip: "Friday afternoon, when the whole of Bratislava drives home to its villages.",
+      "Slovakia’s most popular station started on 1 January 2000 and has belonged to the German Bauer group since 2013. What made it indispensable was the traffic news, which comes every half hour and even more often in the morning rush. Hits, a talkative breakfast show and news do the rest.",
+    tip: "Weekday mornings from six to nine, Bratislava time, when there is traffic news every twenty minutes.",
   },
   {
     slug: "radio-fm",
@@ -166,8 +166,8 @@ export const europeEast: StationNote[] = [
     languages: ["Slovak"],
     formats: ["indie", "electronic", "hip hop", "world music", "public radio"],
     about:
-      "The alternative channel of Slovak public radio, written with an underscore for reasons that must have seemed good at the time. Rádio_FM plays indie, electronic music, hip hop and world music, records concerts and presents the annual prizes for Slovak music that critics take most seriously. A small country with a lively scene needs one place where everything meets, and this is it.",
-    tip: "After seven in the evening the specialist DJs take over, and on weekends the live sets.",
+      "The alternative channel of Slovak public radio goes back to a rock station of 1991 and has carried its present name, with an underscore, since 2004. Rádio_FM plays indie, electronic music, hip hop and world music, records concerts and has given out its own music prizes, the Radio_Head Awards, since 2009. A small country with a lively scene needs one place where everything meets, and this is it.",
+    tip: "Slovak bands are the reason to tune in. You will hardly hear so many of them in one place anywhere else.",
   },
   {
     slug: "klubradio",
@@ -178,8 +178,8 @@ export const europeEast: StationNote[] = [
     languages: ["Hungarian"],
     formats: ["news", "talk"],
     about:
-      "Budapest’s liberal talk station lost its last FM frequency in February 2021, when the authorities refused to renew its license, and has been on the internet since. Its listeners pay for it. Call-ins, interviews and commentary take apart Hungarian politics from morning to night, with a stubbornness that supporters admire and opponents find exhausting. Since it went online, it can also be heard by the many Hungarians who have moved away.",
-    tip: "The phone-in programs in the late afternoon, Budapest time, give a good idea of what people are worried about.",
+      "Budapest’s liberal talk station, on the air since 1999, lost its last FM frequency in February 2021, when the authorities refused to renew its license, and has been on the internet since. In February 2026 the Court of Justice of the European Union ruled that the refusal had broken EU law. Listeners pay for the station. Call-ins, interviews and commentary take apart Hungarian politics with a stubbornness that supporters admire and opponents find exhausting.",
+    tip: "The phone-in programs give a good idea of what people in Hungary are worried about.",
   },
   {
     slug: "tilos-radio",
@@ -191,7 +191,7 @@ export const europeEast: StationNote[] = [
     formats: ["electronic", "world music", "alternative rock", "talk", "community radio"],
     about:
       "Tilos means forbidden, and so it was: from 21 August 1991, a pirate transmitter kept moving around Budapest to stay ahead of the authorities. The country then had no law for free radio, and the station was started to point that out. Legal since the middle of the decade, it is run by volunteers without commercials. Techno, Roma music, a debate on housing and poetry follow one another in no particular order.",
-    tip: "Friday and Saturday nights for DJ sets that come straight out of Budapest’s clubs.",
+    tip: "Do not look for an order. If you do not like what is on, the next program will be something else entirely.",
   },
   {
     slug: "bartok-radio",
@@ -202,8 +202,8 @@ export const europeEast: StationNote[] = [
     languages: ["Hungarian"],
     formats: ["classical", "opera", "folk", "jazz", "public radio"],
     about:
-      "A country that gave the world Liszt, Bartók, Kodály and Ligeti ought to have a good classical station, and does. Bartók Rádió, part of Hungarian public media, broadcasts concerts from Budapest’s Academy of Music and the opera house, old recordings by great Hungarian pianists and conductors, folk music and jazz. The announcements are brief and formal.",
-    tip: "Evening concerts begin at about half past seven in Budapest. Folk recordings, often field tapes, are well worth finding.",
+      "A country that gave the world Liszt, Bartók, Kodály and Ligeti ought to have a good classical station, and does. Bartók Rádió, part of Hungarian public media, grew out of a test service of 1957 and has been a regular program since the 1970s. Concerts and opera make up most of it, and jazz and literature have their place too.",
+    tip: "Listen for Hungarian pianists and conductors. The country has produced more great ones than its size would suggest.",
   },
   {
     slug: "europa-fm-romania",
@@ -214,8 +214,8 @@ export const europeEast: StationNote[] = [
     languages: ["Romanian"],
     formats: ["pop", "classic hits", "news"],
     about:
-      "Europa FM has been on the air since 2000 and is one of the few private stations in Romania that can be heard in most of the country and not only in Bucharest. It plays hits from the 1980s to the present and takes its news seriously, with a morning interview program that politicians dislike and cannot avoid. The mix makes it a companion for long drives across the Carpathians.",
-    tip: "Weekday mornings, Bucharest time, for the interviews. Weekends are for old hits.",
+      "Europa FM has been on the air since 26 May 2000 and is one of the few private stations in Romania that cover the whole country and not only Bucharest. It plays hits from the 1980s to the present and takes its news seriously. In its best-known program, România în Direct, the listeners call in to argue about the question of the day. The mix makes it a companion for long drives across the Carpathians.",
+    tip: "Look for România în Direct. Nothing tells you faster what the country is talking about.",
   },
   {
     slug: "bnr-horizont",
@@ -227,7 +227,7 @@ export const europeEast: StationNote[] = [
     formats: ["news", "talk", "public radio"],
     about:
       "Horizont is the main channel of Bulgarian National Radio, which grew out of a listeners’ association founded in 1930. News and debate fill most of the day. In between come concerts and, above all, recordings of Bulgarian folk music, including the women’s choirs with their close, piercing harmonies that turned a radio ensemble from Sofia into an international sensation.",
-    tip: "Early mornings have the most folk music. The choirs do not need to be loud to fill a room.",
+    tip: "When a women’s choir begins, stay. The voices do not need to be loud to fill a room.",
   },
   {
     slug: "radio-beograd-202",
@@ -239,7 +239,7 @@ export const europeEast: StationNote[] = [
     formats: ["rock", "alternative rock", "talk", "public radio"],
     about:
       "On the air since June 1969, Beograd 202 is the younger, city-minded channel of Serbian public radio, and at first only the capital could hear it. It played rock when that was still slightly suspicious, supported the famous Belgrade bands of the 1980s and has remained loyal to guitars, humor and local talk. The presenters address their listeners as if they lived in the next building, which many do.",
-    tip: "Afternoons in Belgrade. Listen for the bands of the Yugoslav new wave, which was as good as any.",
+    tip: "Listen for the bands of the Yugoslav new wave, which was as good as any.",
   },
   {
     slug: "yammat-fm",
@@ -250,8 +250,8 @@ export const europeEast: StationNote[] = [
     languages: ["Croatian"],
     formats: ["house", "soul", "jazz", "hip hop", "electronic"],
     about:
-      "A small station from Zagreb with very large ears. Yammat plays house, soul, jazz, Balkan curiosities, hip hop and pop from decades you had forgotten, all chosen by people and none of it by a formula. It is run by enthusiasts from the city’s club and art scene, and the studio has the reputation of being one of the better places to spend an evening.",
-    tip: "Weekend evenings for guest DJs. In summer it often sounds as if someone had moved the studio to the coast.",
+      "A small station from Zagreb with very large ears. Three people who had worked at the famous Radio 101 founded it, and it has been on 102.5 FM since early 2015. Yammat plays house, soul, jazz, Balkan curiosities, hip hop and pop from decades you had forgotten, and there is no formula to be heard behind the choice.",
+    tip: "Leave it on for a whole evening. In summer it often sounds as if someone had moved the studio to the coast.",
   },
   {
     slug: "radio-101",
@@ -262,7 +262,7 @@ export const europeEast: StationNote[] = [
     languages: ["Croatian"],
     formats: ["rock"],
     about:
-      "On 21 November 1996, the government tried to take away the license of this Zagreb station, and more than 100,000 people filled the main square to defend it, the largest protest the young country had seen. Radio 101 had begun in 1984 as a youth station and spoken more freely than anyone. It has changed owners several times since. This is its rock channel.",
+      "On 21 November 1996 about 120,000 people filled the main square of Zagreb, because the government wanted to take this station’s license away, and it was allowed to stay. Radio 101 had begun in 1984 as a youth station and spoken more freely than anyone. The decades since were harder: a bankruptcy in 2011 and, at the end of May 2021, the loss of its FM frequency. What is left of it, such as this rock channel, is on the internet.",
     tip: "Put it on for ex-Yugoslav rock next to the classics from Britain and America.",
   },
   {
@@ -274,8 +274,8 @@ export const europeEast: StationNote[] = [
     languages: ["Slovenian"],
     formats: ["alternative rock", "experimental", "jazz", "talk", "student radio"],
     about:
-      "One of the oldest student radio stations in Europe has been on the air in Ljubljana since May 1969. It was critical under socialism and is critical now. Punk had its first Yugoslav radio home here, and the programs still go where others do not: noise, jazz, theory, theater, local politics. The language is Slovenian, often of a kind that philosophy students speak.",
-    tip: "Evenings for new music, explained at length. The jingles alone are little works of art.",
+      "One of the oldest student radio stations in Europe has been on the air in Ljubljana since 9 May 1969. It came out of the student protests of the year before, was critical under socialism and is critical now. Punk had its first Yugoslav radio home here, and the programs still go where others do not: noise, jazz, theory, theater, local politics. The language is Slovenian, often of a kind that philosophy students speak.",
+    tip: "New music comes with an explanation here, sometimes a long one. The jingles alone are little works of art.",
   },
   {
     slug: "rsg-radio",
@@ -287,7 +287,7 @@ export const europeEast: StationNote[] = [
     formats: ["pop", "rock", "hits"],
     about:
       "RSG stands for Radio Stari Grad, the radio of Sarajevo’s old town. It was founded during the siege of the 1990s, when electricity came and went and a battery radio was often the only link to the next street. Today it is one of the most popular commercial stations in Bosnia and Herzegovina, playing pop and rock from the whole former Yugoslavia along with international hits.",
-    tip: "Drive time in Sarajevo. Bands from Zagreb, Belgrade and Sarajevo follow one another without a border check.",
+    tip: "Bands from Zagreb, Belgrade and Sarajevo follow one another here without a border check.",
   },
   {
     slug: "kanal-77",
@@ -298,8 +298,8 @@ export const europeEast: StationNote[] = [
     languages: ["Macedonian"],
     formats: ["news", "talk", "pop"],
     about:
-      "The first private radio station in Macedonia did not come from the capital but from the town of Štip, where a young man named Goran Gavrilov put it on the air on 4 October 1991, less than a month after the country had voted for independence. It grew into a national news station that has annoyed governments of all colors. News, interviews and well-mixed pop alternate.",
-    tip: "On the hour for news. Listen for songs in the seven-beat rhythm that Macedonians dance to as if it were nothing.",
+      "One of Macedonia’s first private radio stations did not come from the capital but from the town of Štip, where Goran Gavrilov and other young people fresh from university put it on the air on 4 October 1991, less than a month after the country had voted for independence. It has had a national license since 1997, with studios in Skopje and Bitola as well. News, interviews and well-mixed pop alternate.",
+    tip: "Listen for songs in the seven-beat rhythm that Macedonians dance to as if it were nothing.",
   },
   {
     slug: "top-albania-radio",
@@ -310,7 +310,7 @@ export const europeEast: StationNote[] = [
     languages: ["Albanian"],
     formats: ["pop", "hits"],
     about:
-      "Under communism, listening to foreign pop could cost an Albanian dearly. By the end of the 1990s Top Albania was playing it from Tirana all day long, along with the new Albanian pop, and private radio had arrived. It has remained one of the leading music stations of the country, with charts, summer shows on the coast and listeners in Kosovo, Italy and Switzerland.",
+      "Under communism, listening to foreign pop could cost an Albanian dearly. On 14 February 1998 Top Albania began playing it from Tirana all day long, along with the new Albanian pop, and two years later it had a license for the whole country. It belongs to the same group as the television channel Top Channel and is one of the best-known music stations in Albania.",
     tip: "Summer, when the diaspora comes home and every beach has a loudspeaker.",
   },
   {
@@ -323,7 +323,7 @@ export const europeEast: StationNote[] = [
     formats: ["news", "talk", "culture", "folk"],
     about:
       "“The Voice of Bessarabia” uses the historical name of the land between the Prut and the Dniester rivers, and that says a good deal about its outlook. The station broadcasts in Romanian for listeners in Moldova, with news, talks on history and culture, folk music and church feasts, and has kept its distance from Moscow since it started in the small town of Nisporeni in the year 2000.",
-    tip: "Weekend mornings bring folk music from both banks of the Prut, fiddles and pan flutes included.",
+    tip: "Look for the folk music from both banks of the Prut, fiddles and pan flutes included.",
   },
   {
     slug: "radio-svoboda",
@@ -334,7 +334,7 @@ export const europeEast: StationNote[] = [
     languages: ["Russian"],
     formats: ["news", "talk", "politics"],
     about:
-      "The Russian service of Radio Free Europe/Radio Liberty went on the air on 1 March 1953, four days before Stalin died, and the Soviet Union jammed it for 35 years. People listened all the same, late at night, one ear against the noise. It has broadcast from Prague since 1995, and since 2022, when it had to close its bureau in Moscow, its reporters have covered Russia from abroad once again. The U.S. Congress pays for it, and editorial independence is written into the law.",
+      "The Russian service of Radio Free Europe/Radio Liberty went on the air on 1 March 1953, four days before Stalin died, and the Soviet Union jammed it for 35 years. People listened all the same, one ear against the noise. It has broadcast from Prague since 1995 and, after its Moscow bureau had to close in 2022, covers Russia from abroad again. In March 2025 the government in Washington tried to stop the money. The courts objected, and the European Union and Sweden helped out until Congress approved funds again.",
     tip: "The news on the hour, read clearly and without hurry, is also a good exercise for anyone learning Russian.",
   },
   {
@@ -346,8 +346,8 @@ export const europeEast: StationNote[] = [
     languages: ["Ukrainian"],
     formats: ["pop", "hits"],
     about:
-      "The biggest hits, half of them Ukrainian: since the war came to the whole country in 2022, songs in Ukrainian have pushed Russian pop off the air altogether, and Hit FM shows how much good music there was to replace it with. Between the songs there is a cheerful morning show, a moment of silence at nine for the dead, and news when the sirens go.",
-    tip: "Nine o’clock in the morning, Kyiv time, for that minute. Afterwards the music goes on, which is rather the point.",
+      "The biggest hits, many of them Ukrainian. In June 2022, four months after the war had come to the whole country, parliament banned the music of Russian performers from the airwaves and raised the share of songs that must be in Ukrainian to 40 percent. Hit FM, one of the largest music networks in the country, shows how much good music there was to put in its place.",
+    tip: "At nine o’clock in the morning, Kyiv time, all of Ukraine observes a minute of silence for the dead. Afterwards the music goes on, which is rather the point.",
   },
   {
     slug: "radio-bayraktar",
@@ -358,7 +358,7 @@ export const europeEast: StationNote[] = [
     languages: ["Ukrainian"],
     formats: ["pop", "rock", "folk"],
     about:
-      "A radio station named after a Turkish drone, because in the spring of 2022 that drone had a song written about it that all of Ukraine was singing. Radio Bayraktar opened in the middle of the invasion and plays Ukrainian music only: patriotic pop, rock, folk and jokes in musical form at the expense of the enemy. It is morale, broadcast.",
+      "A radio station named after a Turkish drone, because in March 2022 that drone had a song written about it that all of Ukraine was singing. Radio Bayraktar opened in the first weeks of the invasion, on the frequencies of a station that had been called “Russian Radio”. It plays Ukrainian music only, with patriotic pop, rock, folk and jokes in musical form at the expense of the enemy. It is morale, broadcast.",
     tip: "Try it on 24 August, Independence Day. On other days, sing along in the car.",
   },
   {
@@ -370,8 +370,8 @@ export const europeEast: StationNote[] = [
     languages: ["Russian"],
     formats: ["pop", "hits"],
     about:
-      "Most of Unistar belongs to the Belarusian State University in Minsk, and it has the light touch of a good campus station that has grown up. It speaks Russian for the most part, plays European and American pop with few interruptions and is aimed at people in their twenties and thirties who live in the big cities. Politics is conspicuously absent.",
-    tip: "Weekday mornings, Minsk time, for the breakfast show. At night there is dance music with hardly a word in between.",
+      "Unistar was founded by the Belarusian State University in Minsk together with a German company and went on the air in December 2000. It has the light touch of a good campus station that has grown up: Russian for the most part, European and American pop, few interruptions. Politics is conspicuously absent.",
+    tip: "Good for an afternoon of work. Nobody will ask for your attention.",
   },
   {
     slug: "radio-orpheus",
@@ -382,7 +382,7 @@ export const europeEast: StationNote[] = [
     languages: ["Russian"],
     formats: ["classical", "opera", "public radio"],
     about:
-      "Russia’s state classical station. Orpheus broadcasts concerts from Moscow’s halls, opera from the Bolshoi and the Mariinsky, and recordings from the radio’s enormous archive with Richter, Oistrakh and Rostropovich. This stream is devoted to popular classics, single movements and overtures, with little talking. There are others for bel canto and more.",
+      "Russia’s state classical station began in 1960 as the Fourth Program of Soviet radio and has carried the name of the singer from the Greek myth since 1991. Orpheus broadcasts concerts from Moscow’s halls and has a symphony orchestra of its own. This stream is devoted to popular classics, single movements and overtures, with little talking. There are others for bel canto and more.",
     tip: "For complete works try the main channel. This one is for having Tchaikovsky in the kitchen.",
   },
   {
@@ -394,8 +394,8 @@ export const europeEast: StationNote[] = [
     languages: ["Estonian"],
     formats: ["pop", "oldies", "folk"],
     about:
-      "Only music in Estonian, around the clock, from the university town of Tartu: it sounds like a modest idea for a language of barely a million speakers, and it became one of the most popular stations in the country. Pop, old dance tunes, songs from films and from the great song festivals are all there. Requests and birthday greetings are read out in large numbers.",
-    tip: "Midsummer, 23 and 24 June, when Estonians light bonfires and every radio on every lawn is tuned to this.",
+      "Only music in Estonian, around the clock, from the university town of Tartu: it sounds like a modest idea for a language of barely a million speakers. Elmar threw out the foreign songs about half a year after it had started, and soon it was one of the most popular stations in the country. Pop, old dance tunes and folk songs take turns.",
+    tip: "Midsummer, 23 and 24 June, when Estonians light bonfires and everybody knows the words.",
   },
   {
     slug: "radio-naba",
@@ -406,8 +406,8 @@ export const europeEast: StationNote[] = [
     languages: ["Latvian"],
     formats: ["alternative rock", "punk", "electronic", "folk", "public radio"],
     about:
-      "Naba is Latvian for navel, and the station regards itself as just that for alternative music in Riga. It began at the end of 2002 with the support of the University of Latvia and is now the sixth channel of Latvian Radio. Punk, metal, experimental electronics, folk, hip hop and programs about books and film are made by volunteers who care little for formats.",
-    tip: "Every hour has a different host with a different obsession. Evenings, Riga time, are the most adventurous.",
+      "Naba is Latvian for navel, and the station regards itself as just that for alternative music in Riga. It began on 1 December 2002 with the support of the University of Latvia and is now the sixth channel of Latvian Radio. Punk, metal, experimental electronics, folk, hip hop and programs about books and film are made by more than a hundred people, among them students, musicians, writers and journalists.",
+    tip: "Every program has a different host with a different obsession. If one leaves you cold, wait for the next.",
   },
   {
     slug: "m-1",
@@ -416,9 +416,9 @@ export const europeEast: StationNote[] = [
     name: "M-1",
     city: "Vilnius",
     languages: ["Lithuanian"],
-    formats: ["classic hits", "pop", "dance"],
+    formats: ["pop", "hits"],
     about:
-      "M-1 went on the air in Vilnius on New Year’s Eve 1989, when Lithuania still belonged to the Soviet Union, and counts as the first private station in all of it. The first songs were Western, the presenters were students, and independence followed ten weeks later. Today M-1 is the country’s classic hit station, with dance music on weekends and several sister channels.",
+      "M-1 went on the air in Vilnius on New Year’s Eve 1989, when Lithuania still belonged to the Soviet Union, and the Lithuanian encyclopedia calls it the first non-state station in all of it. The transmitter stood in a university laboratory, the first song was Queen’s “Radio Ga Ga”, and independence followed ten weeks later. Today M-1 plays pop hits and belongs, with its sister stations, to the group behind the news site 15min.",
     tip: "31 December is the station’s birthday, which saves on fireworks.",
   },
   {
@@ -430,8 +430,8 @@ export const europeEast: StationNote[] = [
     languages: ["Lithuanian"],
     formats: ["news", "talk", "culture", "public radio"],
     about:
-      "Lithuanian public radio was born in Kaunas on 12 June 1926. In January 1991, when Soviet troops occupied its building in Vilnius and killed people who tried to protect the television tower, it went on broadcasting from elsewhere, and no Lithuanian has forgotten that. News, debate, radio plays, literature and folk music make up the national program.",
-    tip: "Weekday mornings for politics. 13 January is a day of remembrance, with the original recordings.",
+      "Lithuanian public radio was born in Kaunas on 12 June 1926. In January 1991 Soviet troops occupied the broadcasting building in Vilnius and killed people who had come to protect the television tower. Broadcasts went on from Kaunas, and no Lithuanian has forgotten that. News, debate, radio plays, literature and folk music make up the national program.",
+    tip: "On 13 January the country remembers those who died that night in 1991.",
   },
   {
     slug: "ylex",
@@ -442,8 +442,8 @@ export const europeEast: StationNote[] = [
     languages: ["Finnish"],
     formats: ["hip hop", "pop", "metal", "electronic", "public radio"],
     about:
-      "Yle’s youth channel plays new music from Finland and elsewhere before the commercial stations dare to: rap in Finnish, metal, indie, pop and electronic music. It is loud, friendly and strictly non-commercial, and appears wherever young Finns stand in a field in the rain to hear a band. Its new-music shows are where many domestic careers begin.",
-    tip: "Weekday evenings, Helsinki time, for new releases. Finnish rap is worth it for the sound of the language alone.",
+      "Yle’s youth channel, called Radiomafia until 2003, plays new music from Finland and elsewhere before the commercial stations dare to: rap in Finnish, metal, indie, pop and electronic music. It is loud, friendly and strictly non-commercial, and it will give an unknown band from a small town a chance.",
+    tip: "Finnish rap is worth it for the sound of the language alone.",
   },
   {
     slug: "jarviradio",
@@ -454,8 +454,8 @@ export const europeEast: StationNote[] = [
     languages: ["Finnish"],
     formats: ["tango", "humppa", "schlager", "folk"],
     about:
-      "Järvi means lake, and this station sits among the lakes and fields of South Ostrobothnia, in the west of Finland. It plays what the big city stations look down on and the dance pavilions cannot do without: tango, humppa, waltzes, schlager and accordion tunes. The Finns took up the tango a century ago, turned it to the minor key and have been dancing it in the light summer nights ever since.",
-    tip: "Saturday evening, when the dance floors by the lakes are full. Tango is the slow one.",
+      "Järvi means lake, and this station sits among the lakes and fields of South Ostrobothnia, in the west of Finland. It plays what the big city stations look down on and the dance pavilions cannot do without: Finnish schlager, tango, humppa and other tunes to dance to. The Finns took up the tango in 1913, turned it to the minor key and never let go of it again.",
+    tip: "Humppa is the fast one, with two beats to the bar. Tango is the slow one.",
   },
   {
     slug: "yle-klassinen",
@@ -466,8 +466,8 @@ export const europeEast: StationNote[] = [
     languages: ["Finnish"],
     formats: ["classical", "public radio"],
     about:
-      "Finland has more conductors per head than any other country, and Finnish public radio has recordings of nearly all of them. Yle Klassinen plays classical music without presenters, around the clock: Sibelius, of course, but also Rautavaara, Saariaho and other names from the north that you will seldom find on classical stations elsewhere.",
-    tip: "For long nights and long drives. 6 December, Independence Day, belongs to Sibelius.",
+      "The classical channel of Finnish public radio is music, music and more music, with very little said about it. Sibelius is there, of course, but so are Rautavaara, Saariaho and other names from the north that you will seldom find on classical stations elsewhere.",
+    tip: "For long nights and long drives. 6 December, Independence Day, is a good day for Sibelius.",
   },
   {
     slug: "sveriges-radio-p1",
@@ -478,8 +478,8 @@ export const europeEast: StationNote[] = [
     languages: ["Swedish"],
     formats: ["news", "talk", "culture", "public radio"],
     about:
-      "Sweden’s talk channel has been on the air, in one form or another, since New Year’s Day 1925. P1 is documentaries, news, science, philosophy and drama, all without advertising. Two programs are national events. In Sommar a different guest talks about life for an hour and chooses the music, every day from midsummer to August, and at Christmas a few more do so in Vinter.",
-    tip: "Sommar and its winter edition start at one in the afternoon, Swedish time. The sea weather report is unexpectedly beautiful.",
+      "Sweden’s talk channel has been on the air, in one form or another, since New Year’s Day 1925. P1 is documentaries, news, science, philosophy and drama, all without advertising. Two programs are national events. In Sommar, which dates from 1959, a different guest talks about life for an hour and a half and chooses the music, every day from midsummer to the middle of August, and at Christmas a few more do so in Vinter.",
+    tip: "Sommar and its winter edition start at one in the afternoon, Swedish time.",
   },
   {
     slug: "sveriges-radio-p3",
@@ -490,8 +490,8 @@ export const europeEast: StationNote[] = [
     languages: ["Swedish"],
     formats: ["pop", "hip hop", "indie", "public radio"],
     about:
-      "The Swedes export more pop songs than almost anyone, and P3 is where many of them are first heard. The youth channel of public radio, begun in the early 1960s in answer to pirate ships in the Baltic, mixes new music, comedy, social issues and documentaries that have won prizes and enormous podcast audiences. The awards it hands out in January are taken seriously by the industry.",
-    tip: "In December look out for Musikhjälpen, when presenters live in a glass house for a week and collect money.",
+      "The Swedes export more pop songs than almost anyone, and P3 is where many of them are first heard. The youth channel of public radio, on the air since the early 1960s, mixes new music, comedy, social issues and documentaries. In January it hands out its music awards, P3 Guld, for which the listeners vote.",
+    tip: "In December look out for Musikhjälpen, when presenters are locked in a glass house for a week and collect money.",
   },
   {
     slug: "nrk-p1",
@@ -502,8 +502,8 @@ export const europeEast: StationNote[] = [
     languages: ["Norwegian"],
     formats: ["news", "talk", "pop", "public radio"],
     about:
-      "Norway switched off its national FM network in 2017, the first country in the world to do so, and NRK P1 moved to digital radio with its audience grumbling behind it. It is the station for everyone: news, regional programs, familiar pop, quizzes and, all year round, advice on snow, berries and boats. Broadcasting under the name of NRK goes back to 1933. This is the Oslo edition.",
-    tip: "Saturday mornings, with coffee. At Easter the crime serial is as traditional as the oranges.",
+      "Norway switched off its national FM network in 2017, the first country in the world to do so, and NRK P1 moved to digital radio with its audience grumbling behind it. It is the station for everyone, with news, regional programs, familiar pop and a good deal of talk, and it is the one that has to stay on the air in an emergency. Broadcasting under the name of NRK goes back to 1933. This is the Oslo edition.",
+    tip: "At Easter Norwegians want crime stories, and NRK has been putting them on the radio for decades. It is as traditional as the oranges.",
   },
   {
     slug: "nrk-folkemusikk",
@@ -525,7 +525,7 @@ export const europeEast: StationNote[] = [
     languages: ["Northern Sámi", "Norwegian"],
     formats: ["news", "joik", "culture", "public radio"],
     about:
-      "The Sámi live across the north of Norway, Sweden, Finland and Russia, and the radio has been one of the things that kept their languages alive. NRK Sápmi broadcasts from Karasjok, in Northern Sámi and other Sámi languages: news from the reindeer districts, children’s programs, church and politics. Its archive holds one of the largest collections of joik, the ancient way of singing somebody or something, rather than about them.",
+      "The Sámi live across the north of Norway, Sweden, Finland and Russia, and the radio has been one of the things that kept their languages alive. News in Sámi went out for the first time in 1946, from Tromsø. Since 1976 the station has been in Karasjok, in the middle of the Sámi country. NRK Sápmi broadcasts mostly in Northern Sámi: news from the reindeer districts, politics, culture and joik, the ancient way of singing somebody or something, rather than about them.",
     tip: "6 February is the Sámi national day. On any other day, wait for a joik.",
   },
   {
@@ -537,8 +537,8 @@ export const europeEast: StationNote[] = [
     languages: ["Danish"],
     formats: ["alternative rock", "indie", "electronic", "public radio"],
     about:
-      "Danish public radio’s channel for people who read the credits on record sleeves. P6 Beat has devoted itself to alternative rock, indie and electronic music since 2011, from The Velvet Underground to the newest band in Aarhus, with presenters who know who played bass. When there was talk of closing it to save money, musicians and listeners protested until the idea was dropped.",
-    tip: "Evenings for whole albums and concerts. During the Roskilde Festival, around the first days of July, it moves into a tent.",
+      "Danish public radio’s channel for people who read the credits on record sleeves. P6 Beat has devoted itself to alternative rock, indie and electronic music since April 2011, from The Velvet Underground to the newest band in Aarhus, with presenters who know who played bass. In 2018 it was put on a list of channels to be closed to save money. There were protests, the end was postponed twice, and in October 2021 a majority in parliament paid for it to stay.",
+    tip: "Wait for the presenter to tell you who was on the record. It is half the fun.",
   },
   {
     slug: "dr-p8-jazz",
@@ -549,7 +549,7 @@ export const europeEast: StationNote[] = [
     languages: ["Danish"],
     formats: ["jazz", "public radio"],
     about:
-      "American jazz musicians found a second home in Copenhagen in the 1950s and 1960s: Ben Webster, Dexter Gordon and Kenny Drew all lived there. P8 Jazz, a digital channel of Danish public radio, is a late fruit of that love affair. It plays swing, bebop and Nordic jazz all day with little talk, along with recordings of the radio’s own big band.",
+      "American jazz musicians found a second home in Copenhagen in the 1960s: Ben Webster, Dexter Gordon and Kenny Drew all lived there. P8 Jazz, a digital channel of Danish public radio since 2011, is a late fruit of that love affair. It plays swing, bebop and Nordic jazz all day with little talk, along with recordings of the radio’s own big band.",
     tip: "Early July brings the Copenhagen Jazz Festival, when music spills into every courtyard.",
   },
   {
@@ -561,7 +561,7 @@ export const europeEast: StationNote[] = [
     languages: ["Icelandic", "English"],
     formats: ["experimental", "ambient", "talk", "community radio"],
     about:
-      "A radio station for a fjord. Seyðisfjörður, a town of about 700 people at the eastern end of Iceland where the ferry from Denmark comes in, is full of artists, and some of them run this station. Anyone may make a program. You may hear interviews with fishermen, ambient music, children, weather, or a selection of records from somebody’s grandmother, in several languages.",
+      "A radio station for a fjord. Seyðisfjörður, a town of about 700 people at the eastern end of Iceland where the ferry from Denmark comes in, is full of artists, and some of them have run this station since 2016. It calls itself an experimental community radio, constantly in the making. The studio is in the community center, local people and an art school fill the program, and you may hear several languages in one afternoon.",
     tip: "Expect gaps and surprises. It is best on a dark afternoon, of which there are many up there.",
   },
   {
@@ -573,7 +573,7 @@ export const europeEast: StationNote[] = [
     languages: ["Greenlandic", "Danish"],
     formats: ["news", "talk", "rock", "public radio"],
     about:
-      "Kalaallit Nunaata Radioa, the Greenlandic Broadcasting Corporation in Nuuk, speaks Greenlandic, with news in Danish as well, to 56,000 people in towns that no road connects. Ship arrivals, ice conditions, hunting quotas and parliament matter equally. The music can be a surprise: Greenland has had its own rock scene, in its own language, since the band Sumé in the 1970s.",
-    tip: "Midday in Nuuk for the news. After that, wait for a drum song or a Greenlandic rock classic.",
+      "Kalaallit Nunaata Radioa, the Greenlandic Broadcasting Corporation in Nuuk, was founded in 1958 and speaks Greenlandic, with news in Danish as well, to 56,000 people in towns that no road connects. Weather, fishing and parliament matter equally. The music can be a surprise: Greenland has had its own rock scene, in its own language, since the band Sumé in the 1970s.",
+    tip: "Wait for a drum song or a Greenlandic rock classic.",
   },
 ];

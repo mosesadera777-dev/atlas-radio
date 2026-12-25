@@ -1,5 +1,5 @@
 /**
- * The hand-written guide for one country.
+ * The guide for one country.
  *
  * House rules: only facts that can be checked, no superlatives without a
  * reason, and nothing that would be true of any country. When a guide is

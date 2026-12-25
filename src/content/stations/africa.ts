@@ -10,8 +10,8 @@ export const africa: StationNote[] = [
     languages: ["English", "Swahili"],
     formats: ["classic hits", "soul", "reggae", "talk"],
     about:
-      "Classic 105 belongs to Nairobi’s Radio Africa Group and plays the records its listeners grew up with: soul, R&B, disco and reggae from the 1970s to the 1990s, with a good helping of East African oldies. The talk is in English that slides into Swahili without warning. At breakfast the phones open for callers’ love lives, and what they confess there is office conversation all over Kenya by ten.",
-    tip: "Weekday mornings are for the callers. If you came for the music, try the evening or the weekend, when the playlist has room to breathe.",
+      "Classic 105 belongs to Nairobi’s Radio Africa Group and plays the records its listeners grew up with: soul, R&B, disco and reggae from the 1970s to the 1990s, with a good helping of East African oldies. The talk is in English that slides into Swahili without warning. The breakfast show, which began in 2004, opens the phones for callers’ love lives and has been one of the most popular programs in Kenya ever since.",
+    tip: "Start with the call-in breakfast show, the best-known part of the schedule. For the music, listen for the East African oldies between the American soul.",
   },
   {
     slug: "radio-jambo",
@@ -22,8 +22,8 @@ export const africa: StationNote[] = [
     languages: ["Swahili"],
     formats: ["talk", "sports", "comedy"],
     about:
-      "Jambo means hello, and this Swahili station has the volume of a friend shouting it across the street. It made its name with football, comedy and prank calls, and it is heard far beyond Nairobi. A long-running morning feature rings up couples who have fallen out and tries to reconcile them live on the air. It does not always work, which is part of the appeal.",
-    tip: "Be here on a big football weekend. The commentary in Swahili is worth hearing even if you understand only the goals.",
+      "Jambo means hello, and this Swahili station has the volume of a friend shouting it across the street. It belongs to the Radio Africa Group and is best known for its breakfast show, whose feature Patanisho rings up couples and families who have fallen out and tries to reconcile them live on the air. It does not always work, which is part of the appeal. Football talk and comedy fill much of the rest.",
+    tip: "Patanisho is part of the breakfast show, weekdays between six and ten in Nairobi. The voices tell the story even if you do not speak Swahili.",
   },
   {
     slug: "radio-citizen",
@@ -34,8 +34,8 @@ export const africa: StationNote[] = [
     languages: ["Swahili"],
     formats: ["news", "talk", "rhumba", "sports"],
     about:
-      "The Swahili flagship of Royal Media Services, the private group that also runs Citizen TV and more than ten stations in Kenya’s regional languages. News bulletins, call-ins and live football carry the day, and the music leans toward rhumba and Kenyan pop. For years it has been among the most listened-to stations in the country, and it is strongest outside the big cities.",
-    tip: "The evening news anchors the schedule. On Sunday mornings expect gospel, as on most Kenyan stations.",
+      "The Swahili flagship of Royal Media Services, the private group that also runs Citizen TV and more than ten stations in Kenya’s regional languages. News bulletins, call-ins and live football carry the day, and the music leans toward rhumba and Kenyan pop. For years surveys have named it the most listened-to Swahili station in the country.",
+    tip: "Try the news first. It is read clearly, and the names of towns and football clubs help you along if your Swahili is new.",
   },
   {
     slug: "capital-fm-kenya",
@@ -46,8 +46,8 @@ export const africa: StationNote[] = [
     languages: ["English"],
     formats: ["pop", "hip hop", "afrobeats", "news"],
     about:
-      "Capital FM came on the air in Nairobi in 1996, when private radio in Kenya was brand new, and has spoken English with a city accent ever since. It plays current pop, hip hop, R&B and African hits between short bulletins, and its newsroom runs one of the busier news websites in the country. On weekend nights the DJs take over from the presenters.",
-    tip: "Drive time, from about four in the afternoon in Nairobi, is when the station sounds most like the city outside.",
+      "Capital FM came on the air in Nairobi in 1996, when private radio in Kenya was brand new, and has spoken English with a city accent ever since. It plays current pop, hip hop, R&B and African hits between short bulletins, and its newsroom runs one of the busier news websites in the country.",
+    tip: "Everything here is in English, so this is an easy first station if you do not know Kenya yet. Listen for Kenyan names between the international hits.",
   },
   {
     slug: "kameme-fm",
@@ -59,7 +59,7 @@ export const africa: StationNote[] = [
     formats: ["talk", "news", "mugithi", "benga"],
     about:
       "When Kameme went on the air in 2000 it was the first private station in Kenya to broadcast in a local language other than Swahili. Everything here is in Kikuyu: the news, the call-ins, the jokes and most of the songs. Listeners get plenty of benga and of mugithi, the one-man-guitar music that keeps the bars of central Kenya awake on weekends.",
-    tip: "Friday and Saturday evenings bring out the mugithi, which works in any kitchen, whatever language you cook in.",
+    tip: "Wait for the mugithi: one guitar, one voice and a room that sings along. It works in any kitchen, whatever language you cook in.",
   },
   {
     slug: "homeboyz-radio",
@@ -70,8 +70,8 @@ export const africa: StationNote[] = [
     languages: ["English", "Swahili"],
     formats: ["hip hop", "dancehall", "rnb", "gengetone"],
     about:
-      "Homeboyz began in the 1990s as a Nairobi DJ crew, and the station still runs like one: presenters talk over the intro, the mixes are long and a quiet moment counts as a mistake. Hip hop, dancehall, R&B and gengetone, the cheeky rap of Nairobi’s estates, fill the day. Radio Africa Group has owned most of the station since the late 2010s.",
-    tip: "Go straight for the DJ mixes, which are at their best on weekday evenings and all through Saturday, Nairobi time.",
+      "Homeboyz began in the 1990s as a Nairobi DJ crew, and the station still runs like one: presenters talk over the intro, the mixes are long and a quiet moment counts as a mistake. Hip hop, dancehall, R&B and gengetone, the cheeky rap of Nairobi’s estates, fill the day. Most of the station now belongs to the Radio Africa Group.",
+    tip: "Go straight for the DJ mixes, because that is where the station comes from. Gengetone is easy to spot: heavy bass and a chorus shouted by the whole crew.",
   },
   {
     slug: "ghetto-radio",
@@ -83,7 +83,7 @@ export const africa: StationNote[] = [
     formats: ["hip hop", "reggae", "dancehall", "talk"],
     homepage: "https://ghettoradio.co.ke",
     about:
-      "Ghetto Radio speaks Sheng, the quick blend of Swahili, English and other Kenyan languages that Nairobi’s young people invented and keep reinventing. It has been on 89.5 FM since December 2007, made in and for the poorer neighborhoods of the city, with a foundation behind it. Reggae, dancehall and local hip hop are the backbone, and the talk is about work, police and football.",
+      "Ghetto Radio speaks Sheng, the quick blend of Swahili, English and other Kenyan languages that Nairobi’s young people invented and keep reinventing. It has been on 89.5 FM since 2007, made in and for the poorer neighborhoods of the city, with a foundation behind it. Reggae, dancehall and local hip hop are the backbone, and the talk is about work, police and football.",
     tip: "Listen to the news in Sheng. Words that were fresh last year may already be out of fashion.",
   },
   {
@@ -96,7 +96,7 @@ export const africa: StationNote[] = [
     formats: ["bongo flava", "singeli", "hip hop", "pop"],
     about:
       "A youth station from Dar es Salaam, part of the IPP Media group, speaking Swahili and playing bongo flava, the Tanzanian pop that took hip hop beats and gave them a coastal lilt. Singeli, the much faster street sound of the city’s outskirts, turns up as well. The name states an ambition: the singers played here fill clubs from Mombasa to Kampala.",
-    tip: "New to bongo flava? One afternoon hour is a good introduction. You will be humming a chorus before you know what it means.",
+    tip: "New to bongo flava? One hour is a good introduction. You will be humming a chorus before you know what it means.",
   },
   {
     slug: "radio-one-tanzania",
@@ -107,7 +107,7 @@ export const africa: StationNote[] = [
     languages: ["Swahili"],
     formats: ["news", "talk", "sports", "oldies"],
     about:
-      "Radio One was among the first private stations to open in Tanzania after the state gave up its monopoly in the early 1990s. It belongs to IPP Media, like its television sister ITV, and keeps the manner of a national station: news in Swahili, sport, programs on health and farming, and dance-band classics in between.",
+      "Radio One opened in 1994 as one of the first private stations in Tanzania, after the state had given up its monopoly. It belongs to IPP Media, like its television sister ITV, and keeps the manner of a national station: news in Swahili, sport, programs on health and farming, and dance-band classics in between.",
     tip: "Listen for zilipendwa, the dance-band songs of the 1960s to the 1980s. The word means “the ones that were loved”.",
   },
   {
@@ -120,7 +120,7 @@ export const africa: StationNote[] = [
     formats: ["pop", "afrobeats", "rnb", "dancehall", "talk"],
     about:
       "Capital FM signed on in Kampala on the last day of 1993, two weeks after Uganda’s first private station. It broadcasts in English and has stayed close to the center of the city’s social life with R&B, Afrobeats, dancehall and Ugandan hits. On Saturday mornings the music makes way for Capital Gang, a round of politicians and journalists that the country has been quoting for years.",
-    tip: "Saturday morning, Kampala time, for Capital Gang. The debate is in English and easy to follow from anywhere.",
+    tip: "Saturday morning from ten, Kampala time, for Capital Gang. The debate is in English and easy to follow from anywhere.",
   },
   {
     slug: "radio-simba",
@@ -143,8 +143,8 @@ export const africa: StationNote[] = [
     languages: ["Kinyarwanda", "English", "French", "Swahili"],
     formats: ["news", "talk", "sports", "public radio"],
     about:
-      "The national station of the Rwanda Broadcasting Agency, on the air since 1961. Most of the day is in Kinyarwanda, with news in English, French and Swahili as well. Programs on farming, health and civic life take up more room than music, and football fills the evenings. When something has happened and people want the official version, this is where they turn.",
-    tip: "Early morning in Kigali, when the bulletins in several languages follow each other, is the most rewarding time.",
+      "The national station of the Rwanda Broadcasting Agency, on the air since 1961. Most of the day is in Kinyarwanda, with news in English, French and Swahili as well. Programs on farming, health and civic life have their fixed place next to music and football. When something has happened and people want the official version, this is where they turn.",
+    tip: "Stay on after a bulletin you could not follow. The next one may be in a language you know.",
   },
   {
     slug: "sheger-fm",
@@ -156,7 +156,7 @@ export const africa: StationNote[] = [
     formats: ["talk", "culture", "oldies"],
     about:
       "Sheger is an affectionate name for Addis Ababa, and Sheger FM 102.1 was one of the first two private stations licensed there. The journalist Meaza Birru founded it in 2007 and gave it the tone it is loved for: unhurried Amharic, long conversations and old Ethiopian records. Its interviews with artists, scholars and ordinary elders amount to an oral history of the country.",
-    tip: "Weekends are for the long interviews. For the music, wait for the songs of the 1960s and 1970s, horns and all.",
+    tip: "The long interviews are the heart of the station. For the music, wait for the Ethiopian songs of the 1960s and 1970s, horns and all.",
   },
   {
     slug: "radio-dabanga",
@@ -180,7 +180,7 @@ export const africa: StationNote[] = [
     homepage: "",
     about:
       "RFM, Radio Futurs Médias, is the station of the press group founded by the singer Youssou N’Dour and has been on the air in Dakar since 2003. Wolof comes first, French second, and mbalax, the sabar-driven dance music that N’Dour took around the world, is never far away. Its press review in Wolof is less read than performed, with the timing of a good comedian.",
-    tip: "Listen in the morning, Dakar time, for the press review. You do not need Wolof to enjoy the delivery.",
+    tip: "Listen for the press review in Wolof. You do not need the language to enjoy the delivery.",
   },
   {
     slug: "sud-fm",
@@ -192,8 +192,8 @@ export const africa: StationNote[] = [
     formats: ["news", "talk"],
     homepage: "",
     about:
-      "On 1 July 1994, Sud FM became the first private radio station in Senegal, started by a newspaper group that wanted a voice as well as a page. In the election of 2000 reporters from the private stations phoned in results straight from the polling places, which made it very hard to announce any others. News and debate in Wolof and French still come first here, music second.",
-    tip: "Go for the news hours around noon and in the early evening, Dakar time, when the callers and commentators have their say.",
+      "In July 1994 Sud FM became the first private radio station in Senegal, started by a newspaper group that wanted a voice as well as a page. In the election of 2000 the private stations broadcast the results straight from the polling places, which made it very hard to announce any others. News and debate in Wolof and French still come first here, music second.",
+    tip: "Go for the news and the debates. Listen for the jump from French into Wolof when the callers join in.",
   },
   {
     slug: "frequence-2",
@@ -204,8 +204,8 @@ export const africa: StationNote[] = [
     languages: ["French"],
     formats: ["pop", "coupé-décalé", "zouglou", "gospel", "public radio"],
     about:
-      "The livelier of the two national channels of RTI, the public broadcaster of Côte d’Ivoire. While the main channel reports and explains, Fréquence 2 entertains, with coupé-décalé, zouglou, gospel and pop from all over the continent, dedications, games and a great deal of laughter. The French is Abidjan’s own and has words in it that no dictionary from Paris will explain.",
-    tip: "Afternoons, Abidjan time, for dance music. Listen closely to the zouglou songs, because the jokes are in the lyrics.",
+      "The livelier of the two national channels of RTI, the public broadcaster of Côte d’Ivoire. While the main channel reports and explains, Fréquence 2 has entertained since 1991, with coupé-décalé, zouglou, gospel and pop from all over the continent, dedications, games and a great deal of laughter. The French is Abidjan’s own and has words in it that no dictionary from Paris will explain.",
+    tip: "Listen closely to the zouglou songs, because the jokes are in the lyrics.",
   },
   {
     slug: "alpha-blondy-fm",
@@ -216,8 +216,8 @@ export const africa: StationNote[] = [
     languages: ["French", "Dioula"],
     formats: ["reggae", "roots reggae", "talk"],
     about:
-      "Alpha Blondy, the reggae singer from Côte d’Ivoire who sings in Dioula, French and English, has a radio station of his own in Abidjan. Roots reggae from Jamaica sits next to its African relatives, many of them local, since the city has one of the liveliest reggae scenes outside Kingston. The talk turns to faith, politics and peace, the same subjects as in his songs.",
-    tip: "Evenings suit it best. Listen for songs in Dioula, the traders’ language that ties the north of the country to Mali and Burkina Faso.",
+      "Alpha Blondy, the reggae singer from Côte d’Ivoire who sings in Dioula, French and English, opened a radio station of his own in Abidjan in March 2015. Roots reggae from Jamaica sits next to its African relatives, many of them local, since the city has a lively reggae scene. The talk is relaxed and likes a joke, and faith and peace come up as often as in his songs.",
+    tip: "Listen for songs in Dioula, the traders’ language that ties the north of the country to Mali and Burkina Faso.",
   },
   {
     slug: "radio-kledu",
@@ -229,8 +229,8 @@ export const africa: StationNote[] = [
     formats: ["news", "talk", "malian music"],
     homepage: "",
     about:
-      "One of the best-known private stations in Bamako, broadcasting in French and Bambara, with relays in other Malian towns. Klédu gives news and call-ins plenty of space, and its health and society programs are taken seriously. Then there is the music of a country where praise singers are part of public life: kora, ngoni and electric guitar, with rap for the younger listeners.",
-    tip: "Evenings in Bamako have the most music. If a griot starts to sing somebody’s family history, stay for the end.",
+      "One of the best-known private stations in Bamako, broadcasting in French and Bambara, with relays in Kayes, Ségou, Mopti and Sikasso. Klédu gives news and call-ins plenty of space. That has a price: in June 2026 the authorities took its popular call-in show off the air for two months. Then there is the music of a country where praise singers are part of public life: kora, ngoni and electric guitar, with rap for the younger listeners.",
+    tip: "If a griot starts to sing somebody’s family history, stay for the end.",
   },
   {
     slug: "horizon-fm",
@@ -241,8 +241,8 @@ export const africa: StationNote[] = [
     languages: ["French", "Mooré", "Dioula"],
     formats: ["dance", "talk", "hits"],
     about:
-      "The musician and businessman Moustapha Thiombiano put Horizon FM on the air in Ouagadougou in 1987, when private radio was all but unknown in French-speaking Africa. It spoke to people whom the state station had overlooked, market traders, apprentices and taxi drivers, and it did so in Mooré and Dioula as well as French. The mood has stayed informal, with dance music, greetings and announcements.",
-    tip: "The greetings are half the fun. Try the afternoon in Ouagadougou and count how many cousins one caller can fit into a minute.",
+      "The musician and businessman Moustapha Thiombiano put Horizon FM on the air in Ouagadougou in 1987, one of the first private radio stations in West Africa. It spoke to people whom the state station had overlooked and annoyed those in power: in 1999 and 2000 the authorities closed it for a time. The mood is informal, with dance music, greetings and announcements, and the founder, who died in 2020, is remembered as a pioneer of free radio.",
+    tip: "The greetings are half the fun. Count how many cousins one caller can fit into a minute.",
   },
   {
     slug: "radio-lome",
@@ -253,8 +253,8 @@ export const africa: StationNote[] = [
     languages: ["French", "Ewe", "Kabiyè"],
     formats: ["news", "highlife", "gospel", "public radio"],
     about:
-      "Togo’s state station and its oldest, dating from the 1950s, before independence. News comes in French, Ewe and Kabiyè. Radio Lomé covers what a national station has to cover, from ministers’ speeches to football, and fills the rest of the day with highlife, gospel and traditional music from the south and the north of a very long and very narrow country.",
-    tip: "Midday, Lomé time, when the news is over and the highlife starts, is the friendliest hour.",
+      "Togo’s state station and its oldest: it first went on the air on 13 August 1953, before independence. News comes in French, Ewe and Kabiyè. Radio Lomé covers what a national station has to cover, from ministers’ speeches to football, and fills the rest of the day with highlife, gospel and traditional music from the south and the north of a very long and very narrow country.",
+    tip: "Stay for the music after the news: highlife from the coast one minute, a song from the north the next.",
   },
   {
     slug: "crtv",
@@ -278,8 +278,8 @@ export const africa: StationNote[] = [
     formats: ["news", "talk", "rumba"],
     homepage: "",
     about:
-      "A private news and talk station from Kinshasa, mostly in French, with Lingala in the heat of the moment. Politicians come here to be interviewed and listeners call in to disagree with them, and in one of the largest cities in Africa there is no shortage of opinions. The music between the arguments is Congolese rumba, old and new.",
-    tip: "Mornings are for politics. Listen past the interview for the callers, who are usually better informed than the guest expected.",
+      "A private news and talk station from Kinshasa, on the air since July 2003, mostly in French, with Lingala in the heat of the moment. Politicians come here to be interviewed and listeners call in to disagree with them, and in one of the largest cities in Africa there is no shortage of opinions. The music between the arguments is Congolese rumba, old and new.",
+    tip: "Politics is the main course. Listen past the interview for the callers, who are not easily impressed.",
   },
   {
     slug: "radio-ndeke-luka",
@@ -290,7 +290,7 @@ export const africa: StationNote[] = [
     languages: ["Sango", "French"],
     formats: ["news", "talk"],
     about:
-      "Ndeke Luka means “bird of luck” in Sango, the language that nearly everyone in the Central African Republic shares. The station opened in Bangui in 2000 with the equipment of a departing United Nations radio and the Swiss Fondation Hirondelle behind it, and it has gone on reporting through coups and civil war. News and service programs are in Sango and French.",
+      "Ndeke Luka means “bird of luck” in Sango, the language that nearly everyone in the Central African Republic shares. The Swiss Fondation Hirondelle opened the station in Bangui in 2000, after the United Nations had closed its own radio there, and it has gone on reporting through coups and civil war. News and service programs are in Sango and French.",
     tip: "Compare the news in both languages. Sango is short and melodic, and the bulletins take care to explain rather than announce.",
   },
   {
@@ -303,7 +303,7 @@ export const africa: StationNote[] = [
     formats: ["kizomba", "semba", "news", "public radio"],
     about:
       "The city station of Rádio Nacional de Angola, the state broadcaster, and the one that sounds like the capital’s traffic: fast, warm and noisy. Semba and kizomba carry the playlist, kuduro turns up after dark, and the road reports alone would fill a program. Everything is in Portuguese, in the soft accent of Luanda and with a good number of Kimbundu words.",
-    tip: "Try Friday evening, Luanda time, when the whole city seems to be on its way to a party and the songs keep pace.",
+    tip: "Wait for a semba. It is faster and brighter than kizomba, and in Luanda it is the one that gets everybody out of their chairs.",
   },
   {
     slug: "radio-mocambique",
@@ -315,8 +315,8 @@ export const africa: StationNote[] = [
     formats: ["news", "talk", "culture", "public radio"],
     homepage: "https://www.rm.co.mz",
     about:
-      "Rádio Moçambique grew out of the radio club of colonial days, was nationalized after independence in 1975 and is still the only station that reaches nearly everyone along this 2,500-kilometer coast. The national channel is in Portuguese, while the provincial stations speak some twenty Mozambican languages. News, farming, health and drama come before music.",
-    tip: "Marrabenta, the guitar dance music of Maputo, is what to wait for. Evenings and weekends have the most of it.",
+      "Rádio Moçambique grew out of the radio club of colonial days, became a state broadcaster in October 1975, soon after independence, and is still the station with the widest reach along this 2,500-kilometer coast. The national channel is in Portuguese, while the provincial stations speak nineteen Mozambican languages. News, farming, health and drama come before music.",
+    tip: "Marrabenta, the guitar dance music of Maputo, is what to wait for.",
   },
   {
     slug: "lm-radio",
@@ -327,7 +327,7 @@ export const africa: StationNote[] = [
     languages: ["English"],
     formats: ["oldies", "classic hits"],
     about:
-      "From 1936 to 1975 LM Radio, short for Lourenço Marques, beamed pop music from what is now Maputo into South Africa, where the state broadcaster considered rock ’n’ roll a bad influence. A generation grew up with a transistor radio under the pillow. The original closed soon after Mozambique’s independence. This revival brings back the sound, with hits of the 1950s to the 1980s and friendly voices in English.",
+      "From 1936 to 1975 LM Radio, short for Lourenço Marques, beamed pop music from what is now Maputo into South Africa, where the state broadcaster considered rock ’n’ roll a bad influence. A generation grew up with a transistor radio under the pillow. The original closed soon after Mozambique’s independence. This revival, on the air since 2010, brings back the sound, with hits of the 1950s to the 1980s and friendly voices in English.",
     tip: "Late evening is the historically correct time to listen, under the covers if you like.",
   },
   {
@@ -339,8 +339,8 @@ export const africa: StationNote[] = [
     languages: ["English"],
     formats: ["news", "talk", "soul", "gospel"],
     about:
-      "Zambia’s first private commercial station went on the air in Lusaka in 1996 and showed little fear of politicians. Its phone-in, Let the People Talk, put ministers in front of the public, and in 2001 the government closed the station for a while, officially over license fees. Debate, news, soul, gospel and Zambian hits, mostly in English, make up the day.",
-    tip: "Look out for Let the People Talk on weekday mornings, Lusaka time. The title is meant as an instruction.",
+      "Zambia’s oldest private commercial station went on the air in Lusaka in 1996 and showed little fear of politicians. Its phone-in, Let the People Talk, put ministers in front of the public. In August 2001 the government closed the station for a month, officially over license fees. Debate, news, soul, gospel and Zambian hits, mostly in English, make up the day.",
+    tip: "Look out for the phone-in Let the People Talk. The title is meant as an instruction.",
   },
   {
     slug: "star-fm-zimbabwe",
@@ -352,8 +352,8 @@ export const africa: StationNote[] = [
     formats: ["dancehall", "rnb", "gospel", "talk"],
     homepage: "https://www.starfm.co.zw",
     about:
-      "For three decades Zimbabweans could choose only among the state’s own channels. Star FM, which belongs to the Zimpapers newspaper group, opened in 2012 as one of the first two commercial stations. It mixes Shona, Ndebele and English the way people in Harare do, and its playlist runs from Zimdancehall and sungura to R&B and gospel.",
-    tip: "Saturday afternoons, Harare time, bring football and dance music together. Listen for the sungura guitars, which seem to be chasing each other.",
+      "For three decades Zimbabweans could choose only among the state’s own channels. Star FM, which belongs to the Zimpapers newspaper group, went on the air in June 2012 as one of the first two commercial stations. It mixes Shona, Ndebele and English the way people in Harare do, and its playlist runs from Zimdancehall and sungura to R&B and gospel.",
+    tip: "Listen for the sungura guitars, which seem to be chasing each other.",
   },
   {
     slug: "radio-zimbabwe",
@@ -365,7 +365,7 @@ export const africa: StationNote[] = [
     formats: ["sungura", "gospel", "talk", "public radio"],
     about:
       "The Shona and Ndebele channel of the Zimbabwe Broadcasting Corporation, and the one you hear in the villages. Greetings to relatives, death notices, farming advice, church music and football give it the feel of a national noticeboard. It is also the best place to find the music of the countryside: mbira songs, jiti and sungura.",
-    tip: "Early mornings, before the farm work starts, are the heart of the schedule. Six o’clock in Harare is not too early here.",
+    tip: "Listen for the greetings and announcements, which say more about daily life than the news does. For the music, wait for a mbira song.",
   },
   {
     slug: "zodiak",
@@ -376,8 +376,8 @@ export const africa: StationNote[] = [
     languages: ["Chichewa", "English"],
     formats: ["news", "talk"],
     about:
-      "Zodiak Broadcasting Station was founded in Lilongwe in 2005 by the journalist Gospel Kazako and soon became the station that Malawi relies on for news. It speaks Chichewa first, keeps reporters in the districts and lets listeners phone in what they see. Election nights, when Zodiak gathers results from every corner of the country, are its finest hours.",
-    tip: "The main evening news is the program to try. Even without Chichewa you can follow it by the place names and the sound recordings.",
+      "Zodiak Broadcasting Station was founded in Lilongwe in 2005 by the journalist Gospel Kazako and has become one of the stations that Malawi relies on for news. Most programs are in Chichewa, transmitters cover the whole country, and listeners phone in what they see. Election nights, when results come in from every district, are its finest hours.",
+    tip: "Try the news. Even without Chichewa you can follow it by the place names and the sound recordings.",
   },
   {
     slug: "hitradio-namibia",
@@ -388,7 +388,7 @@ export const africa: StationNote[] = [
     languages: ["German"],
     formats: ["pop", "hits", "news"],
     about:
-      "German has been spoken in Namibia for well over a century, and since August 2012 the language has had a private station there. Hitradio Namibia broadcasts from Windhoek with local news in German, a cheerful breakfast show, hits from the 1980s to today and a weakness for party songs that nobody in Berlin would admit to. Words borrowed from Afrikaans and English give the language a flavor of its own.",
+      "German has been spoken in Namibia for well over a century, and since 1 August 2012 the language has had a private station there. Hitradio Namibia broadcasts from Windhoek with local news in German, a cheerful breakfast show and hits from the 1980s to today. Words borrowed from Afrikaans and English give the language a flavor of its own.",
     tip: "The breakfast show is the best introduction. Listen for the weather, a serious matter in a country that waits months for rain.",
   },
   {
@@ -400,8 +400,8 @@ export const africa: StationNote[] = [
     languages: ["Afrikaans"],
     formats: ["pop", "country", "talk"],
     about:
-      "Windhoek’s Afrikaans commercial station shares its name with the pink and white flowers that line southern African roads around Easter. It is friendly, grown-up radio: news and interviews about Namibia in the morning, then hits from the 1970s to today, with far more Afrikaans pop and country than you will hear on the English-language stations.",
-    tip: "Listen on Friday afternoon, when half of Windhoek packs the car for the coast or the farm and the requests change accordingly.",
+      "Windhoek’s Afrikaans commercial station shares its name with the pink and white flowers that line southern African roads around Easter. It is friendly, grown-up radio: news and talk about Namibia, hits from the 1970s to today, and far more Afrikaans pop and country than you will hear on the English-language stations.",
+    tip: "Listen for the Afrikaans songs. Many of them tell a story, and place names turn up in nearly every chorus.",
   },
   {
     slug: "metro-fm",
@@ -413,7 +413,7 @@ export const africa: StationNote[] = [
     formats: ["rnb", "hip hop", "soul", "gospel", "amapiano"],
     about:
       "The South African Broadcasting Corporation launched Metro FM in 1986 for the young, black, urban listeners whom radio had overlooked, and it grew into the largest commercial station in the country. Soul, R&B, hip hop, gospel and amapiano have each had their era here. A place on its playlist still makes careers, and its music awards are a television event.",
-    tip: "Sundays are for slow soul and jazz. Friday and Saturday nights go to house and amapiano mixes.",
+    tip: "Listen for amapiano, the slow, bass-heavy house music that grew up in the townships around Johannesburg and Pretoria.",
   },
   {
     slug: "5fm",
@@ -425,7 +425,7 @@ export const africa: StationNote[] = [
     formats: ["pop", "dance", "hip hop", "rock"],
     about:
       "5FM is the youth station of South Africa’s public broadcaster. It began life in October 1975 as Radio 5, taking over the listeners of the old LM Radio across the border in Mozambique when that station closed. These days it plays pop, dance, hip hop and rock in English with a growing share of South African music, and it has a long record of finding its presenters on campus radio.",
-    tip: "Weekend nights, when guest DJs from Cape Town to Pretoria send in their mixes, show where local dance music is heading.",
+    tip: "The weekend shows belong to specialist DJs and tell you where local dance music is heading.",
   },
   {
     slug: "ukhozi-fm",
@@ -436,7 +436,7 @@ export const africa: StationNote[] = [
     languages: ["Zulu"],
     formats: ["maskandi", "gospel", "sports", "public radio"],
     about:
-      "With more than seven million listeners, Ukhozi FM is one of the largest radio stations on the African continent, and all of it is in isiZulu. The name means eagle. The SABC makes it in Durban and fills it with maskandi guitars, gospel, football commentary, radio drama and family announcements. Every December the country argues about which song Ukhozi will play as the old year turns into the new.",
+      "With more than seven million listeners, Ukhozi FM is the largest radio station in South Africa and one of the largest on the continent, and all of it is in isiZulu. The name means eagle. The SABC makes it in Durban and fills it with maskandi guitars, gospel, football commentary, radio drama and family announcements. Every December the country argues about which song Ukhozi will play as the old year turns into the new.",
     tip: "On 31 December listen until midnight, South African time, for the song that carries everyone across.",
   },
   {
@@ -450,7 +450,7 @@ export const africa: StationNote[] = [
     homepage: "https://www.lesedifm.co.za",
     about:
       "Lesedi means light, and this is the SABC’s station in Sesotho, heard in the Free State, in Johannesburg and across the border in Lesotho. Football commentary, talk about family matters, gospel and traditional music fill the day. This is one of the few big stations where you can hear famo, the accordion songs that Basotho mineworkers carried home from the gold fields.",
-    tip: "Look for the traditional music at the weekend. Famo is easy to recognize: an accordion, a drum and a singer in a great hurry.",
+    tip: "Listen for famo. It is easy to recognize: an accordion, a drum and a singer in a great hurry.",
   },
   {
     slug: "umhlobo-wenene-fm",
@@ -463,7 +463,7 @@ export const africa: StationNote[] = [
     homepage: "https://www.umhlobowenenefm.co.za",
     about:
       "The name means “a true friend”, and several million South Africans treat the station as one. Umhlobo Wenene is the SABC’s channel in isiXhosa, made in Gqeberha on the Eastern Cape coast and heard as far away as Cape Town. Gospel choirs, soccer, radio plays and long phone-ins about custom and family shape the day. The language, with its three kinds of clicks, is a pleasure even for those who do not speak it.",
-    tip: "Sunday mornings have the choirs. Evenings bring drama serials and the phone-ins.",
+    tip: "Listen for the clicks. The c, q and x of isiXhosa are three different sounds, and the presenters use them at full speed.",
   },
   {
     slug: "radio-702",
@@ -475,7 +475,7 @@ export const africa: StationNote[] = [
     formats: ["news", "talk"],
     about:
       "702 began in 1980 as a pop station with a trick: its transmitter stood in Bophuthatswana, one of apartheid’s so-called homelands, where South Africa’s broadcasting monopoly did not apply. In 1988 it turned to talk and became the place where black and white South Africans argued with each other on the air, years before they could vote together. Johannesburg still calls in about politics, potholes and everything between.",
-    tip: "Try the mid-morning hours, Johannesburg time, when the day’s big story has reached the callers.",
+    tip: "The callers are the program. Give a topic ten minutes and you will hear the other side of it.",
   },
   {
     slug: "cape-talk",
@@ -488,7 +488,7 @@ export const africa: StationNote[] = [
     homepage: "https://www.capetalk.co.za",
     about:
       "Cape Town has had its own talk station since 1997. CapeTalk is a sister of Johannesburg’s 702, with which it shares some programs, but the mornings are about the city below Table Mountain: water, wind, commuter trains, politics at city hall and where to eat. Callers from Khayelitsha to Constantia meet here more often than they do anywhere else.",
-    tip: "Weekday breakfast, Cape Town time. On weekends the talk turns to food, gardens and science.",
+    tip: "For a short course on the city, follow one local story from the morning news to the callers.",
   },
   {
     slug: "jacaranda-fm",
@@ -500,7 +500,7 @@ export const africa: StationNote[] = [
     formats: ["pop", "classic hits"],
     about:
       "Named after the trees that turn Pretoria purple every October, Jacaranda began in 1986 as a station of the state broadcaster and was one of six sold to private owners ten years later. English and Afrikaans alternate, often within one sentence. The music is easygoing pop from the 1980s to now, with Afrikaans hits mixed in, and the breakfast show is known for helping listeners who are in trouble.",
-    tip: "Morning drive in Pretoria. Notice how the presenters change language in the middle of a joke and nobody loses the thread.",
+    tip: "Try the breakfast show. Notice how the presenters change language in the middle of a joke and nobody loses the thread.",
   },
   {
     slug: "east-coast-radio",
@@ -512,7 +512,7 @@ export const africa: StationNote[] = [
     formats: ["pop", "hits", "gqom", "news"],
     about:
       "Durban’s big commercial station started in the 1960s as Radio Port Natal, a regional service of the state broadcaster, and became private in the sale of 1996. Surf reports, beach weather and the state of the freeway are real news here. The music is current pop with a local accent, including gqom, the dark, pounding house music that the city’s townships gave to the world.",
-    tip: "Summer holidays, from mid-December into January, are the high season, when half the country drives down to the coast and tunes in.",
+    tip: "Summer here lasts from December to February, and the holiday weeks around New Year fill Durban’s beaches. That is the season to listen.",
   },
   {
     slug: "rsg",
@@ -525,7 +525,7 @@ export const africa: StationNote[] = [
     homepage: "https://www.rsg.co.za",
     about:
       "RSG stands for Radio Sonder Grense, “radio without borders”, and is the Afrikaans station of South Africa’s public broadcaster. It is one of the few places that still produce new radio plays, and it takes the same care with readings, science programs, church services and serials. Its presenters and callers come from every community that speaks Afrikaans, a wider circle than many outsiders think.",
-    tip: "Look for the radio play on Thursday evenings, South African time.",
+    tip: "Look for the radio plays, which RSG calls radioteater. New ones are still commissioned, and there is a writing competition for them.",
   },
   {
     slug: "kaya-959",
@@ -537,7 +537,7 @@ export const africa: StationNote[] = [
     formats: ["soul", "rnb", "jazz", "deep house", "talk"],
     about:
       "Kaya means home. The Johannesburg station has been one since August 1997 for listeners who have outgrown youth radio, with soul, R&B, South African jazz and deep house, and with conversations about books, money and politics in between. When Hugh Masekela or Miriam Makeba comes on, nobody feels obliged to explain who they were.",
-    tip: "Sunday afternoon and evening, Johannesburg time, is when Kaya is most itself.",
+    tip: "Stay for the South African jazz, a tradition of its own that grew out of hymns, township swing and long nights on the bandstand.",
   },
   {
     slug: "radio-plus-mauritius",
@@ -549,7 +549,7 @@ export const africa: StationNote[] = [
     formats: ["news", "talk", "bollywood"],
     about:
       "Private radio came to Mauritius only in 2002, and Radio Plus was there from the start. The languages of the island mix freely: Creole for jokes and anger, French for the news, Hindi and Bhojpuri for many of the songs. In its open-line programs citizens complain and officials are phoned up for an explanation, live on the air, and it is remarkable how fast a broken water main gets fixed that way.",
-    tip: "Weekday mornings, Mauritian time, for the open line. On weekends the sega comes out.",
+    tip: "Explik ou K, the open line, goes out on weekday mornings, Mauritian time. For the music, wait for a sega.",
   },
   {
     slug: "reunion-la-1ere",
@@ -573,7 +573,7 @@ export const africa: StationNote[] = [
     formats: ["funaná", "kizomba", "hip hop", "public radio"],
     about:
       "The younger channel of the public broadcaster of Cabo Verde, ten islands in the Atlantic with more emigrants and descendants abroad than people at home. RCV+ talks to both in Portuguese and Creole. Funaná, with its breathless accordion, kizomba and Cabo Verdean rap get most of the airtime, while the older morna, the music of Cesária Évora, keeps its place.",
-    tip: "Weekend evenings, when people in Praia, Lisbon and Boston send greetings to one another between the songs.",
+    tip: "Listen for funaná: an accordion, an iron bar scraped with a knife, and a tempo that leaves no time to think.",
   },
   {
     slug: "nogoum-fm",
@@ -584,8 +584,8 @@ export const africa: StationNote[] = [
     languages: ["Arabic"],
     formats: ["pop", "arabic music", "entertainment"],
     about:
-      "Nogoum means stars. The station came on the air in Cairo in 2003 as the first private music station in Egypt and changed how Egyptian radio sounded, with quick jingles, celebrity guests, call-ins in everyday dialect and nothing but Arabic pop, from Amr Diab to whatever came out this week. Traffic reports for a city of twenty million run all day.",
-    tip: "Late evening in Cairo, when it is finally cool and half the city is out driving, is prime time here.",
+      "Nogoum means stars. The station came on the air in Cairo on 10 May 2003 as the first private radio station in Egypt and changed how Egyptian radio sounded, with quick jingles, celebrity guests, call-ins in everyday dialect and nothing but Arabic pop, from Amr Diab to whatever came out this week.",
+    tip: "New to Egyptian pop? Listen for Amr Diab, and then for everyone who would like to be him.",
   },
   {
     slug: "quran-radio-cairo",
@@ -596,7 +596,7 @@ export const africa: StationNote[] = [
     languages: ["Arabic"],
     formats: ["quran", "religious", "public radio"],
     about:
-      "The first radio station in the world devoted entirely to the Quran went on the air from Cairo on 25 March 1964, and the idea has since spread to dozens of countries. Its archive holds the great Egyptian reciters of the twentieth century, among them Mahmoud Khalil al-Husary and Abdul Basit Abdus Samad, whose recordings still serve as models for students. Recitation alternates with commentary and the calls to prayer.",
+      "Cairo’s Quran station went on the air on 25 March 1964 and is often called the first of its kind. The idea has since spread to dozens of countries. Its archive holds the great Egyptian reciters of the twentieth century, among them Mahmoud Khalil al-Husary, who opened the broadcasts, and Abdul Basit Abdus Samad. Their recordings still serve as models for students. Recitation alternates with commentary and the calls to prayer.",
     tip: "Ramadan is the high point of the year. The reading before sunset is followed all over Egypt.",
   },
   {
@@ -608,8 +608,8 @@ export const africa: StationNote[] = [
     languages: ["Arabic", "French"],
     formats: ["hip hop", "hits", "raï", "afrobeats"],
     about:
-      "Hit Radio was one of the first private stations licensed in Morocco, in 2006, and the first that teenagers claimed as their own. The presenters speak Darija, the Moroccan dialect, stirred together with French. Rap from Casablanca and Rabat, raï, Afrobeats and international hits share the playlist, and the late-night call-ins talk about things that many families do not.",
-    tip: "Evenings, Moroccan time, for rap and call-ins. In Ramadan the whole schedule moves toward the night.",
+      "Hit Radio was one of the first private stations licensed in Morocco, in 2006, and set out to be a station made by young Moroccans for young Moroccans. The presenters speak Darija, the Moroccan dialect, stirred together with French. Rap from Casablanca and Rabat, raï, Afrobeats and international hits share the playlist, and the call-ins talk about things that many families do not.",
+    tip: "Notice how the presenters mix Darija and French, often in one sentence. The rappers do the same.",
   },
   {
     slug: "medi-1-radio",
@@ -621,7 +621,7 @@ export const africa: StationNote[] = [
     formats: ["news", "pop"],
     about:
       "Medi 1, short for Radio Méditerranée Internationale, has broadcast from Tangier since 1980 and changes language in mid-program: one news item in Arabic, the next in French, without translation. Nobody else does it quite so smoothly, and it made the station a news source for the whole Maghreb. The music between the bulletins is as mixed as the audience on both sides of the strait.",
-    tip: "Try the morning news. After ten minutes you stop noticing which of the two languages you are listening to.",
+    tip: "Try a news bulletin. After ten minutes you stop noticing which of the two languages you are listening to.",
   },
   {
     slug: "radio-mars",
@@ -633,7 +633,7 @@ export const africa: StationNote[] = [
     formats: ["sports", "football", "talk"],
     about:
       "Moroccan football, all day long. Radio Mars started in Casablanca in September 2009 and follows the national team, the city’s two great clubs, Raja and Wydad, and everyone who wants to beat them. The call-ins run on Darija, coffee and grievance. When there is no match to take apart there is music, though seldom for long.",
-    tip: "The hour after a Casablanca derby is unlike anything else on Moroccan radio. Turn the volume down first.",
+    tip: "Listen after a Casablanca derby, Raja against Wydad. Turn the volume down first.",
   },
   {
     slug: "radio-algerie-chaine-2",
@@ -645,7 +645,7 @@ export const africa: StationNote[] = [
     formats: ["news", "culture", "folk", "public radio"],
     about:
       "Algerian public radio runs its second national channel in Tamazight, the language of the Berbers, with Kabyle the most prominent of its forms. The language became official in Algeria only in 2016, but this station had kept it in daily use for decades, with news, poetry, radio plays and the songs of Idir, Slimane Azem and many others.",
-    tip: "Listen in the morning for the older songs. A Kabyle chorus with flute and bendir drum needs no translation.",
+    tip: "Listen for the older songs. A Kabyle chorus with flute and bendir drum needs no translation.",
   },
   {
     slug: "radio-algerie-chaine-3",
@@ -656,8 +656,8 @@ export const africa: StationNote[] = [
     languages: ["French"],
     formats: ["news", "talk", "culture", "public radio"],
     about:
-      "Chaîne 3 is Algerian public radio in French. Its morning interview with a minister, an economist or a trade unionist sets the tone for the day’s papers, and its cultural programs follow Algerian cinema and literature closely. Music has always been a strength: in the 1980s its evening shows were where young people in Algiers first heard homemade rock and raï.",
-    tip: "Weekday mornings, Algiers time, for the interview. After dark the station loosens its tie.",
+      "Chaîne 3 is Algerian public radio in French. In its daily interview a minister, an economist or a scientist answers questions about the news, and its cultural programs follow Algerian cinema and literature closely. Music has always been a strength: in earlier decades shows such as Contact and Balek le rock gave Algeria’s own rock bands a stage.",
+    tip: "Weekday mornings, Algiers time, are the moment for the interview. It is a good way into the country’s debates.",
   },
   {
     slug: "mosaique-fm",
@@ -670,7 +670,7 @@ export const africa: StationNote[] = [
     homepage: "https://www.mosaiquefm.net",
     about:
       "Mosaïque opened on 7 November 2003 as the first private station in Tunisia, and after the revolution of 2011 its news programs became required listening. Tunisian dialect and French share the microphone. In Midi Show, at noon, politicians, lawyers and comedians sit around one table, and what they say there is quoted, denied and argued about for the rest of the day.",
-    tip: "Midi Show, weekdays from noon in Tunis. The music comes back in the afternoon.",
+    tip: "Midi Show, weekdays around noon in Tunis, is the program to know.",
   },
   {
     slug: "jawhara-fm",
@@ -682,7 +682,7 @@ export const africa: StationNote[] = [
     formats: ["news", "pop", "sports"],
     homepage: "https://www.jawharafm.net",
     about:
-      "Sousse calls itself the jewel of the Sahel, and jawhara is the Arabic word for jewel. The station has broadcast from the seaside city since 2005 and gives Tunisia’s central coast what the capital’s media tend to forget: local news, regional football and callers from Monastir, Mahdia and Kairouan. Tunisian and Arabic pop fill the rest of the day.",
+      "In Tunisia Sousse is nicknamed the pearl of the Sahel, and jawhara is the Arabic word behind it. The station has broadcast from the seaside city since July 2005 and gives Tunisia’s central coast what the capital’s media tend to forget: local news, regional football and callers from Monastir, Mahdia and Kairouan. Tunisian and Arabic pop fill the rest of the day.",
     tip: "Summer is its season, when the beaches are full and wedding music spills out of every hall along the coast.",
   },
 ];

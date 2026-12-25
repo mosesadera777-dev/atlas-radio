@@ -10,8 +10,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Mandarin"],
     formats: ["news", "talk", "public radio"],
     about:
-      "The main news channel of China National Radio, which traces itself back to a station that Communist fighters built in a cave near Yan’an in 1940. It is the official view of the country, delivered in the standard Mandarin that students everywhere try to imitate. At 6:30 every morning it carries the news program that provincial stations across China relay, as they have for decades.",
-    tip: "Use it to train your ear. The pronunciation is the reference, and the headlines repeat often enough to catch on the second pass.",
+      "The main news channel of China National Radio, which traces itself back to the station that the Communists put on the air from Yan’an on 30 December 1940. It is the official view of the country, delivered in the standard Mandarin that students everywhere try to imitate. At 6:30 every morning, Beijing time, it carries News and Newspapers Summary, a program that most provincial stations relay.",
+    tip: "Use it to train your ear. The pronunciation is the reference, and the news program at 6:30 in the morning, Beijing time, opens with the headlines before it goes into detail.",
   },
   {
     slug: "cnr-3",
@@ -22,8 +22,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Mandarin"],
     formats: ["pop", "hits", "public radio"],
     about:
-      "China National Radio turned its third channel into Music Radio around the turn of the century, and it became the closest thing China has to a national pop station. Mandopop from the mainland, Taiwan, Hong Kong and Singapore fills most hours, with international hits as seasoning. The charts and awards it runs carry weight in the industry.",
-    tip: "Weekday evenings, Beijing time, for new releases. China keeps one time zone, so it is evening everywhere at once.",
+      "The third channel of China National Radio calls itself Music Radio, and it is the closest thing China has to a national pop station. Mandopop from the mainland, Taiwan, Hong Kong and Singapore fills most hours, with international hits as seasoning. Since 2003 the broadcaster has also given its own awards for Chinese pop, for which the public votes.",
+    tip: "Good for finding out what China is singing this year. The country keeps one time zone, so a new song reaches everybody at the same hour of the clock.",
   },
   {
     slug: "rthk-radio-2",
@@ -46,8 +46,8 @@ export const asiaEast: StationNote[] = [
     formats: ["news", "talk", "public radio"],
     homepage: "https://www.rthk.hk/radio/radio3",
     about:
-      "Broadcasting in Hong Kong began in 1928, in English, and Radio 3 is where the public broadcaster still speaks that language. The day starts with news and interviews and goes on with music, community announcements and conversation for a city in which English-speakers come from everywhere. A few programs have been running longer than most of the audience has lived there.",
-    tip: "Weekday mornings, Hong Kong time, for the news. Late nights have been the home of easy listening for half a century.",
+      "Broadcasting in Hong Kong began in 1928, in English, and Radio 3 is where the public broadcaster still speaks that language. News and interviews are followed by music, community announcements and conversation for a city in which English-speakers come from everywhere. Its late-night program of easy listening, All the Way with Ray, ran for 51 years with the same presenter, until May 2021.",
+    tip: "Listen to the news here and you hear how Hong Kong explains itself, and the rest of the world, in English.",
   },
   {
     slug: "rthk-radio-4",
@@ -58,8 +58,8 @@ export const asiaEast: StationNote[] = [
     formats: ["classical", "public radio"],
     homepage: "https://www.rthk.hk/radio/radio4",
     about:
-      "Hong Kong’s classical station explains its music in Cantonese and English, often one after the other, which makes it a good language lesson on the side. The Hong Kong Philharmonic, the Sinfonietta and visiting soloists are recorded in the city’s concert halls, and Chinese orchestral music gets regular hours next to Brahms.",
-    tip: "Weekend evenings for concerts. Listen for pieces by Hong Kong composers, which hardly any other station plays.",
+      "Hong Kong’s channel for classical music and the arts opened in 1974, the first of its kind in the city. It speaks English and Cantonese, which makes it a good language lesson on the side. Concerts recorded in the city’s halls and by orchestras abroad have programs of their own, and the introductions assume that you like music, not that you have studied it.",
+    tip: "Look for the concert programs in the schedule, and for pieces by Hong Kong composers, which hardly any other station plays.",
   },
   {
     slug: "radio-macau",
@@ -70,7 +70,7 @@ export const asiaEast: StationNote[] = [
     formats: ["news", "cantopop", "public radio"],
     about:
       "Macau, a former Portuguese colony and now the casino capital of the world, has a public broadcaster with two radio channels. This one speaks Cantonese, the other Portuguese. News about a city of some thirty square kilometers has to be very local indeed: ferries, typhoon signals, school matters and what the government said today. Cantopop fills the rest.",
-    tip: "When a typhoon approaches, usually between July and September, this is the station the whole city listens to.",
+    tip: "Wait for the local news. In few other places can one station cover a whole territory almost street by street.",
   },
   {
     slug: "icrt",
@@ -81,8 +81,8 @@ export const asiaEast: StationNote[] = [
     languages: ["English"],
     formats: ["pop", "news", "community radio"],
     about:
-      "International Community Radio Taipei was born in 1979 out of an emergency. When Washington moved its recognition to Beijing, the American forces and their radio station had to leave, and local businesses took over the frequency so that the island would not lose its only English-language station. ICRT still broadcasts pop music and news in English, and countless Taiwanese have learned the language with it.",
-    tip: "The news on the hour is clear and not too fast. For learners, the weekday features explain the words in Mandarin as well.",
+      "International Community Radio Taipei was born in 1979 out of an emergency. When Washington moved its recognition to Beijing, the American forces and their radio station had to leave, and the American business community, with help from Taiwan’s government, turned the station into a civilian one so that the island would not lose its only voice in English. ICRT still broadcasts pop music and news in English, and is still the only English-language station in Taiwan.",
+    tip: "If you are learning English, start with the news. The same stories come back through the day, and each time you understand more of them.",
   },
   {
     slug: "bcc-news",
@@ -93,8 +93,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Mandarin"],
     formats: ["news", "traffic", "talk"],
     about:
-      "The Broadcasting Corporation of China moved to Taiwan in 1949, and in this name the old China survives on the dial. Its news network is on the air around the clock. Traffic, weather, stock prices and politics rotate at a brisk pace, all in Mandarin, and on election nights the counting is read out like a horse race.",
-    tip: "Tune in at the top of the hour for headlines, and in typhoon season for the list everybody waits for: which schools and offices will stay closed.",
+      "The Broadcasting Corporation of China was founded in Nanjing in 1928 and moved to Taiwan in 1949, and in its name the old China survives on the dial. For decades it belonged to the party that ruled the island. Today it is a private company with several networks, and this is the one for news. Traffic, weather, stock prices and politics rotate at a brisk pace, all in Mandarin.",
+    tip: "In typhoon season, listen for the list everybody waits for: which schools and offices will stay closed.",
   },
   {
     slug: "police-radio",
@@ -105,7 +105,7 @@ export const asiaEast: StationNote[] = [
     languages: ["Mandarin"],
     formats: ["traffic", "pop", "public radio"],
     about:
-      "Taiwan’s police force runs a radio network, and drivers love it. This is the national traffic channel on 104.9 FM. Listeners call in jams, accidents, lost cargo and the occasional dog on the freeway, and presenters thank each of them, pass the message on and play Mandarin and Taiwanese songs in between. Volunteers in taxis and trucks make up a reporting network that no newsroom could pay for.",
+      "Taiwan’s police force runs a radio network, and drivers love it. This is the national traffic channel on 104.9 FM. Jams, accidents and lost cargo on the freeways are reported within minutes, partly because people on the road can ring the station and say what they see. Mandarin and Taiwanese songs fill the time between the reports.",
     tip: "Lunar New Year, when all of Taiwan drives south and then north again, is the great test. The station narrates it live.",
   },
   {
@@ -118,7 +118,7 @@ export const asiaEast: StationNote[] = [
     formats: ["classical", "traditional korean music", "public radio"],
     about:
       "The classical channel of the Korean public broadcaster began in 1979 and is loved for its presenters, who speak softly and seem to have all the time in the world. Western classical music takes most of the day, with regular hours for Korean traditional music and recitals by the pianists and violinists that the country produces in astonishing numbers.",
-    tip: "Weekday evenings for live concerts from Seoul. In the late afternoon come the Korean traditional pieces.",
+    tip: "Listen for the hours of Korean traditional music between the symphonies, and for the concerts recorded in Seoul.",
   },
   {
     slug: "kbs-cool-fm",
@@ -129,8 +129,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Korean"],
     formats: ["k-pop", "pop", "talk", "public radio"],
     about:
-      "The public broadcaster’s pop station, where K-pop idols are not only played but employed: members of famous groups sit at the microphone every evening and read out letters from listeners. Studios with a glass front let fans watch from the street. The songs are Korean, new and picked by requests, and the talk between them is half comedy, half counseling.",
-    tip: "Evenings from about eight, Seoul time, are idol hours. Afternoons belong to comedians.",
+      "The public broadcaster’s pop station, where K-pop idols are not only played but employed. The late-evening program Kiss the Radio has been presented by members of famous groups for years, who read out messages from listeners between the songs. The station goes back to a private one that began in 1965 and was merged into the public broadcaster in 1980. The songs are Korean, and the talk between them is half comedy, half counseling.",
+    tip: "Kiss the Radio, the program with the idols, starts shortly after ten in the evening, Seoul time.",
   },
   {
     slug: "mbc-fm4u",
@@ -154,7 +154,7 @@ export const asiaEast: StationNote[] = [
     formats: ["traditional korean music", "folk", "public radio"],
     about:
       "Gugak is the traditional music of Korea, and since 2001 it has had a station to itself, on 99.1 in Seoul and in several other cities. Court music that moves at the speed of a cloud, farmers’ percussion, and pansori, in which one singer and one drummer tell a story for hours, stand next to young bands who mix all of it with rock and jazz.",
-    tip: "Start with a pansori excerpt. The hoarse voice is trained on purpose, traditionally by singing against a waterfall.",
+    tip: "Start with a pansori excerpt. The rough voice is trained on purpose, by tradition in the mountains, next to a waterfall that the singer has to drown out.",
   },
   {
     slug: "voice-of-korea",
@@ -177,8 +177,8 @@ export const asiaEast: StationNote[] = [
     languages: ["English", "Japanese"],
     formats: ["news", "culture", "language lessons", "public radio"],
     about:
-      "Japan’s public broadcaster has spoken to the world since 1935. The radio service carries news, lessons in Japanese and features about daily life in more than a dozen languages, among them Burmese, Bengali, Swahili and Vietnamese, for audiences that larger services have been cutting. In an earthquake it switches at once to warnings and advice.",
-    tip: "The English news is short and exact. The easy Japanese lessons are the best free course on any radio.",
+      "Japan’s public broadcaster has spoken to the world since 1 June 1935. The radio service carries news, lessons in Japanese and features about daily life in more than a dozen languages, among them Burmese, Bengali, Swahili and Vietnamese, for audiences that larger services have been cutting. It can still be heard on shortwave as well as online.",
+    tip: "The news in English is short and exact. The easy Japanese lessons are a free course that assumes nothing.",
   },
   {
     slug: "fm-setagaya",
@@ -190,7 +190,7 @@ export const asiaEast: StationNote[] = [
     formats: ["city pop", "soul", "community radio"],
     about:
       "Setagaya is a ward of Tokyo with more inhabitants than some countries in this atlas, and since 1998 it has had a community station of its own. Expect notices from the ward office, school festivals, shop openings on the high street, and between them a surprisingly tasteful choice of soul, soft rock and Japanese city pop. In an emergency it becomes the neighborhood’s loudspeaker.",
-    tip: "Afternoons, Tokyo time, are for unhurried music. City pop sounds best when it comes from the city.",
+    tip: "Leave it on for an afternoon. City pop sounds best when it comes from the city.",
   },
   {
     slug: "shonan-beach-fm",
@@ -202,8 +202,8 @@ export const asiaEast: StationNote[] = [
     formats: ["jazz", "bossa nova", "hawaiian music", "community radio"],
     homepage: "https://www.beachfm.co.jp",
     about:
-      "A small station by the sea south of Tokyo, in the towns of Zushi and Hayama, where the city goes to surf and to retire. Jazz, bossa nova, Hawaiian songs and soft voices follow the rhythm of the tide, and the surf report is taken as seriously as the news. It was one of the first community stations in Japan, and since it went online it has had listeners in places without any coast at all.",
-    tip: "Sunset in Hayama, whenever that is this week. Jazz takes over in the evening.",
+      "A small station by the sea south of Tokyo, in the towns of Zushi and Hayama, where the city goes to surf and to retire. It has been on the air since December 1993, when community radio was brand-new in Japan, and went online in 1996, long before most. Jazz comes first, with bossa nova, Hawaiian songs, soul, big bands and city pop close behind, and soft voices in between.",
+    tip: "Sunset in Hayama, whenever that is this week. The jazz does the rest.",
   },
   {
     slug: "fmyy-kobe",
@@ -214,8 +214,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Japanese", "Korean", "Vietnamese", "Tagalog"],
     formats: ["community radio", "talk", "world music"],
     about:
-      "Two weeks after the earthquake of January 1995, Korean residents of Kobe started a tiny station so that people who read no Japanese could learn where to find water, shelter and doctors. Vietnamese, Filipino and other neighbors joined in, and FMYY became a model for community radio in Japan. It moved from FM to the internet in 2016 and still broadcasts from Nagata, the district that burned, in many languages.",
-    tip: "On 17 January, the day of the earthquake, the station remembers. The rest of the year you may hear five languages in one afternoon.",
+      "Two weeks after the earthquake of January 1995, Korean residents of Kobe started a tiny station so that their neighbors could learn, in their own language, where to find help. A second one for Vietnamese residents followed in April, and in July the two became FMYY. It has been a model for community radio in Japan. In 2016 it moved from FM to the internet, and it still broadcasts from Nagata, the district that burned, in several languages.",
+    tip: "17 January is the day to listen. The earthquake struck on that date in 1995, and the station was officially opened on it a year later.",
   },
   {
     slug: "afn-tokyo",
@@ -227,8 +227,8 @@ export const asiaEast: StationNote[] = [
     formats: ["pop", "rock", "news", "sports"],
     homepage: "https://www.afnpacific.net",
     about:
-      "The American Forces Network has broadcast in Japan since September 1945. The programs are meant for soldiers and their families on the bases around Tokyo, with news from home, American sport at odd hours and hits introduced in a Midwestern accent. Generations of Japanese listened in too, picked up their English from it and heard rock ’n’ roll here before anyone played it at home.",
-    tip: "American football live on a Monday morning, Tokyo time, is what this station does that no other in Japan will.",
+      "The American Forces Network has broadcast in Tokyo since 12 September 1945, ten days after Japan’s surrender was signed, at first from the building of the Japanese public broadcaster. The programs are meant for soldiers and their families on the bases around the city, with hits, sport and news from home. Generations of Japanese listened in too, picked up their English from it and heard American music here before anyone played it at home.",
+    tip: "Notice the time difference: when it is Sunday evening in America, it is Monday morning in Tokyo, and this station lives on both clocks at once.",
   },
   {
     slug: "mongolian-radio",
@@ -239,8 +239,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Mongolian"],
     formats: ["news", "culture", "folk", "public radio"],
     about:
-      "Mongolia has been on the air since 1 September 1934, and for herders spread over a country nearly three times the size of France the radio has always been the lightest piece of equipment. The first program of the public broadcaster gives weather and storm warnings, news and literature, and music for the horsehead fiddle and for the long song, in which one word can last a minute.",
-    tip: "Listen for urtyn duu, the long song, and for the livestock news, which is just as important.",
+      "Mongolia has had radio since 1931 and a nationwide service since 1 September 1934, and for herders spread over a country nearly three times the size of France the radio has always been the lightest piece of equipment. The first program of the public broadcaster gives the weather, news and literature, and music for the horsehead fiddle and for the long song, in which one word can last a minute.",
+    tip: "Listen for urtyn duu, the long song. A song of four minutes may have no more than ten words.",
   },
   {
     slug: "class-95",
@@ -250,8 +250,8 @@ export const asiaEast: StationNote[] = [
     languages: ["English"],
     formats: ["pop", "hits"],
     about:
-      "Mediacorp’s English station for grown-ups has been one of Singapore’s favorites since the 1990s, chiefly because of the breakfast hours, when half the island is on the train and wants to laugh. The music is familiar pop from the 1990s to today. English here is the Singaporean kind, polished for radio, but with the occasional lah that gives it away.",
-    tip: "Breakfast time in Singapore, for the banter. In the evening the station slows down to love songs.",
+      "Mediacorp’s English station for grown-ups went on the air on 1 April 1990, named after its place on the dial, and has been one of Singapore’s favorites for most of the time since. In a survey of 2022 it was the most popular station in English. The music is familiar pop from several decades. English here is the Singaporean kind, polished for radio, but with the occasional lah that gives it away.",
+    tip: "Listen to the talk as much as to the songs. It is the quickest way to get Singapore’s English into your ear.",
   },
   {
     slug: "capital-958",
@@ -259,10 +259,10 @@ export const asiaEast: StationNote[] = [
     id: "eef37dac-e2b2-4f37-bb86-81ac3fe65135",
     name: "Capital 958",
     languages: ["Mandarin"],
-    formats: ["news", "talk"],
+    formats: ["oldies", "mandopop", "talk"],
     about:
-      "The Mandarin news and talk station of Mediacorp in Singapore. Radio storytellers who narrated martial-arts novels in installments were once stars in this city, and the station still leaves room for language, history and health advice between the bulletins. It reports on China, Malaysia and Taiwan from a distance that is both close and careful.",
-    tip: "Mornings are for current affairs, the evenings for nostalgia, including Mandarin songs that nobody else has played in years.",
+      "Mediacorp’s Mandarin station for listeners with a long memory. It goes back to the Chinese-language programs of Radio Malaya, which got a network of their own in 1951, and has been on 95.8 FM since 1967. Today it plays the Mandarin hits of earlier decades, with talk and information in between, and is one of the most popular stations in Singapore. Its sisters YES 933 and Love 972 look after the younger listeners.",
+    tip: "Come for the old songs. Many of them were hits all over the Chinese-speaking world, and hardly anybody else plays them now.",
   },
   {
     slug: "symphony-924",
@@ -272,8 +272,8 @@ export const asiaEast: StationNote[] = [
     languages: ["English"],
     formats: ["classical", "film music"],
     about:
-      "The city-state’s classical station, in English. Symphony 924 plays whole works as well as single movements, gives time to the Singapore Symphony Orchestra and to local soloists, and presents film music, jazz and opera with a light hand. It is one of very few full-time classical stations in Southeast Asia, and audible proof that the concert season does not stop for the monsoon.",
-    tip: "Late evening in Singapore, when whole works replace the movements and the city outside finally cools down a little.",
+      "The city-state’s classical station, in English. It opened on 18 July 1969, plays whole works as well as single movements, and has broadcast concerts by the Singapore Symphony Orchestra since 1995. It is one of very few full-time classical stations in Southeast Asia, and audible proof that the concert season does not stop for the monsoon.",
+    tip: "Look out for the concerts of the Singapore Symphony Orchestra. The rest of the time it is good company at a desk.",
   },
   {
     slug: "oli-968",
@@ -283,7 +283,7 @@ export const asiaEast: StationNote[] = [
     languages: ["Tamil"],
     formats: ["film songs", "talk", "news"],
     about:
-      "Oli is Tamil for sound or light, depending on how you spell it, and this is Singapore’s station in Tamil, one of the four official languages. It runs around the clock with news, talk about family and school, songs from Chennai’s film studios and music by Singaporean Tamil artists. For a community of a few hundred thousand it is newspaper, village square and jukebox in one.",
+      "Oli is Tamil for sound or light, depending on how you spell it, and this is Singapore’s station in Tamil, one of the four official languages. It goes back to the programs in Tamil on Radio Malaya and got its place on the FM dial in 1967. News, talk about family and school, songs from Chennai’s film studios and music by Singaporean Tamil artists share the day. For a community of a few hundred thousand it is newspaper, village square and jukebox in one.",
     tip: "Around Deepavali, in October or November, the greetings take over the program.",
   },
   {
@@ -295,8 +295,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Malay"],
     formats: ["pop", "hits", "comedy"],
     about:
-      "Malaysia’s most popular stations are in Malay, and ERA, launched in 1998, has spent many years at the top. It belongs to Astro and plays Malay pop, rock ballads and Indonesian hits at a cheerful volume. The breakfast crew’s pranks and sketches circulate on phones all day, and the station’s annual awards are voted for by listeners.",
-    tip: "Go for breakfast, Kuala Lumpur time. In the weeks before Eid the playlist fills up with raya songs, some of them older than the presenters.",
+      "Malaysia’s most popular stations are in Malay, and ERA, launched on 1 August 1998 as the country’s first private station entirely in that language, has spent many years at the top. It belongs to Astro and plays Malay pop, rock ballads and Indonesian hits at a cheerful volume, with a good deal of joking in between.",
+    tip: "In the weeks before Eid the playlist fills up with raya songs, some of them older than the presenters.",
   },
   {
     slug: "bfm-899",
@@ -307,8 +307,8 @@ export const asiaEast: StationNote[] = [
     languages: ["English"],
     formats: ["business", "talk", "news", "indie"],
     about:
-      "Malaysia’s independent business station has been on the air in Kuala Lumpur since 2008 and has become a refuge for people who like complete sentences. Interviews with founders, economists, scientists and activists run at length, in English, and end up as podcasts. After work the ties come off and the station plays indie, soul and electronic music chosen by people rather than computers.",
-    tip: "The breakfast program covers the Asian markets as they open. The evening music shows are Kuala Lumpur’s best-kept secret.",
+      "Malaysia’s independent business station has been on the air in Kuala Lumpur since 2008 and has become a refuge for people who like complete sentences. Interviews with founders, economists, scientists and activists run at length, in English, and end up as podcasts. Between them the station plays rock for grown-ups, which is rare on Malaysian radio, where most stations stay with the latest pop.",
+    tip: "The interviews are also published as podcasts, the easiest way in if the time difference is against you.",
   },
   {
     slug: "radio-988",
@@ -331,8 +331,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Malay"],
     formats: ["oldies", "keroncong", "traditional music", "public radio"],
     about:
-      "The nostalgia channel of RTM, Malaysia’s public broadcaster, plays Malay songs from the 1940s to the 1980s around the clock. P. Ramlee, the actor, singer and composer who is to Malaysia what Elvis and Chaplin together might have been, is on at any hour. Keroncong, asli and joget, the dance music that Malacca shares with the Portuguese, belong here too.",
-    tip: "Sunday morning is the time. If you know nothing about Malay music, start with P. Ramlee and stay for the violins.",
+      "The nostalgia channel of RTM, Malaysia’s public broadcaster, plays Malay songs from the 1950s to the 1990s around the clock. P. Ramlee, the actor, singer and composer who is to Malaysia what Elvis and Chaplin together might have been, is never far away. Keroncong, asli and joget, the dance music that Malacca shares with the Portuguese, belong here too.",
+    tip: "If you know nothing about Malay music, start with P. Ramlee and stay for the violins.",
   },
   {
     slug: "prambors",
@@ -343,8 +343,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Indonesian"],
     formats: ["pop", "hits", "comedy"],
     about:
-      "In 1971 a group of teenagers in Jakarta started a station and named it after the streets they lived in: Prambanan, Mendut, Borobudur and so on. It has been the voice of Indonesian youth ever since, passing from one generation of teenagers to the next without ever growing up. Hits in English and Indonesian, slang, comedy and its own song contest made it a legend.",
-    tip: "Weekday mornings, Jakarta time, for the show that everybody in the office seems to have heard.",
+      "In 1971 a group of young people in Jakarta started a station and named it after the streets around them: Prambanan, Mendut, Borobudur and so on. It became the voice of Indonesian youth, passing from one generation of teenagers to the next without ever growing up. Hits in English and Indonesian, slang, comedy and its own song contest made it a legend.",
+    tip: "Look for the songs from its contest of 1977, which helped to start the career of the singer Chrisye, and then listen to what the station plays today.",
   },
   {
     slug: "elshinta",
@@ -355,7 +355,7 @@ export const asiaEast: StationNote[] = [
     languages: ["Indonesian"],
     formats: ["news", "talk"],
     about:
-      "When Indonesia’s press was freed in 1998, Elshinta turned into a 24-hour news station and handed the microphone to its audience. Listeners are the reporters: they phone in floods, traffic jams, stolen cars and speeches from wherever they are, and the studio in Jakarta checks and connects. In a country of 17,000 islands it is a quick way to find out what is going on.",
+      "Elshinta has broadcast since 1968, but the station that Indonesians know today dates from 14 February 2000. Two years after the press was freed, it gave up music for news around the clock and handed the microphone to its audience. Listeners are the reporters: they phone in floods, traffic jams, stolen cars and speeches from wherever they are, and the studio in Jakarta checks and connects.",
     tip: "The rainy season, from November to March, shows the system at its best, neighborhood by neighborhood.",
   },
   {
@@ -367,8 +367,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Indonesian"],
     formats: ["news", "talk", "public radio"],
     about:
-      "Radio Republik Indonesia was founded on 11 September 1945, less than a month after independence was declared, by radio men who had just taken over Japanese transmitters. Pro 3 is its national news network and links more than a hundred local stations from Sabang in the west to Merauke in the east. The time is announced for three zones.",
-    tip: "On the hour for news. Between bulletins the regional stations take turns, each with its own accent and its own music.",
+      "Radio Republik Indonesia was founded on 11 September 1945, less than a month after independence was declared, by young radio people from half a dozen cities who meant to take the transmitters out of Japanese hands. Pro 3 is its national news network and draws on some ninety local stations from Sabang in the west to Merauke in the east. That is a line of more than 5,000 kilometers, with three time zones.",
+    tip: "Listen for the reports from the regional stations, each with its own accent and its own music.",
   },
   {
     slug: "dzrh",
@@ -380,7 +380,7 @@ export const asiaEast: StationNote[] = [
     formats: ["news", "talk", "radio drama"],
     about:
       "DZRH went on the air in Manila in July 1939 and is the oldest private station in the Philippines still broadcasting. It covers the country by relay, so news and commentary in Filipino reach the farthest islands before the newspapers do. The station made its name with radio drama, and love, betrayal and ghosts still come in daily episodes between the bulletins and the political commentators.",
-    tip: "Early mornings, Manila time, are for the commentators, who do not whisper. The dramas run later in the day.",
+    tip: "The drama serials are worth hearing even if you understand no Filipino. The political commentators need no translation either.",
   },
   {
     slug: "dzmm",
@@ -403,8 +403,8 @@ export const asiaEast: StationNote[] = [
     languages: ["English", "Filipino"],
     formats: ["pop", "rnb", "hip hop", "hits"],
     about:
-      "A hit station from Manila in English, or rather in Taglish, the relaxed mixture that the city speaks. R&B, hip hop and pop make up the playlist. The station owes its fame to its talk segments about love, dating and breakups, which are funnier and franker than Filipino television, and to a breakfast show that has been waking up traffic-bound commuters for many years.",
-    tip: "Weekday mornings, Manila time, when the traffic is worst and the jokes are needed most.",
+      "A hit station from Manila in English, or rather in Taglish, the relaxed mixture that the city speaks. R&B, hip hop and pop make up the playlist. The station owes much of its fame to talk about love, dating and breakups. It began in 1988 with Love Notes, a program of letters and advice that was later turned into a film, and the tone has only become franker since.",
+    tip: "Do not switch over when the music stops. The talk is the reason why many listeners are there.",
   },
   {
     slug: "dyhp-cebu",
@@ -415,8 +415,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Cebuano"],
     formats: ["news", "talk", "radio drama"],
     about:
-      "News, talk and drama from Cebu, the second city of the Philippines, in Cebuano, the language of the Visayas that more than twenty million people speak and Manila often forgets. DYHP belongs to the Radio Mindanao Network and is a mainstay on the islands around: politics with raised voices, police reports, love advice and serials that have run for decades.",
-    tip: "The Sinulog festival, on the third Sunday of January, turns the station into one long drumbeat.",
+      "News, talk and drama from Cebu, the second city of the Philippines, in Cebuano, the language of the Visayas that more than twenty million people speak and Manila often forgets. DYHP has been on the air since 1963 and belongs to the Radio Mindanao Network. Since 1978 a studio here has produced radio plays in Cebuano, which the network’s other stations in the Visayas and Mindanao broadcast too.",
+    tip: "The Sinulog festival fills Cebu City with drums on the third Sunday of January. The rest of the year, wait for the radio plays.",
   },
   {
     slug: "cool-fahrenheit",
@@ -439,8 +439,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Thai"],
     formats: ["pop", "easy listening", "talk"],
     about:
-      "Green Wave began in the 1990s with the idea that a pop station could also care about trees, water and the air of Bangkok, and it has kept up campaigns for them since. The music is gentle Thai pop for listeners who remember the 1990s well. In the evening club, listeners call in to talk about love and get advice that is kinder than they expected.",
-    tip: "Evenings, Bangkok time, when the letters and calls about love come in.",
+      "Green Wave has been around since the 1990s and takes its name seriously. Its presenters have helped to plant forest in the north of the country, and its yearly concert is called the Green Concert. The music is gentle Thai pop for listeners who remember those years well. The station’s best-known program is Club Friday, in which listeners have called in to talk about love since 2005, and find somebody who listens.",
+    tip: "Club Friday is the program to look for. Its stories have been turned into books, songs and a television series.",
   },
   {
     slug: "vov1",
@@ -451,8 +451,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Vietnamese"],
     formats: ["news", "talk", "public radio"],
     about:
-      "The Voice of Vietnam first broadcast on 7 September 1945, five days after Ho Chi Minh declared independence. VOV1 is its news and politics channel, the official line in clear Hanoi Vietnamese, but it is more than that: at certain hours you hear stories, traditional opera and ca trù, the chamber singing once performed for scholars.",
-    tip: "Midday and evening, Hanoi time, for the main news. The late-night readings of stories are a tradition of their own.",
+      "The Voice of Vietnam first broadcast on 7 September 1945, five days after Ho Chi Minh declared independence. VOV1 is its news and politics channel, the official line in clear Hanoi Vietnamese. The broadcaster as a whole is more than that. It has channels for culture, music and traffic, and generations have fallen asleep to its late-night readings of short stories.",
+    tip: "Look for Đọc truyện đêm khuya, the late-night stories, which can also be heard as a podcast.",
   },
   {
     slug: "vov-giao-thong",
@@ -464,7 +464,7 @@ export const asiaEast: StationNote[] = [
     formats: ["traffic", "pop", "talk", "public radio"],
     about:
       "A traffic station for a city with more motorbikes than households. VOV Giao Thông started in 2009 and reports on Hanoi’s jams, floods and shortcuts, with listeners calling in from the saddle. Between reports it plays Vietnamese pop and holds conversations about manners on the road, a subject on which everybody has a view.",
-    tip: "Rush hour in Hanoi, from about seven to nine and again from five in the afternoon. It is oddly soothing if you are not in it.",
+    tip: "Rush hour in Hanoi, in the morning and again in the late afternoon. It is oddly soothing if you are not in it.",
   },
   {
     slug: "lao-national-radio",
@@ -475,8 +475,8 @@ export const asiaEast: StationNote[] = [
     languages: ["Lao", "Hmong", "Khmu"],
     formats: ["news", "traditional music", "public radio"],
     about:
-      "The state radio of Laos grew out of the station that the revolutionary movement ran from caves in the northeast during the war. News in Lao alternates with programs in Hmong and Khmu and with music that makes the trip worthwhile: lam, in which a singer half speaks, half sings over the khaen, a mouth organ of bamboo pipes that sounds like a small accordion with a large soul.",
-    tip: "Early evening in Vientiane has the most music. Listen for the khaen. You will recognize it at once.",
+      "The state radio of Laos grew out of a station that the Pathet Lao, the revolutionary movement, put on the air in the northeast on 13 August 1960. After its victory in 1975 it became the national broadcaster in Vientiane. News in Lao alternates with programs in other languages, Hmong among them, and with music that makes the trip worthwhile: lam, in which a singer half speaks, half sings over the khaen, a mouth organ of bamboo pipes that sounds like a small accordion with a large soul.",
+    tip: "Listen for the khaen. You will recognize it at once.",
   },
   {
     slug: "womens-radio-cambodia",
@@ -489,7 +489,7 @@ export const asiaEast: StationNote[] = [
     homepage: "https://wmc.org.kh",
     about:
       "This station in Phnom Penh is run by the Women’s Media Centre of Cambodia, founded by women journalists in the 1990s to change what the country hears about women and from them. Health, land rights, violence at home, migration and work are discussed in Khmer by people who know them at first hand, along with news, music and calls from the provinces.",
-    tip: "Weekday mornings, Phnom Penh time, for the call-in programs. The songs between them are Khmer, old and new.",
+    tip: "Listen for the call-in programs. The songs between them are Khmer, old and new.",
   },
   {
     slug: "kristal-fm",
@@ -501,6 +501,6 @@ export const asiaEast: StationNote[] = [
     formats: ["pop", "hits"],
     about:
       "Brunei has a few hundred thousand people and one commercial station. Kristal FM ended the monopoly of the state broadcaster in 1999 and plays hits in Malay and English on two frequencies that cover the whole sultanate. The tone is polite and cheerful, and the talk is about food, family, football and which road is closed.",
-    tip: "Drive time in Bandar Seri Begawan, when the presenters switch between Malay and English from one sentence to the next.",
+    tip: "Listen for the way the presenters move between Malay and English.",
   },
 ];

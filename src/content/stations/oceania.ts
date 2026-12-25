@@ -10,8 +10,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["alternative rock", "indie", "hip hop", "electronic", "public radio"],
     about:
-      "Australia’s national youth station opened in Sydney on 19 January 1975, as 2JJ, with a song that other stations had banned, and went nationwide from 1989. The ABC pays for it and lets it take risks: at least 40 percent Australian music, live sessions, rude humor and news that does not talk down. Unearthed, its platform for unsigned bands, has started more careers than any record company.",
-    tip: "The Hottest 100, a countdown of songs voted for by millions, runs on a Saturday in late January. Backyards all over the country stop for it.",
+      "Australia’s national youth station opened in Sydney on 19 January 1975, as 2JJ, with a Skyhooks song that the commercial stations had banned, and went nationwide from 1989. The ABC pays for it, so there are no commercials and there is room for risks: new Australian music, live sessions, rude humor and news that does not talk down. Unearthed, its platform for unsigned bands, has helped launch many a career.",
+    tip: "The Hottest 100, a countdown that draws millions of votes, runs on the fourth weekend in January. Backyards all over the country stop for it.",
   },
   {
     slug: "double-j",
@@ -22,8 +22,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["alternative rock", "indie", "soul", "public radio"],
     about:
-      "What do you listen to when you are too old for triple j and not ready for oldies? The ABC answered in 2014 with Double J, which took back the station’s original name. The presenters are music obsessives, many of them once on triple j, and they set new Australian songs next to deep cuts from the 1970s to the 2000s, with interviews that assume you care.",
-    tip: "Weekday mornings and Friday nights, Sydney time. Artists regularly take over for an hour and play their own favorites.",
+      "What do you listen to when you are too old for triple j and not ready for oldies? The ABC answered in April 2014 with Double J, which took back the station’s original name. It is made for an older audience, sets new Australian songs next to records that deserve a second hearing and digs in triple j’s archive for sessions and interviews.",
+    tip: "Musicians are regularly invited to choose the records. Those are the hours to look for.",
   },
   {
     slug: "abc-newsradio",
@@ -34,8 +34,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["news", "talk", "public radio"],
     about:
-      "The ABC’s round-the-clock news channel grew out of the broadcasts of the federal parliament, and it still carries Canberra live when the house is sitting, insults included. The rest of the time it alternates short bulletins with reports from Asia and the Pacific, business, sport and, at night, partners such as the BBC. It is the quickest way to know what Australia is talking about.",
-    tip: "Question time, on sitting days at two in the afternoon in Canberra, is the noisiest hour in Australian politics.",
+      "The ABC’s round-the-clock news channel grew out of the broadcasts of the federal parliament, which the law has required since 1946, and it still carries Canberra live when the house is sitting, insults included. The rest of the time it brings news, business, sport and programs from partners such as the BBC World Service. It is the quickest way to know what Australia is talking about.",
+    tip: "Question time begins at two in the afternoon, Canberra time, on sitting days. It is the noisiest hour in Australian politics.",
   },
   {
     slug: "abc-jazz",
@@ -46,8 +46,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["jazz", "public radio"],
     about:
-      "Jazz without a pause and almost without talking, from Australia’s public broadcaster. About half of what you hear between Louis Armstrong and Kamasi Washington is standard repertoire. The other half is worth the visit: Australian players, from the trad revival of the 1940s to The Necks, who can spend an hour on one idea, and concert recordings from the ABC’s own studios.",
-    tip: "Leave it on in the evening. When something Australian grabs you, the title is usually shown in the player.",
+      "Jazz around the clock from Australia’s public broadcaster, from bebop and cool jazz to the present day. The part that is worth the visit is the Australian one: ABC Jazz records the country’s players, commissions new pieces from them and puts them on stage. One of the names to know is The Necks, a trio from Sydney that can spend an hour on one idea.",
+    tip: "When something Australian grabs you, look at the title in the player and write the name down.",
   },
   {
     slug: "abc-classic",
@@ -57,8 +57,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["classical", "public radio"],
     about:
-      "Australia’s national classical station has an orchestra in every state to record, and does. Concerts from the Sydney Opera House and Hobart alike go out in full, new Australian works get their hearing, and the presenters explain without lecturing. Once a year the audience votes for its favorite pieces on a theme, and the countdown takes over a whole weekend and quite a few dinner parties.",
-    tip: "The Classic 100 countdown comes around the King’s Birthday weekend in June. On other days, evenings have the concerts.",
+      "Australia’s national classical station opened on 24 January 1976. It broadcasts concerts, gives new Australian works a hearing and has a record label of its own, and the presenters explain without lecturing. Since 2001 the audience has been voting for its favorite pieces on a theme, from Beethoven to film music. The result, the Classic 100, is kept secret until the countdown and has filled quite a few dinner parties with arguments.",
+    tip: "Join in when the Classic 100 is counted down. Everybody’s favorite is always too low on the list.",
   },
   {
     slug: "abc-radio-national",
@@ -69,8 +69,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["talk", "news", "culture", "public radio"],
     about:
-      "Ideas, for people who like to have the dishes done while they think. Radio National is the ABC’s talk network for science, law, religion, books, history and philosophy, and programs such as the Science Show have been running since the 1970s. The voices are calm, the questions are long, and the archive of podcasts is one of the best public libraries of spoken English.",
-    tip: "Breakfast for politics. In the evening, choose whatever you know least about.",
+      "Ideas, for people who like to have the dishes done while they think. Radio National goes back to a Sydney station first heard in December 1923 and is the ABC’s talk network for science, religion, books, history, health and philosophy. Programs such as the Science Show have been running for decades. The voices are calm, the questions are long, and the archive of podcasts is one of the best public libraries of spoken English.",
+    tip: "The Science Show is on Saturdays at noon. After that, choose whatever you know least about.",
   },
   {
     slug: "4zzz",
@@ -82,8 +82,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["punk", "alternative rock", "indie", "community radio"],
     about:
-      "4ZZZ was founded by students in Brisbane and went on the air in December 1975, when Queensland’s government had little patience for street marches, long hair or loud music. It played the punk bands nobody else would touch and reported on the police. It is still run by its volunteers and subscribers, still plays a great deal of Brisbane music and still leans well to the left.",
-    tip: "Local music is on at every hour. Listen on a weekday evening for the specialist shows, from metal to First Nations hip hop.",
+      "4ZZZ went on the air on 8 December 1975 from the student union of the University of Queensland, as a radical alternative to the usual news in a conservative state. It was Brisbane’s first FM station and has backed Australian music from the start. In December 1988 a new student leadership threw it out of the building and off the air, hundreds of supporters turned up to defend it, and the station moved to a home of its own.",
+    tip: "Local music is on at every hour. The Hot 100, the listeners’ vote, is older than the famous one on triple j.",
   },
   {
     slug: "pbs-fm",
@@ -94,8 +94,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["soul", "jazz", "blues", "world music", "community radio"],
     about:
-      "Melbourne takes its community radio seriously, and PBS, the Progressive Broadcasting Service, is a good example of why. Since 1979 volunteer announcers have built each program out of their own collections: soul 45s, Ethiopian jazz, doom metal, bluegrass, techno. Nobody is told what to play. Some 80 or more shows a week add up to a map of recorded music with hardly a hit on it.",
-    tip: "Pick any two-hour slot and stay for all of it. In May the station asks for members, with more charm than most.",
+      "Melbourne takes its community radio seriously, and PBS, the Progressive Broadcasting Service, is a good example of why. It is a cooperative, and since 21 December 1979 its announcers have specialized in what other stations leave out: soul 45s, Ethiopian jazz, doom metal, bluegrass, techno. Together the programs add up to a map of recorded music with hardly a hit on it.",
+    tip: "Pick any program and stay for all of it. In May the station holds its Radio Festival and asks for members, with more charm than most.",
   },
   {
     slug: "fbi-radio",
@@ -106,8 +106,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["indie", "electronic", "hip hop", "community radio"],
     about:
-      "FBi has done for Sydney since 2003 what the commercial stations would not: half of the music is Australian, and half of that comes from Sydney itself. Young volunteers run the desk, learn the trade and move on to larger stations, which gives the place the energy of a very good student party. Electronic music, hip hop and guitar bands get equal rights.",
-    tip: "Weekend nights, Sydney time, for club music by people who play in those clubs.",
+      "FBi has done for Sydney since August 2003 what the commercial stations would not: half of the music is Australian, and at least half of that comes from Sydney itself. All the presenters and producers are volunteers, which gives the place the energy of a very good student party. Electronic music, hip hop and guitar bands get equal rights.",
+    tip: "Write down the names. Half of these bands play within a bus ride of the studio.",
   },
   {
     slug: "rtrfm",
@@ -119,7 +119,7 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["indie", "electronic", "reggae", "alternative rock", "community radio"],
     about:
-      "Perth is one of the most isolated big cities on earth, and it has always had to make its own entertainment. RTRFM grew out of a university station and has been the clearinghouse for it since the 1990s, with programs on local bands, blues, reggae, electronic music, Aboriginal affairs and the arts, presented by some hundreds of volunteers who also throw the best parties in town.",
+      "Perth is one of the most isolated big cities on earth, and it has always had to make its own entertainment. RTRFM grew out of a station at the University of Western Australia that opened in April 1977. Today more than 400 volunteers keep some fifty programs going, on indie rock, dance music, jazz, blues, metal, punk, Indigenous music, news and the arts.",
     tip: "Perth is two hours behind Sydney, or three in summer, so its evening shows start when the east coast is going to bed.",
   },
   {
@@ -133,8 +133,8 @@ export const oceania: StationNote[] = [
     formats: ["country", "reggae", "gospel", "community radio"],
     homepage: "https://caama.com.au",
     about:
-      "The Central Australian Aboriginal Media Association started in Alice Springs in 1980 with a few cassettes that were passed around desert communities and became the first Aboriginal organization in the country with its own broadcasting license. Country music, desert reggae and gospel are the favorites, and you may hear Arrernte, Warlpiri, Pitjantjatjara and other languages between the songs.",
-    tip: "Desert reggae is a style of its own, slow, guitar-heavy and sung in language. Afternoons, Darwin time, have plenty.",
+      "The Central Australian Aboriginal Media Association was founded in Alice Springs in 1980 to bring Aboriginal music and culture to the rest of Australia. In 1984 it received the first license in the country for an Aboriginal public broadcaster. Its station, 8KIN, plays country music, Aboriginal rock and reggae between news and talk, in English and in languages such as Arrernte, Warlpiri and Pitjantjatjara.",
+    tip: "Listen to the languages between the songs. They are at home in the desert around Alice Springs, and you will hardly hear them on any other station.",
   },
   {
     slug: "rnz-national",
@@ -146,8 +146,8 @@ export const oceania: StationNote[] = [
     formats: ["news", "talk", "culture", "public radio"],
     homepage: "https://www.rnz.co.nz/national",
     about:
-      "Radio New Zealand’s main channel, without commercials and with a bird call before the morning news. RNZ National is what most New Zealanders turn to for politics, earthquakes and cricket scores, and it is also where the country tells its own stories, in interviews, documentaries, book readings and an archive of local music. Te reo Māori runs through all of it as a matter of course.",
-    tip: "Morning Report, weekdays from six to nine in Wellington. New Zealand is so far ahead that it is still yesterday evening in Europe.",
+      "Radio New Zealand’s main channel goes back to 1925, has no commercials and plays a bird call before the seven o’clock news. That tradition has survived every attempt to modernize it. RNZ National is where the country follows its politics and tells its own stories, in interviews, documentaries and music programs, and te reo Māori runs through all of it as a matter of course.",
+    tip: "Morning Report has been the weekday breakfast program since 1975. New Zealand is so far ahead that it is still yesterday evening in Europe.",
   },
   {
     slug: "newstalk-zb",
@@ -158,8 +158,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["news", "talk", "sports"],
     about:
-      "The old 1ZB in Auckland was New Zealand’s first big commercial station, and in 1987 it dropped the music and began to talk. The gamble worked. Newstalk ZB, now nationwide, has led the ratings for years with news, forthright hosts, sport and callers who are not shy either. It is the opposite number of the public RNZ, and the country argues back and forth between the two.",
-    tip: "Breakfast and mid-morning, Auckland time, for the arguments. On Saturdays it is gardens, food and rugby.",
+      "The old 1ZB in Auckland went on the air in 1926 and lived on music until 1987, when it began to talk. At first listeners ran away in large numbers, but the gamble paid off in the end. Newstalk ZB, now nationwide, has led the ratings among commercial stations every year since 2009 with news, forthright hosts, sport and callers who are not shy either. It is the opposite number of the public RNZ, and the country argues back and forth between the two.",
+    tip: "Breakfast is the hour of the big audiences. Listen to the callers as closely as to the host.",
   },
   {
     slug: "95bfm",
@@ -170,8 +170,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["alternative rock", "indie", "electronic", "hip hop", "student radio"],
     about:
-      "In 1969 students in Auckland put a pirate transmitter on a boat for a stunt, and the station that came of it has never quite settled down. 95bFM belongs to the students’ association of the University of Auckland, plays what it likes, and has been the first to broadcast an impressive list of New Zealand bands. The advertisements, made in-house, are better written than most sketch comedy.",
-    tip: "Friday drive in Auckland leads into the weekend. Ask a New Zealander over forty what “bFM” meant to them, and allow some time.",
+      "In 1969 students in Auckland put a pirate transmitter on a boat for a stunt. The boat ran aground, the station survived, and it has never quite settled down. 95bFM belongs to the students’ association of the University of Auckland, plays what it likes and has been a school for broadcasters, several of whom went on to national radio and television. In July 2026, after more than half a century on campus, it moved to Karangahape Road.",
+    tip: "Ask a New Zealander over forty what “bFM” meant to them, and allow some time.",
   },
   {
     slug: "george-fm",
@@ -182,8 +182,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["house", "electronic", "drum and bass", "dance"],
     about:
-      "George began in 1998 with a low-power transmitter in a flat in Auckland’s Grey Lynn, playing house music to the few streets that could receive it. It became the dance music station of New Zealand. Drum and bass has a grip on this country that visitors from England find hard to believe, and George plays it at breakfast, along with house and techno from local producers.",
-    tip: "Summer starts in December here, so the festival season and the best live sets run through January.",
+      "George began in 1998 as a low-power station run by volunteers from a spare bedroom in Auckland’s Grey Lynn. It became the dance music station of New Zealand, turned commercial within a few years and can now be heard around the country. House, drum and bass, breaks, dubstep and electro run around the clock. Drum and bass has a grip on this country that visitors from England find hard to believe.",
+    tip: "Summer starts in December here. If it is dark and cold where you are, that alone is a reason to listen.",
   },
   {
     slug: "radio-hauraki",
@@ -194,8 +194,8 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["rock", "classic rock"],
     about:
-      "In December 1966 a group of young men anchored an old ship in the Hauraki Gulf and played rock ’n’ roll to a country whose state radio rationed it. They were wrecked once, lost a presenter to the sea and broadcast for 1,111 days until the government gave them a license. The legal Hauraki has been on the air in Auckland since 1970 and still plays rock, new and old.",
-    tip: "The story is told on the air every now and then, with less exaggeration than you would think necessary.",
+      "In December 1966 a group of young men anchored an old ship in the Hauraki Gulf and played rock ’n’ roll to a country in which the state had a monopoly on radio. The first ship was wrecked in January 1968, a second took over, and after 1,111 days at sea the pirates were given a license. On the voyage home from the last broadcast, on 1 June 1970, one of the announcers was lost overboard. The legal Hauraki still plays rock, new and old.",
+    tip: "Look up the story of the Tiri, the pirate ship, while you listen. It is better than most films about pirate radio.",
   },
   {
     slug: "mai-fm",
@@ -206,8 +206,8 @@ export const oceania: StationNote[] = [
     languages: ["English", "Maori"],
     formats: ["hip hop", "rnb", "reggae"],
     about:
-      "Mai FM was started in 1992 by Ngāti Whātua, the Māori people on whose land much of Auckland stands, to bring young listeners to te reo Māori with the music they wanted to hear anyway. It worked so well that commercial radio bought in. Hip hop, R&B and reggae, a good part of it from Aotearoa and the Pacific islands, still make up the sound.",
-    tip: "Friday and Saturday nights, Auckland time, for the mixes. Reggae weather is any weather.",
+      "Mai FM was started in July 1992 by Ngāti Whātua, the Māori people whose territory reaches down to Auckland, to promote their language and culture with the music that young listeners wanted to hear anyway. It worked so well that the commercial group MediaWorks bought the station in 2008. Hip hop, R&B and reggae still make up the sound, now all over the country.",
+    tip: "Listen for te reo Māori between the songs. That was the point of the station from the first day.",
   },
   {
     slug: "fm96-fiji",
@@ -218,7 +218,7 @@ export const oceania: StationNote[] = [
     languages: ["English"],
     formats: ["pop", "reggae", "hits"],
     about:
-      "FM96 opened in Suva in July 1985 and was the first private commercial station in the Pacific islands outside the American territories. From this one station grew Communications Fiji, which now runs radio in Papua New Guinea as well. The language is English, the jokes are Fijian, and the playlist sets international pop next to island reggae and local acts.",
+      "FM96 opened in Suva on 5 July 1985 as the first private commercial FM station in Fiji. From this one station grew Communications Fiji, which now runs radio in Papua New Guinea as well. The language is English, the jokes are Fijian, and the playlist sets international pop next to island reggae and local acts.",
     tip: "Fiji is twelve hours ahead of UTC. Their Friday evening is somebody else’s Friday breakfast, which can be useful.",
   },
   {
@@ -230,8 +230,8 @@ export const oceania: StationNote[] = [
     languages: ["Fiji Hindi"],
     formats: ["bollywood", "news", "talk"],
     about:
-      "More than a third of Fiji’s people descend from Indians brought to work the sugar fields, and since 1989 this station has been theirs. Navtarang speaks Fiji Hindi, a language that grew up in the cane districts and is quite unlike the Hindi of Delhi. Bollywood hits new and old, bhajans in the morning, local news and greetings fill the day.",
-    tip: "Early morning in Suva has the devotional songs. During Diwali the whole country, whatever its faith, seems to be listening.",
+      "About a third of Fiji’s people descend from Indians, most of whom were brought to work the sugar fields, and since 15 September 1989 this station has been theirs. The Hindi spoken in Fiji grew up among those workers and is quite unlike the Hindi of Delhi. Bollywood hits new and old, local news and greetings fill the day.",
+    tip: "If you know Hindi from the films, listen to the callers. You will hear a cousin of the language, with an island accent.",
   },
   {
     slug: "nau-fm",
@@ -244,7 +244,7 @@ export const oceania: StationNote[] = [
     homepage: "",
     about:
       "Nau means “now” in Tok Pisin. The station went on the air in Port Moresby on 14 November 1994, as the first of a private network, and speaks English to young people in the towns of a country with more than 800 languages. Papua New Guinean pop, with its sweet harmonies and programmed island beats, is played next to international hits and reggae.",
-    tip: "Weekend evenings, Port Moresby time, have the most local music.",
+    tip: "Wait for the local songs. They are the reason to choose this station over any other hit station in the world.",
   },
   {
     slug: "yumi-fm",
@@ -255,8 +255,8 @@ export const oceania: StationNote[] = [
     languages: ["Tok Pisin"],
     formats: ["gospel", "pop", "sports", "talk"],
     about:
-      "Yumi means “you and me”, and the language is Tok Pisin, which nearly the whole of Papua New Guinea shares. Since February 1997 this has been the friendly sister of Nau FM, full of greetings, rugby league, gospel and string bands. Tok Pisin is worth hearing for its own sake: an English speaker catches one word in three and is regularly delighted by the fourth.",
-    tip: "When Queensland plays New South Wales in the State of Origin, in midwinter, nobody in the country is listening to anything else.",
+      "Yumi means “you and me”, and the language is Tok Pisin, which people all over Papua New Guinea share. Since 24 February 1997 this has been the friendly sister of Nau FM, with greetings, sport, gospel and local pop. Tok Pisin is worth hearing for its own sake: it is based on English, and an English speaker catches one word in three and is regularly delighted by the fourth.",
+    tip: "When Queensland plays New South Wales in the State of Origin, rugby league’s great series, Papua New Guinea comes to a halt. Listen then.",
   },
   {
     slug: "nouvelle-caledonie-la-1ere",
@@ -267,8 +267,8 @@ export const oceania: StationNote[] = [
     languages: ["French"],
     formats: ["news", "kaneka", "reggae", "public radio"],
     about:
-      "France’s public radio in Nouméa speaks to islands that are 17,000 kilometers from Paris and still debating how French they want to be. The news follows that debate, the price of nickel and the cyclones. The music is kaneka, a rhythm that young Kanak musicians developed in the 1980s from old dance beats, together with Tahitian songs, reggae and French pop.",
-    tip: "Early morning, Nouméa time, for the news. Kaneka is easy to spot by the stamping beat underneath the reggae.",
+      "France’s public radio in Nouméa goes back to June 1937, when Radio Nouméa became the first station on the islands. It speaks to people on the other side of the world from Paris who are still debating how French they want to be. The news follows that debate, the price of nickel and the cyclones. The music includes kaneka, which young Kanak musicians created in the 1980s out of traditional rhythms and pop, and reggae and French songs as well.",
+    tip: "Kaneka is easy to spot: under the guitars there is a beat that comes from Kanak dance.",
   },
   {
     slug: "polynesie-la-1ere",
@@ -279,8 +279,8 @@ export const oceania: StationNote[] = [
     languages: ["French", "Tahitian"],
     formats: ["news", "tahitian music", "public radio"],
     about:
-      "From Papeete this station reaches 118 islands and atolls scattered over an area as large as Europe, in French and Tahitian. Shipping news, school holidays, outrigger canoe races and the swell on the reef matter here. Ukuleles are never far off, and on Sundays you hear himene, the many-voiced hymns that Polynesian congregations made out of what the missionaries taught them.",
-    tip: "Sunday morning in Tahiti, for the choirs. In July the Heiva festival brings drumming and dance.",
+      "This station began in 1949 as Radio-Tahiti, with three hours a day. From Papeete it now reaches more than a hundred islands and atolls spread over 2,000 kilometers of ocean, in French and Tahitian, and by its own account nine tenths of the music comes from the Pacific. Shipping news, school holidays, canoe races and the swell on the reef matter here. Ukuleles are never far off.",
+    tip: "Listen for himene, the many-voiced hymns that Tahitian congregations made out of what the missionaries taught them.",
   },
   {
     slug: "isla-63",
@@ -288,11 +288,11 @@ export const oceania: StationNote[] = [
     id: "4fe33b81-5dcb-461d-830b-4c5c9f135e4c",
     name: "Isla 63",
     languages: ["Chamorro", "English"],
-    formats: ["chamorro music", "filipino music", "talk"],
+    formats: ["chamorro music", "talk"],
     homepage: "https://www.kuam.com",
     about:
-      "Isla 63 belongs to KUAM, Guam’s best-known broadcaster, and looks after the island’s own culture: songs in Chamorro, requests from grandmothers, village announcements and Filipino hits for the many families with roots there. Chamorro has survived Spain, Japan and the United States, and the station has a part in seeing it through the internet as well.",
-    tip: "Guam’s day begins when America’s is ending. Mornings there bring the cha-cha, which the Marianas have adopted as their own.",
+      "Isla 63 belongs to KUAM, Guam’s first commercial broadcaster, and looks after the island’s own culture with songs in Chamorro and talk. It was on AM until May 2020, when the frequency was given up for economic reasons, and has lived on the internet since then. Chamorro has survived Spain, Japan and the United States, but the number of native speakers is falling, so every song counts.",
+    tip: "Modern music on Guam has Spanish, Filipino, American and Polynesian ancestors. Try to tell them apart.",
   },
   {
     slug: "radio-kiribati",
@@ -304,7 +304,7 @@ export const oceania: StationNote[] = [
     formats: ["news", "choral music", "public radio"],
     homepage: "",
     about:
-      "Kiribati has some 130,000 people on 33 islands spread across an ocean area the size of India, and for most of them this station is the only one there is. It brings shipping times, church notices, messages to relatives, news in Gilbertese and English and the high tide, which on islands two meters above the sea is a news item. Local choirs and string bands provide the music.",
+      "Kiribati consists of 33 islands spread over 3.5 million square kilometers of the Pacific, and this is the only station that broadcasts to the whole country. It began in 1954 as Radio Tarawa. News is in Gilbertese and English, and for people on the outer islands the radio has long been the main way to hear from the capital. On islands two meters above the sea, the high tide is a news item too.",
     tip: "Kiribati is among the first places on earth to see each new day, and that includes New Year’s Day.",
   },
   {
@@ -316,7 +316,7 @@ export const oceania: StationNote[] = [
     languages: ["Tongan", "English"],
     formats: ["news", "religious", "public radio"],
     about:
-      "A3Z, Radio Tonga, the Call of the Friendly Islands, has been broadcasting to the Pacific’s only kingdom since 1961. News is in Tongan and English, funerals and feasts are announced in detail, and programs begin with a prayer. When the great eruption of January 2022 cut the undersea cable, radio was again the only way for many islands to learn what had happened.",
-    tip: "On Sundays the law keeps Tonga quiet, and the station plays hymns sung with a force that no recording studio could contain.",
+      "Radio Tonga, the Call of the Friendly Islands, was founded in July 1961 by Queen Sālote Tupou III, and its call sign is A3Z. It broadcasts news, sport, weather and music in Tongan and English to a kingdom of islands. Each day begins with a recording of the nobleman Veʻehala, a master of the nose flute, which must be the gentlest alarm clock in radio.",
+    tip: "Look for the hymns. The tunes came with the missionaries, the words are Tongan, and the voices are enormous.",
   },
 ];

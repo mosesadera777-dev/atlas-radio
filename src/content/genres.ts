@@ -1,4 +1,4 @@
-/** Hand-written guides for the genre pages, keyed by genre slug. */
+/** The guides for the genre pages, keyed by genre slug. */
 export interface GenreGuide {
   /** Under the heading: what this page is about, in one or two sentences. */
   lead: string;

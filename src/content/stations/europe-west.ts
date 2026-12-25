@@ -10,8 +10,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["news", "talk", "documentaries", "public radio"],
     about:
-      "It began on 19 December 1932 as the Empire Service, with a Christmas message from the king a few days later, and became the best-known radio station on earth. This is the English channel; the service as a whole speaks some forty languages. News on the hour, documentaries, science, football and a habit of asking a second question have kept it trusted in places where little else is.",
-    tip: "Newshour is the program to start with. The six pips before the hour come from the BBC’s own atomic clock.",
+      "It began on 19 December 1932 as the Empire Service, with a Christmas message from the king a few days later, and became one of the best-known radio stations on earth. This is the English channel; the service as a whole speaks more than forty languages. News, documentaries, science, football and a habit of asking a second question have kept it trusted in places where little else is.",
+    tip: "Newshour is the program to start with. The six pips that mark the hour go back to 1924, when Greenwich Observatory supplied them. Since 1990 the BBC has made them itself.",
   },
   {
     slug: "bbc-radio-1",
@@ -23,7 +23,7 @@ export const europeWest: StationNote[] = [
     formats: ["pop", "dance", "hip hop", "public radio"],
     about:
       "In 1967 Britain outlawed the pirate ships that had been playing pop from the North Sea and gave the job to the BBC, which hired many of the pirates’ DJs. Radio 1 opened on 30 September with “Flowers in the Rain” by the Move. It is still the nation’s station for new music, with live sessions, dance nights and a taste for unsigned bands that has made many of them famous.",
-    tip: "Friday and Saturday nights have the DJ sets that British club culture has organized itself around for decades.",
+    tip: "Essential Mix, in the small hours of Saturday, has given one DJ two uninterrupted hours every week since October 1993.",
   },
   {
     slug: "bbc-asian-network",
@@ -33,8 +33,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["bhangra", "bollywood", "hip hop", "talk", "public radio"],
     about:
-      "What started in the 1970s as an evening program for families from India and East Africa on BBC Radio Leicester has grown into a national station for British Asians, most of them born in Britain. Bhangra, Bollywood, Punjabi rap and tracks by British Asian producers fill the day, and the phone-ins take on marriage, faith, racism and cricket without tiptoeing.",
-    tip: "Weekend nights for the mixes. The Sunday devotional programs, taking turns between faiths, show another side.",
+      "What started in 1976 as Six Fifteen, a daily program for South Asian families on BBC Radio Leicester, has grown into a national station for British Asians, heard across the country since October 2002. Bhangra, Bollywood, Punjabi rap and tracks by British Asian producers fill the day, together with news and talk about whatever is being argued over at home.",
+    tip: "Most of it is in English. On Sunday evenings there are shows in South Asian languages.",
   },
   {
     slug: "bbc-radio-nan-gaidheal",
@@ -45,8 +45,8 @@ export const europeWest: StationNote[] = [
     languages: ["Scottish Gaelic"],
     formats: ["news", "talk", "folk", "public radio"],
     about:
-      "Scottish Gaelic has fewer than 70,000 speakers and one radio station of its own. It has been on the air since 1985, with studios in Stornoway and Inverness among others, and it reports on crofting, ferries and the world at large in a language older than English in these parts. Pipes, fiddles, psalm singing and shinty commentary are all part of the week.",
-    tip: "Look for the piping programs, and for Gaelic psalms, sung line by line, which sound like the sea.",
+      "Scottish Gaelic has about 70,000 speakers and one national radio station. It was formed on 1 October 1985 out of two regional services and has its headquarters in Stornoway, on the Isle of Lewis. It reports on crofting, ferries and the world at large in a language older than English in these parts, brings football commentary in Gaelic and gives the bagpipes a program of their own.",
+    tip: "Look for Crùnluath, the piping program. If you come across a Gaelic psalm, stay: it is sung line by line and sounds like the sea.",
   },
   {
     slug: "classic-fm",
@@ -57,7 +57,7 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["classical"],
     about:
-      "When Classic FM went on the air on 7 September 1992, it was Britain’s first national commercial station, and few in the business believed in it. Listeners had already spent weeks enjoying the test signal, a tape of birdsong. The idea was to play the most beautiful movements, tell people in one sentence what they were hearing and never make anyone feel ignorant. Millions stayed.",
+      "When Classic FM went on the air on 7 September 1992, it was Britain’s first national commercial station. Listeners had already spent two months with the test signal, a tape of birdsong. The idea was to play the most beautiful movements, tell people in one sentence what they were hearing and never make anyone feel ignorant. Millions stayed.",
     tip: "The Hall of Fame, three hundred pieces voted for by listeners, takes over the Easter weekend.",
   },
   {
@@ -69,8 +69,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["news"],
     about:
-      "LBC, the London Broadcasting Company, was the first legal commercial station in Britain, on the air from 8 October 1973. This is its rolling news channel: headlines, traffic, weather, markets and sport in short, constantly renewed segments, read by people who have been told to get to the point. The phone-ins for which LBC is famous are on the main station next door.",
-    tip: "Twenty minutes give you everything. It suits the time between the alarm clock and the front door.",
+      "LBC, the London Broadcasting Company, was the first licensed commercial station in Britain, on the air from 8 October 1973. This is its rolling news channel, called LBC News since October 2019: headlines, traffic, weather, markets and sport in short, constantly renewed segments, read by people who have been told to get to the point. The phone-ins for which LBC is famous are on the main station next door.",
+    tip: "A few minutes give you everything. It suits the time between the alarm clock and the front door.",
   },
   {
     slug: "talksport",
@@ -81,8 +81,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["sports", "football", "talk"],
     about:
-      "A talk station that nobody much liked became an all-sports station in January 2000, and has been arguing about football ever since. talkSPORT has live commentary from the Premier League and the Football League, a great deal of boxing and cricket, and retired players who say what they would never have said to a journalist. Callers are welcome and can expect to be contradicted.",
-    tip: "Saturday afternoon, British time, when the scores come in from everywhere at once.",
+      "It began in 1995 as Talk Radio UK, a talk station that wanted to be brasher than the BBC, and was turned into an all-sports station in January 2000. It has been arguing about football ever since. talkSPORT has live commentary from the Premier League and the English Football League, with cricket, rugby and boxing around it, and retired players who say what they would never have said in an interview. Callers are welcome and can expect to be contradicted.",
+    tip: "Listen on a match day, when the scores come in from everywhere at once.",
   },
   {
     slug: "capital-fm",
@@ -93,7 +93,7 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["pop", "hits", "dance"],
     about:
-      "Capital opened in London on 16 October 1973, a week after LBC, as the first commercial music station in the country, and at once became the sound of the city. It is a national network today. The formula is thirty or forty very current songs, a noisy breakfast show, celebrity guests and two arena concerts a year that sell out in minutes.",
+      "Capital opened in London on 16 October 1973, eight days after the news station LBC, and with it was one of the first two commercial stations in Britain. It is a national network today. The formula is very current songs, a noisy breakfast show, celebrity guests and two big concerts a year, the Summertime Ball at Wembley Stadium and the Jingle Bell Ball at the O2 Arena, for which the tickets have been known to sell out within hours.",
     tip: "If you want to know what British teenagers are streaming this week, one hour is enough.",
   },
   {
@@ -105,8 +105,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["classic rock", "rock"],
     about:
-      "Planet Rock plays the classic rock canon, Led Zeppelin, Black Sabbath, Pink Floyd, AC/DC, plus the newer bands that still believe in guitar solos. In 2008 its owner wanted to shut it down. A businessman who loved the station bought it, with several well-known rock musicians as partners, and it survived. Musicians have always done some of the presenting here too.",
-    tip: "Evenings go beyond the hits, into album tracks and live recordings.",
+      "Planet Rock plays the classic rock canon, Led Zeppelin, Black Sabbath, Pink Floyd, AC/DC, plus the newer bands that still believe in guitar solos. In 2008 its owner wanted to shut it down. A consortium led by Malcolm Bluemel, with the support of Tony Iommi, Ian Anderson, Gary Moore and Fish, bought the station and it survived. Rock stars have also presented programs here since 2006.",
+    tip: "Check who is presenting. Over the years several of the names have also been on album covers.",
   },
   {
     slug: "jazz-fm",
@@ -117,8 +117,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["jazz", "soul", "blues"],
     about:
-      "Britain got its first jazz station in March 1990, and it has been through more changes of name, owner and frequency than a session drummer has gigs. The present Jazz FM is a digital station that mixes jazz with soul, blues and funk, plays new British players next to Miles and Ella, and presents an awards night that London’s musicians take seriously.",
-    tip: "Dinner time is what it does best. For the deeper cuts, listen late on Saturday.",
+      "Jazz FM first went on the air in London on 4 March 1990, with a concert by Ella Fitzgerald at the Royal Albert Hall, and it has been through more changes of name, owner and frequency than a session drummer has gigs. The present station dates from October 2008. It mixes jazz with soul, blues and funk, plays new British players next to Miles and Ella and presents awards of its own.",
+    tip: "The Jazz FM Awards have been given out since 2013. The lists of nominees are a good guide to who is worth hearing in Britain.",
   },
   {
     slug: "nts",
@@ -129,7 +129,7 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["electronic", "experimental", "jazz", "hip hop", "world music"],
     about:
-      "NTS started in April 2011 in a small shack on Gillett Square in Hackney, with a few thousand pounds of its founder’s own money, and has turned into a small empire of odd taste, with studios in Manchester and Los Angeles too. Two channels run live around the clock. A program may be devoted to Nigerian gospel, Japanese noise, medieval chant or one producer’s hard drive, and the hosts say so little that you have to look up the track list. This is Channel 1.",
+      "NTS started in April 2011 in a tiny studio on Gillett Square in Hackney, on a budget of 5,000 pounds, and has turned into a small empire of odd taste, with several hundred resident DJs, musicians and record collectors around the world. Two channels run live. A program may be devoted to Nigerian gospel, Japanese noise, medieval chant or one producer’s hard drive, and the hosts say so little that you have to look up the track list. This is Channel 1.",
     tip: "Do not look at the schedule. The pleasure is in landing somewhere and staying.",
   },
   {
@@ -141,8 +141,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["grime", "dubstep", "house", "electronic"],
     about:
-      "For sixteen years Rinse was a pirate, moving its aerial from one East London tower block to the next ahead of the authorities. Grime and dubstep grew up on its airwaves: teenagers such as Dizzee Rascal and Skepta rapped here before any label had heard of them. In 2010 the station was given a license. The DJs still bring music that is not out yet.",
-    tip: "Evenings and nights, London time. Expect shouting, rewinds and the occasional masterpiece.",
+      "Rinse was founded in 1994 in Tower Hamlets, in East London, and spent sixteen years as a pirate. Grime and dubstep grew up on its airwaves: Dizzee Rascal and Wiley got their first exposure here. In 2005 the authorities took down a transmitter and banned one of the DJs from every rooftop in the borough, and in June 2010 the station was given a license. The DJs still bring music that is not out yet.",
+    tip: "Expect shouting, rewinds and, every now and then, a masterpiece.",
   },
   {
     slug: "resonance-fm",
@@ -153,8 +153,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["experimental", "talk", "culture", "community radio"],
     about:
-      "A radio station run by artists, which says it all. Resonance was started in London in 2002 by a collective of improvising musicians and lets people make programs that no other station would consider: sound recordings of a single street, plays, experimental music, a long-running show about cycling, lectures. Nearly everyone is a volunteer. Some of it is baffling, and some of it you will remember for years.",
-    tip: "Choose a time at random. If you do not like what is on, it will be entirely different in an hour.",
+      "A radio station run by artists, which says it all. Resonance was first heard for a few weeks in June 1998, as part of the Meltdown festival, and has been on the air for good since 1 May 2002. It was founded by the London Musicians’ Collective, is kept going by hundreds of volunteers and lets people make programs that no other station would consider: radio art, plays, experimental music, lectures. Some of it is baffling, and some of it you will remember for years.",
+    tip: "The weekday slot called Clear Spot goes to one-off programs by artists. Anyone who dislikes today’s will find it entirely different tomorrow.",
   },
   {
     slug: "boom-radio",
@@ -164,8 +164,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["oldies", "classic hits"],
     about:
-      "Two radio veterans noticed that British stations lost interest in listeners once they had turned sixty and on Valentine’s Day 2021, in the middle of a lockdown, started a station for the baby boomers. The presenters broadcast from their homes, are the same age as the audience and played most of these records when they were new. The 1960s and 1970s dominate, but the selection goes far beyond the usual fifty songs.",
-    tip: "Mornings, when it sounds like a well-informed friend rummaging through the record cupboard.",
+      "Two radio executives noticed that older listeners were being overlooked by British stations and on Valentine’s Day 2021 started one for the baby boomers. The presenters broadcast from their own homes, and many of them made their names on national radio long ago. The music covers the 1950s to the 1980s, and the selection goes far beyond the usual fifty songs.",
+    tip: "It sounds like a well-informed friend rummaging through the record cupboard.",
   },
   {
     slug: "rte-radio-1",
@@ -176,8 +176,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["news", "talk", "culture", "public radio"],
     about:
-      "Irish radio began on 1 January 1926, under the call sign 2RN, and Radio 1 is its direct descendant. The whole country meets here: for the morning news, for the long interviews, for the phone-in at lunchtime about hospitals, potholes and grief, for hurling on Sunday. The bells of the Angelus still sound at noon and at six, and nobody has found a good moment to stop them.",
-    tip: "Sunday afternoon in summer, for hurling commentary. No other sport is described at such a speed.",
+      "Irish radio began on 1 January 1926, under the call sign 2RN, and Radio 1 is its direct descendant. The whole country meets here: for the morning news, for the long interviews, for hurling and football at the weekend, and on weekday afternoons for Liveline, the phone-in for anyone with a grievance or a grief. The bells of the Angelus still sound at noon and at six, and nobody has found a good moment to stop them.",
+    tip: "During the championship, from April to July, Saturday Sport and Sunday Sport have live hurling commentary. No other sport is described at such a speed.",
   },
   {
     slug: "raidio-na-gaeltachta",
@@ -188,8 +188,8 @@ export const europeWest: StationNote[] = [
     languages: ["Irish"],
     formats: ["news", "talk", "folk", "public radio"],
     about:
-      "In 1970 activists in Connemara set up a pirate station to protest that Irish speakers had none, and on Easter Sunday 1972 the state gave them a real one. It broadcasts in Irish only, from studios in Casla, Donegal and Kerry, each with its own dialect. The news is read by neighbors, and the traditional music comes from people’s kitchens as often as from record companies.",
-    tip: "Listen for sean-nós, the old unaccompanied singing. Late at night the station lets younger people play what they like.",
+      "In 1970 activists in Connemara set up a pirate station to protest that Irish speakers had none, and on Easter Sunday 1972 the state gave them a real one. It broadcasts in Irish, from studios in Casla in County Galway, Donegal and Kerry, each with its own dialect. Local news, talk and traditional music fill the day.",
+    tip: "Listen for sean-nós, the old unaccompanied singing. Late in the evening there is a strand of pop music in which even songs in English are allowed.",
   },
   {
     slug: "midwest-radio",
@@ -200,8 +200,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["country", "news", "talk"],
     about:
-      "County Mayo on the air, from the town of Ballyhaunis, and with it the many people from Mayo who live in Boston, Manchester or Sydney. Midwest plays Irish country music, that peculiar and hugely popular cousin of Nashville, reads the local news and the sports results, and, like most Irish local stations, the death notices, for which people turn the volume up. It has been licensed since 1989.",
-    tip: "Sunday morning in Mayo. If you hear an accordion and a steel guitar in the same song, you have the right station.",
+      "County Mayo on the air, from the town of Ballyhaunis. The story began in 1978 with broadcasts from a garden shed, and in the 1980s Midwest was a pirate station in the cloakroom of a nightclub, playing country music and showbands that other stations ignored. It has been licensed since 1989 and is one of the most listened-to local stations in Ireland. Most of the music is Irish.",
+    tip: "If you hear an accordion and a steel guitar in the same song, you have the right station.",
   },
   {
     slug: "manx-radio",
@@ -212,8 +212,8 @@ export const europeWest: StationNote[] = [
     languages: ["English", "Manx"],
     formats: ["news", "talk", "pop", "public radio"],
     about:
-      "The Isle of Man makes its own laws, and in June 1964, when commercial radio was still illegal in Britain, it used one of them to open a station. Manx Radio is the national broadcaster of 85,000 islanders, with local politics, fishing weather, brass bands, some Manx Gaelic and announcements of every coffee morning. For two weeks a year motorcyclists all over the world listen to nothing else.",
-    tip: "The TT races, around the turn of May to June. The commentary, from posts all along the mountain course, is unique.",
+      "The Isle of Man makes its own laws, and in June 1964, almost ten years before commercial radio became legal in the United Kingdom, it opened a station of its own. Manx Radio is the national broadcaster of the island, with local politics, music, talk and several hours a week in Manx, the Celtic language that came close to dying out. For two weeks a year motorcyclists all over the world listen to nothing else.",
+    tip: "The TT races, around the turn of May to June, run on public roads: 37 miles a lap, over a mountain. Manx Radio follows every lap.",
   },
   {
     slug: "radio-gibraltar",
@@ -223,7 +223,7 @@ export const europeWest: StationNote[] = [
     languages: ["English", "Spanish"],
     formats: ["news", "talk", "pop", "public radio"],
     about:
-      "The public station of 34,000 people on a limestone rock at the end of Spain, on the air since 1958. Radio Gibraltar speaks English with bursts of Spanish and, when it gets excited, Llanito, the local mixture of the two. Border queues, ship arrivals, council matters and the football team’s brave defeats provide the news, and friendly pop music does the rest.",
+      "The public station of a limestone rock near the southern tip of the Iberian Peninsula, on the air since 1958. Radio Gibraltar speaks mostly English, with programs in Spanish and in Llanito, the local mixture of the two. The border, the port and the football team’s brave defeats provide the news, and friendly pop music does the rest.",
     tip: "National Day, 10 September, when the whole population dresses in red and white, is the broadcast of the year.",
   },
   {
@@ -236,7 +236,7 @@ export const europeWest: StationNote[] = [
     formats: ["talk", "news", "culture", "public radio"],
     about:
       "The flagship of French public radio, and in recent years the most listened-to station in the country. Its morning show is where ministers, writers and union leaders have to explain themselves, and what they say there leads the news until noon. After that come science for the curious, history told as a story, comedy with teeth and French song. The tone is that of a clever friend who reads two newspapers a day.",
-    tip: "Between seven and nine in the morning, Paris time, for politics. The afternoon storytellers are wonderful for improving your French.",
+    tip: "The morning show, from seven to ten Paris time, is the most listened-to in France. The storytellers are wonderful for improving your French.",
   },
   {
     slug: "franceinfo",
@@ -247,8 +247,8 @@ export const europeWest: StationNote[] = [
     languages: ["French"],
     formats: ["news", "public radio"],
     about:
-      "On 1 June 1987, French public radio did something no European station had done: news around the clock. The bulletin comes every quarter of an hour, with reports, interviews and the short, polished columns on everything from economics to dictionaries that the station is known for. When something big happens, franceinfo drops all of it and stays with the story.",
-    tip: "For learners of French this is the ideal gym: clear diction, short items, and the same news again in fifteen minutes.",
+      "On 1 June 1987, French public radio did something no European station had done: news around the clock. Headlines, reports, interviews and short, polished columns follow one another all day long. When something big happens, franceinfo drops all of it and stays with the story.",
+    tip: "For learners of French this is the ideal gym: clear diction, short items and the same news again before long.",
   },
   {
     slug: "france-culture",
@@ -260,8 +260,8 @@ export const europeWest: StationNote[] = [
     formats: ["culture", "talk", "public radio"],
     homepage: "https://www.radiofrance.fr/franceculture",
     about:
-      "A national radio station for philosophy, literature, science, theater and history, at length and without apologies: there is nothing quite like it elsewhere. A Kant specialist may get four hours in one week. The documentaries are composed almost like music. It costs concentration, and the podcasts are among the most downloaded in France, so evidently a good many people have some to spare.",
-    tip: "Mid-morning on weekdays, Paris time, is for philosophy. Late evening is for documentaries.",
+      "A national radio station for philosophy, literature, science, theater and history, at length and without apologies: there is nothing quite like it elsewhere. Debates, readings, radio plays and experimental productions fill the day, and the documentaries are composed almost like music. It costs concentration, but there are podcasts, so you can go back to the sentence that lost you.",
+    tip: "Choose a documentary on something you know nothing about. That is what the station is for.",
   },
   {
     slug: "fip",
@@ -272,7 +272,7 @@ export const europeWest: StationNote[] = [
     languages: ["French"],
     formats: ["jazz", "world music", "chanson", "electronic", "public radio"],
     about:
-      "FIP began in January 1971 as a cure for Paris traffic jams: music without commercials, interrupted only by a woman’s velvety voice with news of the ring road. The jams stayed, and so did FIP. A handful of music lovers choose every record by hand, and they will go from Chopin to Curtis Mayfield to a Malian guitar without your noticing the seam. The founder of Twitter once called it the best radio station in the world.",
+      "FIP began on 5 January 1971 as a cure for Paris traffic jams: music without commercials, interrupted only by a sweet and slightly ironic voice with news of the roads. The traffic news is gone, the music has stayed, and today the voice recommends concerts and exhibitions. A small team picks every song by hand, never repeats one within 48 hours and will go from a Beethoven sonata to “Roll Over Beethoven” without your noticing the seam.",
     tip: "Any time will do. The transitions are the art, so do not listen to one song only.",
   },
   {
@@ -284,8 +284,8 @@ export const europeWest: StationNote[] = [
     languages: ["French"],
     formats: ["talk", "news", "entertainment"],
     about:
-      "RTL is France’s great popular station, though it began in 1933 as Radio Luxembourg, broadcasting from across the border because France did not allow private radio. News, interviews, call-ins, games and crime stories fill the day. On Les Grosses Têtes, on the air since 1977, comedians and actors compete with bad jokes and surprising knowledge, and a good part of the country laughs in its car.",
-    tip: "Les Grosses Têtes is on in the late afternoon, Paris time. You will need fast French and a thick skin.",
+      "RTL is France’s great popular station. It began in 1933 as Radio Luxembourg and broadcast from outside the country until 1981, because France allowed only public stations. News, interviews, call-ins, games and crime stories fill the day. On Les Grosses Têtes, on the air since 1977, comedians and actors compete with bad jokes and surprising knowledge, and a good part of the country laughs in its car.",
+    tip: "Les Grosses Têtes runs from half past three to six in the afternoon, Paris time. You will need fast French and a thick skin.",
   },
   {
     slug: "nrj-paris",
@@ -296,8 +296,8 @@ export const europeWest: StationNote[] = [
     languages: ["French"],
     formats: ["pop", "hits", "dance"],
     about:
-      "Say the letters in French and you get énergie. NRJ was one of the free stations that sprang up in Paris in 1981, in an attic room with a transmitter to match. When the authorities threatened to silence it in 1984, an enormous crowd of teenagers marched through Paris, and it was allowed to stay. Today it is a hit network known across Europe, and this is its Paris signal.",
-    tip: "Mornings are loud and funny. At night the party mixes take over.",
+      "Say the letters in French and you get énergie. NRJ was one of the free stations that sprang up in Paris in 1981, in a tiny room high up in the 20th arrondissement. When it was suspended in December 1984, it called its young listeners into the streets, the singer Dalida took its side and the sanction was dropped. Today it is a hit network known across Europe, and this is its Paris signal.",
+    tip: "The letters first stood for Nouvelle radio des jeunes, the new radio of the young. The playlist still keeps that promise.",
   },
   {
     slug: "radio-nova",
@@ -308,8 +308,8 @@ export const europeWest: StationNote[] = [
     languages: ["French"],
     formats: ["afrobeat", "soul", "hip hop", "electronic", "world music"],
     about:
-      "Jean-François Bizot, a magazine publisher with a huge appetite for music, started Nova in 1981 and coined the phrase sono mondiale, the world’s sound system, for what it plays: Afrobeat, soul, hip hop, cumbia, electronic music and French oddities. It was playing rap and raï years before anyone else in Paris. The city still discovers its next favorite record here.",
-    tip: "Weekend evenings for the mixes. A shuffle through Nova’s archive is a history of cool, with some of the bad ideas left in.",
+      "The magazine publisher Jean-François Bizot created Nova on 25 May 1981 out of several small free stations. From 1985 it played what it called sono mondiale and what the rest of the world now calls world music, and a few years later reggae, funk and rap. Today Afrobeat, soul, hip hop, cumbia, electronic music and French oddities follow one another as if they had always belonged together.",
+    tip: "The jumps between the songs are the point. Give it half an hour before you decide what kind of station this is.",
   },
   {
     slug: "radio-classique",
@@ -321,8 +321,8 @@ export const europeWest: StationNote[] = [
     formats: ["classical", "business", "news"],
     homepage: "https://www.radioclassique.fr",
     about:
-      "Classical music and business news might seem an odd couple, but Radio Classique has made a success of the marriage. The mornings combine the markets and interviews on politics and the economy with Mozart, and for the rest of the day famous actors, conductors and other music lovers introduce the works they like. It is private, friendlier than its public rival, and careful to play tunes you half know.",
-    tip: "Mornings if you want the news with it, evenings for operas and concerts.",
+      "Classical music and business news might seem an odd couple, but Radio Classique, founded in 1983, has made a success of the marriage. Between the works come segments on politics and the economy, and the music is friendlier than on its public rival, with many a tune you half know. The station is private and belongs to the media division of the luxury group LVMH, which may explain the good manners.",
+    tip: "If the markets bore you, wait a few minutes. The next piece of music is never far away.",
   },
   {
     slug: "radio-meuh",
@@ -333,8 +333,8 @@ export const europeWest: StationNote[] = [
     languages: ["French"],
     formats: ["funk", "soul", "afrobeat", "house", "electronic"],
     about:
-      "Meuh is what French cows say. The station was started in 2007 by a handful of friends in La Clusaz, a ski village in the Alps, and still runs as a nonprofit without commercials. The record collection is anything but rustic: funk, soul, Afrobeat, dub, house and electronic music, chosen with great care and almost never explained. In April there is a festival up there in the snow.",
-    tip: "Good for skiing, cooking and long drives. The changes of tempo follow the time of day in the Alps.",
+      "Meuh is what French cows say. The station was founded in 2007 in La Clusaz, a ski village in the Alps, and is run by a nonprofit association. The record collection is anything but rustic: funk, soul, Afrobeat, dub, house and electronic music, chosen with great care and rarely explained. In April there is a festival up there in the snow, the Radio Meuh Circus.",
+    tip: "It lives on the internet. Only in August does it borrow an FM frequency, in Le Grand-Bornand, one mountain further on.",
   },
   {
     slug: "riviera-radio",
@@ -344,8 +344,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["pop", "classic hits", "news"],
     about:
-      "English-language radio from Monaco, for the yacht crews, pensioners, bankers and gardeners along the coast from Saint-Tropez to Italy. Since 1987 it has given them easy pop and classic hits, BBC news, weather for sailors and advice on French paperwork. In 2025 it was bought by Global, the British group behind Capital and Heart.",
-    tip: "During the Grand Prix in late spring the station is as close to the track as most people will ever get.",
+      "English-language radio from Monaco, for the yacht crews, pensioners, bankers and gardeners along the coast. It gives them easy pop, classic hits and local news from the south of France. In July 2025 it was bought by Global, the British group behind Capital and Heart, and since then the world news and some of the presenters have come from London.",
+    tip: "Listen for the local news. It is the part of the program that you will not get in London.",
   },
   {
     slug: "rtbf-classic-21",
@@ -356,8 +356,8 @@ export const europeWest: StationNote[] = [
     languages: ["French"],
     formats: ["classic rock", "rock", "public radio"],
     about:
-      "French-speaking Belgium has a public rock station, and it is one of the country’s most popular. Classic 21 was created in 2004, plays rock from the 1950s to now and surrounds it with stories. Its presenters are walking encyclopedias, and the station’s documentaries on bands and albums are what visitors from France envy most. Motorcyclists and blues fans have hours of their own.",
-    tip: "The evening programs go deepest. On holidays listeners’ charts run through whole days, one classic at a time.",
+      "French-speaking Belgium has a public rock station, and it is among the most popular in the region. Classic 21 was created in 2004, is based in Mons and plays rock mainly from the 1960s to the 1990s, with B-sides and songs that other stations have forgotten. The man who ran it for its first eighteen years had been the drummer of the band Machiavel, and it shows in the stories told between the records.",
+    tip: "The blues show Dr. Boogie is older than the station itself. It has been on since 1994, and every edition starts with Canned Heat.",
   },
   {
     slug: "studio-brussel",
@@ -368,8 +368,8 @@ export const europeWest: StationNote[] = [
     languages: ["Dutch"],
     formats: ["alternative rock", "indie", "electronic", "public radio"],
     about:
-      "StuBru, as everyone in Flanders calls it, began in 1983 with a few hours a day and has been the station for alternative music ever since: guitars, techno, hip hop, and Belgian bands long before the rest of Europe notices them. The presenters are quick and cheeky, the tone is public radio with its shirt untucked. Every December it raises money for good causes in a week of requests.",
-    tip: "Listen in summer, when the festivals are on. Flanders has more of them per square mile than seems reasonable.",
+      "StuBru, as everyone in Flanders calls it, began on 1 April 1983 as a regional station for Brussels that was on the air only during rush hour. It has become the public station for alternative music: mostly rock, with metal, hip hop, house and techno around it, and Belgian bands long before the rest of Europe notices them. The tone is public radio with its shirt untucked.",
+    tip: "In the days before Christmas comes De Warmste Week, when listeners’ requests raise money for good causes.",
   },
   {
     slug: "vrt-klara",
@@ -380,7 +380,7 @@ export const europeWest: StationNote[] = [
     languages: ["Dutch"],
     formats: ["classical", "jazz", "culture", "public radio"],
     about:
-      "The name stands for classical radio, near enough, and Klara has been the cultural station of Flemish public radio since 2000. Early music is a specialty, no wonder in the country of Philippe Herreweghe and the Kuijken brothers. The Queen Elisabeth Competition, one of the toughest contests for young musicians, is broadcast live, and jazz, theater and essays have their hours.",
+      "The name is short for Klassieke Radio, and Klara has been the classical station of Flemish public radio since December 2000, when it took over from Radio 3. Classical music comes first, with jazz and world music around it. The Queen Elisabeth Competition, one of the toughest contests for young musicians, has been covered on Belgian radio since its first edition, and Klara broadcasts it live.",
     tip: "May is the month of the Queen Elisabeth Competition. The final evenings are as tense as any cup final.",
   },
   {
@@ -391,8 +391,8 @@ export const europeWest: StationNote[] = [
     languages: ["Luxembourgish"],
     formats: ["news", "culture", "classical", "public radio"],
     about:
-      "Luxembourg gave the world a giant of commercial radio and itself, only in 1993, a small public station. It is the only one the country has. Radio 100,7 speaks Luxembourgish, which few radio stations do, and spends its modest budget on careful news, classical music, history and long talks. In a land where nearly half the residents hold a foreign passport it is also a course in the language.",
-    tip: "The midday news is the reference. In the evening come concerts from the Philharmonie in Luxembourg City.",
+      "Luxembourg gave the world a giant of commercial radio and itself, only in September 1993, a public station. Radio 100,7 speaks Luxembourgish, which few radio stations do, and concentrates on culture and information, with music that leans toward the classical. In a land where almost half the residents hold a foreign passport it is also a course in the language.",
+    tip: "Luxembourgish is a Germanic language. If you know German, you will understand half of it and wonder about the rest.",
   },
   {
     slug: "npo-3fm",
@@ -403,8 +403,8 @@ export const europeWest: StationNote[] = [
     languages: ["Dutch"],
     formats: ["pop", "alternative rock", "rock", "public radio"],
     about:
-      "Dutch public radio’s pop channel opened in 1965 as Hilversum 3, to win back the young from the pirate ships off the coast. 3FM is still the place for new music, live sessions and Dutch bands. Its great invention is Serious Request: in the week before Christmas DJs move into a glass house on a town square and play records around the clock for donations. Half of Europe has copied it.",
-    tip: "The days before Christmas for Serious Request. The rest of the year, weekday evenings for new bands.",
+      "Dutch public radio’s pop channel opened in October 1965 as Hilversum 3, to win back the young from the pirate ships off the coast. 3FM is still the place for new music and Dutch bands. Its great invention, in 2004, is Serious Request: in the week before Christmas DJs move into a glass house on a town square and play records day and night for donations. Stations in several other countries have copied it.",
+    tip: "The days before Christmas belong to Serious Request. No other week of Dutch radio is so sleepless.",
   },
   {
     slug: "radio-538",
@@ -415,8 +415,8 @@ export const europeWest: StationNote[] = [
     languages: ["Dutch"],
     formats: ["dance", "pop", "hits"],
     about:
-      "The number is a wavelength: 538 meters was where Radio Veronica, the pirate ship, could be found on the dial. The station named after it started in 1992 and became the leading hit station in the Netherlands, with dance music as its second nature. Many of the DJs who now headline festivals from Miami to Bali did their first radio mixes in this company.",
-    tip: "King’s Day, 27 April, has the biggest party. On Friday and Saturday nights the dance shows run until morning.",
+      "The number is a wavelength: 538 meters was where Radio Veronica, the pirate ship, could be found on the dial in the 1970s. The station named after it started in December 1992 and is one of the most listened-to in the Netherlands, with pop and hits, and with dance music as its second nature.",
+    tip: "King’s Day, 27 April, has the biggest party of the year. Since 2014 it has been held in Breda.",
   },
   {
     slug: "radio-veronica",
@@ -426,8 +426,8 @@ export const europeWest: StationNote[] = [
     languages: ["Dutch"],
     formats: ["classic rock", "rock", "classic hits"],
     about:
-      "From 1960 to 1974 a ship off the Dutch coast played the pop music that the official stations would not, and the whole country listened to it. When a law ended the adventure, 150,000 people had already demonstrated in The Hague to save it. Several stations have carried the name since. The present one plays rock and pop classics, and lets listeners vote for long, much-discussed lists of the best songs ever.",
-    tip: "The lists run in autumn and at the end of the year. Arguing with them is the point.",
+      "From 1960 to 1974 a ship off the Dutch coast played the pop music that the official stations would not. In April 1973 a great crowd marched through The Hague to save it, but a law ended the adventure on 31 August 1974. Several stations have carried the name since. The present one, created in 2003, plays pop and rock from the 1970s on and lets listeners vote for long, much-discussed lists of the best songs ever.",
+    tip: "The Top V-1000, the listeners’ list, runs from Christmas Eve to New Year’s Eve. Arguing with it is the point.",
   },
   {
     slug: "kink",
@@ -437,8 +437,8 @@ export const europeWest: StationNote[] = [
     languages: ["Dutch"],
     formats: ["alternative rock", "indie", "punk", "electronic"],
     about:
-      "KINK was the Dutch station for alternative music from 1995 until its owner switched it off in 2011. The fans did not get over it, and in 2019 it came back, with several of the old voices and the same stubborn taste: guitar bands, post-punk, electronic music, new releases and no hits that you can hear anywhere else. The presenters tend to be older than their T-shirts suggest.",
-    tip: "Late evening shows are for new and difficult music. Weekends bring back whole years, one record at a time.",
+      "KINK was the Dutch station for alternative music from 1 October 1995 until its owner switched it off on 1 October 2011, its sixteenth birthday. The fans did not get over it, and on 1 February 2019 it came back, online and on digital radio, with the same stubborn taste: guitar bands, post-punk, electronic music and new releases that you will hardly hear anywhere else.",
+    tip: "If you miss the hits, you are in the wrong place. If you do not, stay.",
   },
   {
     slug: "jungletrain",
@@ -448,8 +448,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["drum and bass", "jungle", "electronic"],
     about:
-      "Drum and bass and jungle, all day and all night, without commercials, since 2001. What began as one enthusiast’s hobby on a single server grew into a worldwide club, with DJs who play live from their bedrooms in the Netherlands, Britain, North America and further away, while listeners comment on every mix in the chat. It is one of the oldest internet stations of its kind.",
-    tip: "Live sets run mostly in the European evening. If a rewind makes you smile, you are in the right place.",
+      "Drum and bass and jungle, all day and all night, without commercials, since 2001. What began as one enthusiast’s hobby grew into a station with shows by DJs and producers, and listeners can comment on them on the website. For an internet station that is a remarkable age: it is older than most of the platforms on which this music is shared today.",
+    tip: "If a rewind makes you smile, you are in the right place.",
   },
   {
     slug: "deutschlandfunk",
@@ -460,8 +460,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["news", "talk", "culture", "public radio"],
     about:
-      "Germany’s national news station went on the air in Cologne on New Year’s Day 1962, meant above all for listeners behind the Iron Curtain. It takes no advertising and little interest in fashion. Bulletins every half hour in the morning, long interviews, science, books and foreign reports have made it the station that German politicians hear while shaving. Just before midnight it plays the national anthem and the European one.",
-    tip: "The early program, from five to nine, is a complete newspaper. The background report comes at twenty to seven in the evening.",
+      "Germany’s national news station went on the air in Cologne on New Year’s Day 1962, meant above all for listeners behind the Iron Curtain. News, long interviews, science, books and foreign reports have made it the station that German politicians hear while shaving. Just before midnight it plays the national anthem and the European one.",
+    tip: "The early program, Informationen am Morgen, runs from five to nine and is a complete newspaper.",
   },
   {
     slug: "deutschlandfunk-kultur",
@@ -472,8 +472,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["culture", "talk", "radio drama", "public radio"],
     about:
-      "In 1994, as the country grew back together, a station of the American sector in West Berlin was merged with one from the East German radio, and this was the result. Deutschlandfunk Kultur reports on theater, film, books and ideas, broadcasts concerts, and is one of the great producers of radio drama, a form the Germans have always taken seriously. Its music goes from chamber works to electronica.",
-    tip: "Radio plays run in the evening, several times a week. With headphones they are better than most television.",
+      "In 1994, as the country grew back together, RIAS, the station of the American sector in West Berlin, was merged with DS Kultur from the East, and this was the result. Deutschlandfunk Kultur reports on the arts, books, science and ideas and is known for its radio plays and documentaries, forms the Germans have always taken seriously. Its music goes from chamber works to electronica.",
+    tip: "Every Sunday just before noon you hear the Freedom Bell, which America gave to the city of Berlin in 1950.",
   },
   {
     slug: "swr3",
@@ -484,8 +484,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["pop", "hits", "comedy", "public radio"],
     about:
-      "One of the most popular stations in Germany, made in Baden-Baden for the southwest and heard far outside it. SWR3 came out of a merger in 1998 and kept the best of its parents: pop that adults and teenagers can agree on, comedy that is actually funny, and traffic reports that drivers swear by. Its New Pop Festival in September has introduced many a future star in a very small hall.",
-    tip: "The morning show, naturally. Late in the evening the station slows down and the album tracks come out.",
+      "One of the most listened-to stations in Germany, made in Baden-Baden for the southwest. SWR3 came out of the merger of two public broadcasters in 1998 and plays pop that adults and teenagers can agree on, with comedy, news and traffic reports in between. Its New Pop Festival, which goes back to 1994, invites newcomers to Baden-Baden, and some of them have returned as stars.",
+    tip: "The New Pop Festival is in September. Some of the names on the bill will mean more to you a year later.",
   },
   {
     slug: "1live",
@@ -496,8 +496,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["pop", "hip hop", "electronic", "public radio"],
     about:
-      "The young station of WDR in Cologne, for a region with more students than any other in Germany. 1LIVE has talked fast since April 1995: pop, hip hop, electronic music, comedy serials and a phone-in show at night whose callers’ confessions became legendary. The 1LIVE Krone, awarded in December, is one of the prizes German musicians really want.",
-    tip: "Evenings and Saturday nights for club music from Cologne, Dortmund and Berlin.",
+      "The young station of WDR in Cologne has talked fast since April 1995: pop, hip hop, electronic music and comedy. From the first weeks until 2016 its nightly phone-in, which was also shown on television, was famous for what callers confessed at one in the morning. The 1LIVE Krone, awarded in December, is one of the prizes German musicians really want.",
+    tip: "At night there are sometimes thrillers, audiobooks and documentaries instead of music.",
   },
   {
     slug: "bayern-2",
@@ -508,8 +508,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["talk", "culture", "news", "public radio"],
     about:
-      "Bavaria’s public station for people who like to know things. Bayern 2 explains history and science in half-hour portions that teachers use in class, cooks, reads aloud and discusses faith and agriculture. And it has kept Zündfunk, the youth program that has been playing the wrong music for Bavaria since 1974 and is still one of the best pop programs in the country.",
-    tip: "Weekday evenings for Zündfunk. For radio plays and features, keep Sunday afternoon free.",
+      "Bavaria’s public station for people who like to know things: culture, science, politics, everyday questions and a broad choice of music. And it has kept Zündfunk, a youth magazine founded in 1974 that grew into a program about pop, politics and life online, and that has outlived most of the fashions it reported on.",
+    tip: "Look for Zündfunk in the evening. It plays the songs that the rest of Bavaria will know in two years.",
   },
   {
     slug: "br-klassik",
@@ -520,8 +520,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["classical", "jazz", "public radio"],
     about:
-      "Germany’s first full-time classical station opened in Munich in 1980 and has a treasure next door: the Bavarian Radio Symphony Orchestra, regularly counted among the best in the world. Its concerts are broadcast live or soon after, along with opera from the state theaters, early music and jazz. The presenters know their scores and make it sound like small talk.",
-    tip: "Friday evenings in the season for concerts. In summer the festivals of Bayreuth and Salzburg come on.",
+      "Bavaria’s classical station opened in Munich on 4 October 1980 as Bayern 4 Klassik, one of the early channels in Germany to play nothing but classical music. It has a treasure in its own house: the Bavarian Radio Symphony Orchestra, which won a Grammy in 2006 for a Shostakovich recording. Concerts, opera, early music and jazz fill the program, and the presenters make it sound like small talk.",
+    tip: "In late July the opening night of the Bayreuth Festival is broadcast live.",
   },
   {
     slug: "radioeins",
@@ -532,8 +532,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["indie", "soul", "electronic", "talk", "public radio"],
     about:
-      "“For adults only” has been the slogan since 1997, which refers not to the morals but to the music and the wit. radioeins is made in Potsdam for Berlin and Brandenburg: indie, soul, electronic music and forgotten singles, interviews with authors and politicians who are not allowed to recite their notes, and film critics with a mean streak. Berlin’s cultural crowd gets up to it.",
-    tip: "Weekday mornings for the interviews. Sunday is for lists of the hundred best of something, compiled with great seriousness.",
+      "“For adults only” has been the slogan since August 1997, which refers not to the morals but to the music and the wit. radioeins is made in Potsdam-Babelsberg for Berlin and Brandenburg: indie, soul, electronic music and forgotten singles, with interviews and reviews in between.",
+    tip: "On seven Sundays in the summer holidays a large jury elects the hundred best songs on a theme, from food to outer space, and the station plays them all.",
   },
   {
     slug: "antenne-bayern",
@@ -544,8 +544,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["pop", "hits", "news"],
     about:
-      "The most successful private station in Germany went on the air in September 1988, when many Bavarians still thought of commercial radio as an American disease. Hits from four decades, weather for hikers and skiers, traffic from the Brenner Pass to Hof and presenters who sound as if they had slept well: that was all it took. Its web channels, from oldies to Christmas songs, have become popular in their own right.",
-    tip: "Friday afternoon, when Munich leaves for the mountains and the traffic news becomes an adventure story.",
+      "One of the most successful private stations in Germany went on the air on 5 September 1988 and broadcasts from Ismaning, just outside Munich. Hits of several decades, news, weather and traffic for a state that goes hiking or skiing at the weekend: that was all it took.",
+    tip: "On a holiday weekend, when Munich leaves for the mountains, the traffic news becomes an adventure story.",
   },
   {
     slug: "bytefm",
@@ -556,8 +556,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["indie", "electronic", "afrobeat", "hip hop"],
     about:
-      "In 2008 a group of music journalists in Hamburg had had enough of radio by computer and set up their own station. ByteFM has no commercials and no rotation. More than a hundred presenters choose every record themselves, from Krautrock to Afrobeat to the week’s new releases, and members pay for it all. If you ever wondered what became of the radio shows on which you first heard your favorite band, here they are.",
-    tip: "Evenings are for the specialist shows. Read the track list as you go: you will want to write something down.",
+      "On 11 January 2008 a music journalist in Hamburg, who had had enough of radio by computer, put his own station on the internet. ByteFM has no commercials and no rotation. About a hundred presenters choose every record themselves, from Krautrock to Afrobeat to the week’s new releases, and the members of an association pay for it. If you ever wondered what became of the radio shows on which you first heard your favorite band, here they are.",
+    tip: "Read the track list as you go: you will want to write something down.",
   },
   {
     slug: "technobase-fm",
@@ -568,8 +568,8 @@ export const europeWest: StationNote[] = [
     formats: ["techno", "dance", "hardstyle", "electronic"],
     homepage: "https://www.technobase.fm",
     about:
-      "Hands up, dance, hardstyle and techno, day and night, from a network of internet stations that enthusiasts in Germany started in the 2000s and that grew one of the largest online dance communities in Europe. Amateur DJs stream live shows from home, listeners send greetings by the dozen, and the bass drum hardly ever stops. The mood is that of a village fair with a very good sound system.",
-    tip: "Live shows are thickest on Friday and Saturday evenings, German time.",
+      "Hands up, dance, hardstyle and techno, day and night, from We aRe oNe, a German network of internet stations. TechnoBase is its best-known name; HardBase, TranceBase, HouseTime, ClubTime, CoreTime and TeaTime look after the neighboring styles. DJs stream live shows, listeners send greetings by the dozen, and the bass drum hardly ever stops. The mood is that of a village fair with a very good sound system.",
+    tip: "If the beat is too fast or too slow for you, one of the sister stations will have the right one.",
   },
   {
     slug: "hitradio-oe3",
@@ -580,8 +580,8 @@ export const europeWest: StationNote[] = [
     languages: ["German"],
     formats: ["pop", "hits", "news", "public radio"],
     about:
-      "On 1 October 1967, Austrian public radio opened a pop station after more than 800,000 people had signed a petition for better broadcasting. Ö3 has been the most popular station in the country ever since, with international hits, a wake-up show that half of Austria knows by heart and traffic news from professional drivers’ own reports. Austropop, the songs in dialect, also began here.",
-    tip: "In the last days of Advent the presenters move into a glass studio and collect money for families in need, day and night.",
+      "Ö3 went on the air on 1 October 1967, in a reform that voters had demanded in a petition three years earlier because the political parties had too much influence on broadcasting. It has by far the largest audience of any station in Austria, with international hits, news, traffic reports and a wake-up show, the Ö3-Wecker, that the whole country knows. Austropop, pop songs in German, owes the station a great deal.",
+    tip: "In the days before Christmas the presenters move into a glass studio and play songs for donations to families in need, day and night.",
   },
   {
     slug: "fm4",
@@ -592,8 +592,8 @@ export const europeWest: StationNote[] = [
     languages: ["English", "German"],
     formats: ["alternative rock", "indie", "electronic", "public radio"],
     about:
-      "There is no other public station quite like it: FM4 has been speaking English and German side by side since January 1995, with native speakers of both, and plays indie, electronic music and hip hop for a young and scattered audience from Vienna to Bavaria. The news is in English for most of the day. Irony is a house language as well.",
-    tip: "Mornings for the bilingual wake-up show, nights for music. On Friday and Saturday the DJs come in with their own records.",
+      "There is no other public station quite like it: FM4 has been speaking English and German side by side since January 1995. It grew up on the frequencies of Blue Danube Radio, a station for the United Nations people in Vienna, and plays alternative rock, electronic music and hip hop for a young audience from Vienna to Bavaria. Irony is a house language as well.",
+    tip: "Mornings are mostly in English, afternoons in German. The music does not care which.",
   },
   {
     slug: "superfly",
@@ -605,8 +605,8 @@ export const europeWest: StationNote[] = [
     formats: ["soul", "funk", "disco", "jazz", "hip hop"],
     homepage: "https://superfly.fm",
     about:
-      "Vienna is known for waltzes, but on 98.3 it has soul. Superfly opened on 29 February 2008, a birthday it can celebrate properly only every four years, and takes its name from Curtis Mayfield’s song. Funk, soul, disco, jazz and hip hop are chosen by collectors who seem to own the original pressings. Coffeehouses play it, which in Vienna is a form of knighthood.",
-    tip: "Weekend evenings for DJ sets. The station shows how good old soul sounds next to new.",
+      "Vienna is known for waltzes, but on 98.3 it has soul. Superfly opened on 29 February 2008, a birthday it can celebrate properly only every four years, and takes its name from Curtis Mayfield’s song. Funk, soul, disco, jazz and hip hop are chosen by the DJs themselves, who seem to own the original pressings.",
+    tip: "Old soul and new productions follow each other here. Try to guess which is which.",
   },
   {
     slug: "u1-tirol",
@@ -614,10 +614,10 @@ export const europeWest: StationNote[] = [
     id: "c64828ba-99b9-407b-bb7f-3f1c184447d2",
     name: "U1 Tirol",
     languages: ["German"],
-    formats: ["folk", "schlager", "brass bands"],
+    formats: ["folk", "schlager", "oldies"],
     about:
-      "Brass bands, zithers, yodeling and folk pop from the Tyrol, around the clock. U1 is a private station that plays what the mountain valleys like and has never cared what Vienna thinks of it. The news covers avalanches, hay weather and village festivals, greetings go out to ninety-year-olds, and thousands of people who once spent a holiday in the Tyrol listen from Hamburg or Rotterdam to get it back.",
-    tip: "Sunday morning, when the brass bands have the floor. Slippers are appropriate, and so is a second breakfast.",
+      "Folk music, schlager, oldies and evergreens from the Tyrol, around the clock. U1 is a private station from the town of Schwaz, on the air since June 1998, and it gives plenty of room to local artists. It plays what the mountain valleys like and has never cared what Vienna thinks of it. If you once spent a holiday in the Tyrol, this is a way to get it back.",
+    tip: "Slippers are appropriate, and so is a second breakfast.",
   },
   {
     slug: "radio-swiss-jazz",
@@ -628,8 +628,8 @@ export const europeWest: StationNote[] = [
     formats: ["jazz", "soul", "blues", "public radio"],
     homepage: "https://www.radioswissjazz.ch/en",
     about:
-      "No presenters, no commercials, no news: only jazz, with soul and blues at the edges, day and night. Swiss public radio runs the channel with a small team that picks each track, and Swiss musicians get a generous share of the time, so you will meet names here that you have never seen on a festival poster. The titles are always shown, which makes it a fine way to discover them.",
-    tip: "Put it on low while you work and turn it up in the evening. The selection becomes calmer as the night goes on.",
+      "No presenters, no commercials, no news: only jazz, with soul and blues at the edges, day and night. Swiss public radio runs the channel, and about half of the music is Swiss, so you will meet names here that you have never seen on a festival poster. In July 2027 it is due to pass to the private company Digris, and the Swiss share is meant to stay.",
+    tip: "The titles are shown as they play. Write down the Swiss names, because you will not hear them often elsewhere.",
   },
   {
     slug: "srf-3",
@@ -640,8 +640,8 @@ export const europeWest: StationNote[] = [
     languages: ["Swiss German"],
     formats: ["pop", "rock", "comedy", "public radio"],
     about:
-      "German-speaking Switzerland’s public pop station, on the air since 1983 (as DRS 3), when the state reluctantly admitted that young people might want one. The presenters talk in Swiss German dialect, which even listeners from Hamburg follow with difficulty, and play international pop, rock and an unusual number of Swiss artists. Comedy, live sessions and politics made simple complete it.",
-    tip: "Evenings have programs for each genre, from metal to reggae. The dialect is a bonus.",
+      "German-speaking Switzerland’s public pop station went on the air one minute after midnight on 1 November 1983, as DRS 3, in answer to the private stations that were being licensed. The presenters talk in Swiss German dialect, which even listeners from Hamburg follow with difficulty, and play international pop and rock with a good number of Swiss artists.",
+    tip: "The news is read in standard German. Use it to catch your breath, then go back to the dialect.",
   },
   {
     slug: "radio-rtr",
@@ -652,8 +652,8 @@ export const europeWest: StationNote[] = [
     languages: ["Romansh"],
     formats: ["news", "pop", "folk", "public radio"],
     about:
-      "Romansh, the fourth national language of Switzerland, is spoken by some 60,000 people in the valleys of Graubünden, in five written varieties, and all of them have to share this station. RTR broadcasts from Chur with news, village reports, choirs and pop, including a surprising number of bands who sing in Romansh. It sounds like Italian with snow on it.",
-    tip: "Mornings, when the program is entirely in Romansh. Listen for the choirs, a passion in every village there.",
+      "Romansh, the fourth national language of Switzerland, is the main language of some 40,000 people, most of them in the valleys of Graubünden. It has five regional written varieties, and all of them have to share this station. RTR broadcasts from Chur with news, village reports, choirs and pop. The first program in Romansh went out in the 1920s, and regular ones have existed since 1943. It sounds like Italian with snow on it.",
+    tip: "Compare the speakers. Someone from the Engadine and someone from the upper Rhine valley do not write the same language, and you can hear it.",
   },
   {
     slug: "radio-24-zurich",
@@ -664,8 +664,8 @@ export const europeWest: StationNote[] = [
     languages: ["Swiss German"],
     formats: ["pop", "hits", "news"],
     about:
-      "In November 1979 a journalist named Roger Schawinski put the strongest private FM transmitter in Europe on an Italian mountain and aimed it at Zurich, 130 kilometers away. Swiss law did not allow private radio, and Italian law was vague. Police closed it several times, thousands of fans took to the streets, and in the end the law was changed. Radio 24 has been a legal and much-loved city station since 1983.",
-    tip: "The morning show in Zurich German is the best place to start. The founding story is worth a film, and got one.",
+      "On 28 November 1979 the journalist Roger Schawinski began broadcasting to Zurich from an Italian mountain, the Pizzo Groppera, more than 120 kilometers away. Swiss law did not allow private radio, and Italian law was vague. The Italian police shut the transmitter down more than once, fans took to the streets of Zurich, and in the end Swiss law was changed. Radio 24 has been a legal city station since 1983.",
+    tip: "Listen for the Zurich German. The story of the founding is worth looking up as well.",
   },
   {
     slug: "cadena-ser",
@@ -676,8 +676,8 @@ export const europeWest: StationNote[] = [
     languages: ["Spanish"],
     formats: ["news", "talk", "sports"],
     about:
-      "Spain’s most listened-to network descends from Radio Barcelona, which received the country’s first license in 1924. SER talks: about politics in the morning, about everything else at noon, and about football until well past midnight, when grown men phone in to discuss a penalty. Carrusel Deportivo, the Sunday program that jumps from stadium to stadium, has been running since the 1950s. This is the Madrid signal.",
-    tip: "Sunday from midday for Carrusel. The late-night sports show starts when other countries are asleep.",
+      "Spain’s most listened-to network descends from Radio Barcelona, which received the country’s first license and went on the air on 14 November 1924. SER talks: about politics in the morning, about everything else at noon and about football until well past midnight. Carrusel Deportivo, which jumps from stadium to stadium, has been running since 1952. This is the Madrid signal.",
+    tip: "Carrusel fills the weekend afternoons. El Larguero, the late-night sports program, has been keeping people awake since 1989.",
   },
   {
     slug: "los40",
@@ -689,7 +689,7 @@ export const europeWest: StationNote[] = [
     formats: ["pop", "hits"],
     about:
       "Forty songs, counted down: the idea started as a program in 1966 and by 1979 had become a station of its own. There can be hardly anyone in Spain who did not fall in love to a LOS40 number one. The network now covers much of Latin America as well, which explains why reggaeton from Medellín and pop from Málaga arrive on the playlist in the same week.",
-    tip: "Saturday is chart day, as it always was. The presenters shout less than they used to.",
+    tip: "The chart came first and the station second. The first number one, on 18 July 1966, was “Monday, Monday” by the Mamas & the Papas.",
   },
   {
     slug: "rne-radio-3",
@@ -700,8 +700,8 @@ export const europeWest: StationNote[] = [
     languages: ["Spanish"],
     formats: ["indie", "alternative rock", "world music", "electronic", "public radio"],
     about:
-      "RNE’s Radio 3 is the Spanish public station for people who collect records. Since 1979 it has given hours to flamenco, jazz, indie, metal, hip hop, electronic music, African guitars and whatever else its presenters are passionate about, and some of them have been passionate for forty years. Spain’s alternative scene would look quite different without it.",
-    tip: "Evenings and weekends for the specialists. If you try only one program, make it one about flamenco.",
+      "Radio 3 is the Spanish public station for people who collect records. It grew out of a block of night programs begun in July 1979, got its name in 1981 and became the voice of the Movida, the cultural explosion after the dictatorship. Its specialists give hours to flamenco, jazz, indie, metal, hip hop, electronic music and African guitars, and some of them have been at it for decades.",
+    tip: "If you try only one program, make it Duendeando, which is all about flamenco and runs at the weekend.",
   },
   {
     slug: "catalunya-informacio",
@@ -712,7 +712,7 @@ export const europeWest: StationNote[] = [
     languages: ["Catalan"],
     formats: ["news", "public radio"],
     about:
-      "All news, all in Catalan, all day, in a cycle that starts again every half hour. The public broadcaster of Catalonia opened the channel on 11 September 1992, the national day, a few weeks after the Olympic Games in Barcelona. Traffic, weather and sport come at fixed minutes, so that regular listeners can tell the time by them.",
+      "All news, all in Catalan, all day, in blocks of half an hour. The public broadcaster of Catalonia opened the channel on 11 September 1992, the national day, a few weeks after the Olympic Games in Barcelona. It was the first station in Spain to do nothing but news and took France Info as its model.",
     tip: "Thirty minutes and you have heard everything. For learners of Catalan nothing beats the repetition.",
   },
   {
@@ -725,8 +725,8 @@ export const europeWest: StationNote[] = [
     formats: ["sports", "football", "talk"],
     homepage: "https://www.marca.com/radio.html",
     about:
-      "Marca is the sports paper that lies on every bar counter in Spain, and this is its radio station, the country’s first devoted to nothing but sport, on the air since 2001. Football takes the lion’s share, then come basketball, tennis, cycling and Formula One. The debates are heated, the nicknames are cruel and the goals are sung rather than announced.",
-    tip: "Match nights, of course. After a clásico the program lasts until everybody is hoarse.",
+      "Marca is the sports paper that lies on every bar counter in Spain, and this is its radio station, the country’s first devoted to nothing but sport. It began on the internet in August 2000 and has been on FM since February 2001. Football takes the lion’s share, then come basketball, tennis, cycling and Formula One. The debates are heated, the nicknames are cruel and the goals are sung rather than announced.",
+    tip: "Match nights, of course. After a clásico it can take hours until everybody has calmed down.",
   },
   {
     slug: "radio-comercial",
@@ -737,7 +737,7 @@ export const europeWest: StationNote[] = [
     languages: ["Portuguese"],
     formats: ["pop", "hits", "comedy"],
     about:
-      "Lisbon’s hit station has fought for first place in Portugal for years and has usually won it with its breakfast show, whose presenters are nationally known for songs, sketches and laughing at themselves. The music is international pop with a fair share of Portuguese artists. It began in 1979 as part of the state broadcaster, was sold in the 1990s and has not looked back.",
+      "Comercial started in March 1979 as part of the state broadcaster, was sold in 1993 and belongs to the Bauer group today. In 1986 it was the first station in Portugal to watch the traffic from a helicopter. It has been one of the country’s most listened-to stations for most of its life, with international pop, a fair share of Portuguese artists and plenty of comedy in the morning.",
     tip: "Weekday mornings, Lisbon time. Portuguese humor is dry and quick, and even beginners catch the tone.",
   },
   {
@@ -749,20 +749,20 @@ export const europeWest: StationNote[] = [
     languages: ["Portuguese"],
     formats: ["news", "talk"],
     about:
-      "TSF went on the air on 29 February 1988, before private radio was legal in Portugal, and changed journalism there. Its reporters ran where others waited for a press release. When Lisbon’s old quarter of Chiado burned that August, TSF described it live, street by street, and the country understood what radio could do. It has been a news station ever since, with good music in small doses.",
-    tip: "On the hour and half hour for news. The mid-morning forum lets listeners have their say.",
+      "TSF went on the air on 29 February 1988, when private radio was still forbidden in Portugal, and has concentrated on news ever since. When Lisbon’s old quarter of Chiado burned that August, its reporters described the fire live from the streets. Media historians still study that broadcast. Today it is one of the country’s three main news stations.",
+    tip: "European Portuguese swallows its vowels. Short news items, repeated through the day, are a good way to get used to that.",
   },
   {
     slug: "rdp-africa",
     code: "PT",
     id: "264afd2f-8aa2-40c1-a5c5-b4ef1627e7be",
-    name: "RDP África",
+    name: "RTP África",
     city: "Lisbon",
     languages: ["Portuguese"],
     formats: ["kizomba", "morna", "world music", "news", "public radio"],
     about:
-      "A station that connects a language and its music across two continents. RDP África is made in Lisbon by the public broadcaster for listeners in Angola, Mozambique, Cabo Verde, Guinea-Bissau and São Tomé, and for the African communities in Portugal. News from all of these countries, otherwise hard to find in one place, alternates with kizomba, semba, funaná, morna and marrabenta.",
-    tip: "Weekend evenings are for dancing. The morning news tells you more about lusophone Africa than most newspapers.",
+      "A station that connects a language and its music across two continents. RTP África, called RDP África until the spring of 2026, is made in Lisbon by the public broadcaster and has been on the air since the 1990s. It can be heard on FM in Portugal, Cabo Verde, Guinea-Bissau, Mozambique and São Tomé. News from these countries, otherwise hard to find in one place, alternates with kizomba, semba, funaná, morna and marrabenta.",
+    tip: "The news tells you more about Portuguese-speaking Africa than most newspapers do.",
   },
   {
     slug: "rai-radio-1",
@@ -773,8 +773,8 @@ export const europeWest: StationNote[] = [
     languages: ["Italian"],
     formats: ["news", "sports", "talk", "public radio"],
     about:
-      "Italy’s first public channel gives news, politics and sport. One of its programs is part of the national memory: Tutto il calcio minuto per minuto, on the air since 1960, in which reporters in all the stadiums interrupt one another whenever there is a goal. For decades Italians walked through their towns on Sunday afternoon with a transistor radio at the ear, and you could follow the league by the shouts.",
-    tip: "Match days, now spread over the whole weekend. The interruptions are the music.",
+      "Italy’s first public channel gives news, politics and sport and goes back to the country’s first radio station, which opened in Rome on 6 October 1924. One of its programs is part of the national memory: Tutto il calcio minuto per minuto, on the air since 1960, in which reporters in all the stadiums interrupt one another whenever there is a goal. For decades you could follow the league on a Sunday walk through any Italian town, from one transistor radio to the next.",
+    tip: "Come on a match day. The interruptions are the music.",
   },
   {
     slug: "rtl-102-5",
@@ -785,8 +785,8 @@ export const europeWest: StationNote[] = [
     languages: ["Italian"],
     formats: ["pop", "hits", "news"],
     about:
-      "A local station from Bergamo that bought one frequency after another until it covered Italy, and all of them on the same number, so that drivers never have to retune. RTL 102.5 has no connection to the other RTLs of Europe. Two or three presenters at a time, hits, news flashes and gossip keep up a constant, good-natured noise, and in summer the whole thing moves to the beach.",
-    tip: "Mornings for the banter, summer for the road shows. The Italian is fast, and nobody minds if you miss half.",
+      "A local station founded in Bergamo in 1975 as Radio Trasmissioni Lombarde that became a national network in 1990 and put itself on the same number all over Italy, so that drivers never have to retune. RTL 102.5 has no connection to the other RTLs of Europe. Hits, news flashes and gossip keep up a constant, good-natured noise, and because the whole program is also on television, you can watch the presenters at work.",
+    tip: "The Italian is fast, and nobody minds if you miss half.",
   },
   {
     slug: "radio-deejay",
@@ -797,8 +797,8 @@ export const europeWest: StationNote[] = [
     languages: ["Italian"],
     formats: ["pop", "dance", "comedy"],
     about:
-      "In 1982 a young talent scout in Milan named Claudio Cecchetto started a station that played one record after another and hired unknown boys to announce them. A remarkable number of Italy’s television hosts, singers and comedians came out of that studio. Deejay is still the reference for pop, dance and nonsense at a high level, and its morning programs are as much a part of the day as coffee.",
-    tip: "Nine to noon in Milan, weekdays, for conversations that never quite get to the point.",
+      "On 1 February 1982 the presenter and talent scout Claudio Cecchetto, who had just left Radio 105, started a station of his own. A remarkable number of Italy’s television hosts, singers and comedians came out of that studio, among them Fiorello, Gerry Scotti and Amadeus. Deejay is still the reference for pop, dance and nonsense at a high level.",
+    tip: "Do not wait for the conversations to get to the point. The detours are the program.",
   },
   {
     slug: "radio-italia",
@@ -809,8 +809,8 @@ export const europeWest: StationNote[] = [
     languages: ["Italian"],
     formats: ["italian music", "pop"],
     about:
-      "Only Italian music, nothing else: when the idea was tried out in 1982, English pop ruled the airwaves and it sounded like commercial suicide. It worked. Radio Italia plays singer-songwriters, San Remo winners and new pop from Naples to Turin, and its free concert in front of Milan’s cathedral draws a hundred thousand people. For Italians abroad it is a piece of home.",
-    tip: "The week of the San Remo festival, in February, when everyone in Italy becomes a music critic.",
+      "Only Italian music, nothing else: Radio Italia tried out the idea on 26 February 1982, when English pop ruled the airwaves, and was the first station to do so. It worked. It plays singer-songwriters, San Remo winners and new pop from Naples to Turin, and its free concert in front of Milan’s cathedral in May is one of the big dates of the Italian music year. For Italians abroad it is a piece of home.",
+    tip: "The San Remo festival is the week when everyone in Italy becomes a music critic. Listen then.",
   },
   {
     slug: "radio-popolare",
@@ -821,8 +821,8 @@ export const europeWest: StationNote[] = [
     languages: ["Italian"],
     formats: ["news", "talk", "jazz", "world music", "community radio"],
     about:
-      "A left-wing station from Milan that has belonged, in a manner of speaking, to its listeners since 1976. Thousands of them pay a subscription, and all of them have an opinion, which the open-microphone programs let them express. Popolare is good at reporting from factories, schools and courtrooms, good at jazz and world music, and very good at quarreling with itself.",
-    tip: "The open line in the morning, Milan time. Bring some patience for sentences with four subordinate clauses.",
+      "An independent station from Milan, on the air since 1976 and one of the oldest in Italy to be supported by its listeners. Their subscriptions pay for a good part of it and even helped to buy the building. One of its inventions was the open microphone: listeners call in and say what they like, without censorship. News, talk, jazz and world music make up the rest.",
+    tip: "The open microphone still exists. Bring some patience for sentences with four subordinate clauses.",
   },
   {
     slug: "radio-san-marino",
@@ -832,8 +832,8 @@ export const europeWest: StationNote[] = [
     languages: ["Italian"],
     formats: ["news", "pop", "sports", "public radio"],
     about:
-      "One of the oldest republics in the world, completely surrounded by Italy, has had its own public radio since 1992. News from the parliament of 34,000 people, the weather on Mount Titano, sport and Italian pop make up the day. The sister channel, San Marino Classic, plays the older songs. During the Eurovision Song Contest the little country gets its annual moment of glory.",
-    tip: "Try the local news at midday. There is something soothing about a state where everyone is mentioned sooner or later.",
+      "One of the oldest republics in the world, completely surrounded by Italy, has had its own public radio since the last days of 1992. News from the Grand and General Council, as the parliament is called, sport, weather and Italian pop make up the day. There is a sister channel called Radio San Marino Classic, and during the Eurovision Song Contest the little country gets its annual moment of glory.",
+    tip: "There is something soothing about the local news of a state where everyone is mentioned sooner or later.",
   },
   {
     slug: "vatican-radio",
@@ -843,8 +843,8 @@ export const europeWest: StationNote[] = [
     languages: ["English"],
     formats: ["catholic", "news", "sacred music"],
     about:
-      "Guglielmo Marconi built it himself, and on 12 February 1931, Pius XI became the first pope to speak on the air, in Latin. Vatican Radio now works in dozens of languages from its headquarters by the Tiber. This is the English channel, with news of the Church and of parts of the world that seldom make the headlines, papal audiences, Mass and sacred music.",
-    tip: "Wednesday mornings in Rome bring the general audience. The Latin Mass is an unexpected lesson in pronunciation.",
+      "Guglielmo Marconi set it up, and on 12 February 1931 it went on the air with a message by Pope Pius XI, “Omni creaturae”, to every creature. Vatican Radio now works in dozens of languages. This is the English channel, with news of the Church and of parts of the world that seldom make the headlines, papal audiences, Mass and sacred music.",
+    tip: "Listen for the news from places where few other broadcasters have a correspondent and the Church has a parish.",
   },
   {
     slug: "bay-malta",
@@ -855,7 +855,7 @@ export const europeWest: StationNote[] = [
     languages: ["Maltese", "English"],
     formats: ["pop", "hits", "dance"],
     about:
-      "Malta threw its airwaves open in 1991, and Bay was there within months. It is the island’s hit station, in Maltese and English, often in the same sentence, since that is how the Maltese talk. Its concerts on the waterfront are among the largest events in the country, and its breakfast jokes are discussed on an island where the person being joked about is probably a cousin.",
-    tip: "Summer, when the festivals and village feasts are on and the fireworks can be heard behind the presenters.",
+      "The Broadcasting Act of 1991 ended the state monopoly in Malta, and Bay was founded in the same year. It broadcasts from St. Julian’s, belongs to the Eden Leisure Group and is considered the island’s most popular station: hits and jokes in Maltese and English, often in the same sentence, since that is how the Maltese talk.",
+    tip: "Count the changes between Maltese and English in one conversation. You will lose count.",
   },
 ];

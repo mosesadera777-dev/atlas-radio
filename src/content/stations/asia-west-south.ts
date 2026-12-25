@@ -10,8 +10,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Hebrew"],
     formats: ["pop", "hits", "traffic"],
     about:
-      "Galgalatz is the music and traffic station of Israel’s Army Radio, on the air since 1993. The name folds galgal, wheel, into Galatz, short for the army’s broadcaster, because road news was the reason for starting it. Young conscripts do much of the work. A song that makes its playlist becomes a hit in Israel more or less automatically, and the annual chart is followed like an election.",
-    tip: "The countdown of the year’s Hebrew songs comes around the Jewish New Year, in September.",
+      "Galgalatz is the music and traffic station of Israel’s Army Radio, on the air since October 1993. The name folds galgal, wheel, into Galatz, short for the army’s broadcaster, because road news was the reason for starting it: the Ministry of Transport was a partner from the first day. What the station puts on its playlist matters so much in Israeli pop that cabinet ministers have quarreled about it in public.",
+    tip: "Thursday is the day of the chart, for which the listeners vote. On the last Friday of the year the station counts down the international songs of the past twelve months.",
   },
   {
     slug: "kan-88",
@@ -21,8 +21,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Hebrew"],
     formats: ["jazz", "soul", "world music", "electronic", "public radio"],
     about:
-      "The public broadcaster’s station for people who find ordinary radio boring: jazz, soul, world music, electronica, Israeli independents and now and then a whole album. It came through the closure of the old broadcasting authority in 2017, to the relief of a small and very loyal audience, and now belongs to its successor, Kan.",
-    tip: "Evenings, Israel time, are for the specialist shows, each in the hands of somebody with a large record collection.",
+      "The public broadcaster’s station for people who find ordinary radio boring: jazz, blues, world music, alternative rock and Israeli independents, both new and established. It came through the closure of the old broadcasting authority in May 2017, to the relief of its loyal audience, and now belongs to the successor, Kan.",
+    tip: "Look for the specialist programs, each in the hands of somebody with a large record collection.",
   },
   {
     slug: "voice-of-lebanon",
@@ -33,8 +33,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Arabic"],
     formats: ["news", "talk", "arabic music"],
     about:
-      "Sawt Lubnan, the Voice of Lebanon, started in 1975, in the first months of the civil war, as the radio of a political party in the Beirut district of Ashrafieh. It outlived the war and became a commercial news station with interviews, analysis and Arabic song. The newsflash that breaks into programs when something has happened is a sound every Lebanese knows, and seldom welcomes.",
-    tip: "Morning in Beirut brings the political interviews. The songs of Fairuz, by unwritten national law, also belong to the morning.",
+      "Sawt Lubnan, the Voice of Lebanon, was founded by a political party, the Kataeb, during the crisis of 1958, and returned in 1975, in the first months of the civil war. It broadcasts from the Beirut district of Ashrafieh. It outlived the war and became a news station with interviews, analysis and Arabic song. For ten years two rival stations used the famous name, until a court gave it back to the party in 2020.",
+    tip: "The songs of Fairuz belong to the morning. Most stations in the Arab world have opened the day with her for decades.",
   },
   {
     slug: "radio-liban",
@@ -45,7 +45,7 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Arabic", "French"],
     formats: ["arabic music", "culture", "public radio"],
     about:
-      "Lebanon’s public radio goes back to 1938 and the years of the French Mandate, which makes it one of the oldest stations in the Arab world. Fairuz sang in its choir before she was famous, and the Rahbani brothers wrote for its orchestra. The state has little money for it today, but the archive of Lebanese song that it built remains a treasure.",
+      "Lebanon’s public radio goes back to the 1930s and the years of the French Mandate, which makes it one of the oldest stations in the Arab world. Fairuz sang in its choir before she was famous, and it was here that she met the Rahbani brothers, who then wrote her songs. The main program is in Arabic, and a second one speaks mostly French. The state has little money for either, but no other station in the country can look back on so much Lebanese song.",
     tip: "Come for the classics of Lebanese song from the 1950s to the 1970s, and be patient with the rest.",
   },
   {
@@ -57,7 +57,7 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Arabic"],
     formats: ["pop", "arabic music"],
     about:
-      "Mazaj is the Arabic word for mood, and the mood of this private station from Amman is light. It has been on 95.3 FM since March 2005 and plays Arabic pop, with singers from Beirut, Cairo and the Gulf next to Jordan’s own. The presenters keep the talk short and in everyday Jordanian Arabic.",
+      "Mazaj is the Arabic word for mood, and the mood of this private station from Amman is light. It has been on 95.3 FM since March 2005 and plays Arabic pop, the newest songs next to hits of the past decades, with singers from Beirut, Cairo and the Gulf beside Jordan’s own.",
     tip: "Good company for a late evening drive, even if you are sitting at a desk somewhere else.",
   },
   {
@@ -69,7 +69,7 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Arabic", "English"],
     formats: ["electronic", "world music", "experimental", "community radio"],
     about:
-      "Alhara is Arabic for the neighborhood. A few friends from Bethlehem, Ramallah and Amman, architects and designers among them, started the station in March 2020, when lockdown had closed everything else. Anybody with something to play could send it in, and soon people did so from all over the world. DJ sets, field recordings, poetry, cooking programs and very long mixes follow one another without any visible plan.",
+      "Alhara is Arabic for the neighborhood. A few friends from Bethlehem, Ramallah and Amman, architects and designers among them, started the station in March 2020, when lockdown had closed everything else. Anybody with something to play could send it in, and soon people did so from all over the world. DJ sets, field recordings, talk, poetry and very long mixes follow one another without any visible plan.",
     tip: "There is no format to learn. Leave it on for an hour and expect to be somewhere quite different at the end.",
   },
   {
@@ -81,8 +81,8 @@ export const asiaWestSouth: StationNote[] = [
     formats: ["khaleeji", "pop", "arabic music"],
     homepage: "https://www.mbc.net",
     about:
-      "MBC FM came on the air in 1994 as the radio side of the MBC television network, which was then run from London, and gave Saudi listeners something new: a station that was mostly music. Its home ground is khaleeji, the pop of the Gulf, with its rolling triplets and layers of handclaps, from Mohammed Abdu and Abdul Majeed Abdullah to the singers of today.",
-    tip: "Evenings, Riyadh time. If the clapping pattern confuses you, count in slow threes.",
+      "MBC FM came on the air in 1994 as the first private radio station in Saudi Arabia. It was the radio side of the MBC television network, then run from London, and gave listeners something new: a station that was mostly music. Its home ground is khaleeji, the pop of the Gulf, with its layers of handclaps, from Mohammed Abdu and Abdul Majeed Abdullah to the singers of today.",
+    tip: "Listen to the handclaps. They fall in layers between the beats and give khaleeji its pull.",
   },
   {
     slug: "al-jazeera-english",
@@ -93,8 +93,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["English"],
     formats: ["news", "talk", "documentaries"],
     about:
-      "This is the sound of the television channel without the pictures, and it works better than you would expect, because the reports are written with care and the documentaries are mostly talk. Al Jazeera English began in November 2006 as the sister of the Arabic channel in Doha, with an eye for Africa, Asia and Latin America that many Western newsrooms lack. The government of Qatar funds it.",
-    tip: "On the hour for the headlines, on the half hour for documentaries and discussion.",
+      "This is the sound of the television channel without the pictures, and it works better than you would expect, because the reports are written with care and the documentaries are mostly talk. Al Jazeera English began in November 2006 as the sister of the Arabic channel in Doha, with an eye for Africa, Asia and Latin America that many Western newsrooms lack. The government of Qatar pays part of the bill.",
+    tip: "Come for the headlines and stay for the documentaries and the discussions.",
   },
   {
     slug: "city-1016",
@@ -105,8 +105,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Hindi", "English"],
     formats: ["bollywood", "pop"],
     about:
-      "Bollywood hits from Dubai, where there are more people from South Asia than Emiratis. City 1016 presents them in Hindi and English at a tremendous speed, with film gossip, competitions and telephone pranks. New songs often turn up here in the same week as in Mumbai, and the stars drop by when they are in town, which is often.",
-    tip: "Weekday mornings in Dubai, when half the city sits in traffic and the presenters do their best to make it laugh.",
+      "Bollywood hits from Dubai, where there are more people from South Asia than Emiratis. City 1016 presents them in Hindi and English at a tremendous speed, with film gossip, competitions and interviews with the stars. Its owner, the Arabian Radio Network, has a station for nearly every community in the city.",
+    tip: "Weekday mornings are the loudest part of the program. Half the city sits in traffic then, and the presenters do their best to make it laugh.",
   },
   {
     slug: "al-khaleejiya",
@@ -117,8 +117,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Arabic"],
     formats: ["khaleeji", "pop", "arabic music"],
     about:
-      "Dubai has stations for Hindi film songs, for British expatriates and for Filipinos. This one is for the people who were there first. Al Khaleejiya, “the Gulf one”, plays singers from the Emirates, Saudi Arabia, Kuwait and Bahrain, such as Hussain Al Jassmi, Ahlam and Rashed Al-Majed, who sing in the dialects of the Gulf and not in Egyptian or Lebanese Arabic. It belongs to the Arabian Radio Network, which has run a whole row of stations in the city since 2001.",
-    tip: "Try it in the evening, Dubai time, and then switch to City 1016: two cities in one.",
+      "Dubai has stations for Hindi film songs, for British expatriates and for Filipinos. This one is for the people who were there first. Al Khaleejiya, “the Gulf one”, was the first station in the Emirates to specialize in khaleeji, with singers such as Hussain Al Jassmi, Ahlam and Rashed Al-Majed, who sing in the dialects of the Gulf and not in Egyptian or Lebanese Arabic. It belongs to the Arabian Radio Network, which has run a whole row of stations in the city since 2001.",
+    tip: "Listen for a while and then switch to City 1016: two cities in one.",
   },
   {
     slug: "hala-fm-oman",
@@ -129,8 +129,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Arabic"],
     formats: ["pop", "khaleeji", "talk"],
     about:
-      "Hala FM was the first private Arabic station in Oman when it opened in Muscat in 2007, together with its English sister Hi FM. It took until 2015 for its transmitters to reach the whole country, from the fjords of Musandam to Salalah in the south. Gulf and Arabic pop make up the program, along with polite, chatty call-ins and competitions.",
-    tip: "Hala is a greeting that means “welcome”. Drive time in Muscat is when you hear it most.",
+      "Hala FM was the first private station in Oman when it opened in Muscat in 2007, a few weeks before its English sister Hi FM. It took until 2015 for the two to reach the whole country, from the fjords of Musandam to Salalah in the south. Gulf and Arabic pop make up the program, along with polite, chatty call-ins and competitions.",
+    tip: "Hala is a greeting that means “welcome”. You will hear it often.",
   },
   {
     slug: "iran-international",
@@ -140,8 +140,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Persian"],
     formats: ["news", "talk"],
     about:
-      "The audio of a Persian-language news channel that has broadcast from London since 2017, outside the control of the authorities in Tehran, who are openly hostile to it. Within Iran people follow it by satellite and over the internet, often with some effort. News, interviews and phone calls from inside the country run around the clock. The stream is listed here under Iran because of its audience, not its address.",
-    tip: "Bulletins come on the hour. The calls and messages from viewers are the part you will not hear elsewhere.",
+      "The audio of a Persian-language news channel that was founded in London in 2017, outside the control of the authorities in Tehran, who are openly hostile to it and jam its satellite signal. Private investors with links to Saudi Arabia have paid for it. The channel says that no government does. News, interviews and phone calls from inside Iran run around the clock. The stream is listed here under Iran because of its audience, not its address.",
+    tip: "The calls and messages from viewers are the part you will not hear elsewhere.",
   },
   {
     slug: "public-radio-of-armenia",
@@ -153,7 +153,7 @@ export const asiaWestSouth: StationNote[] = [
     formats: ["news", "culture", "folk", "public radio"],
     homepage: "https://www.armradio.am",
     about:
-      "Radio Yerevan, as it used to be called, dates from 1926 and lent its name to a whole genre of Soviet jokes (“Radio Yerevan was asked…”). It has more serious claims to fame. Its archive of Armenian music runs from duduk laments to choral works, and since the 1950s its Kurdish service has been listened to with devotion far beyond Armenia’s borders.",
+      "Radio Yerevan, as it used to be called, dates from 1926 and lent its name to a whole genre of Soviet jokes (“Radio Yerevan was asked…”). It has more serious claims to fame. Its archive of Armenian music runs from duduk laments to choral works, and from 1955 on its programs in Kurdish were listened to with devotion in Turkey, where the language was banned from the air.",
     tip: "The music archive is the reason to come. A duduk, carved from apricot wood, needs about three notes to change the mood of a room.",
   },
   {
@@ -164,8 +164,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Kazakh"],
     formats: ["news", "culture", "folk", "public radio"],
     about:
-      "Kazakhstan’s national station celebrated its hundredth birthday in 2021. Everything is in Kazakh, from news and literature to history and, above all, music for the dombra, the two-stringed lute that every village can tune. Songs from the archive stand next to new recordings, and the poetry contests known as aitys, in which singers insult each other in improvised verse, get their due.",
-    tip: "Try the evening, Almaty or Astana time. A fast dombra piece sounds like a horse, and that is usually the intention.",
+      "Kazakhstan’s national station first went on the air on 29 September 1921. Everything is in Kazakh, from news and literature to history and, above all, music for the dombra, the two-stringed lute of the steppe. Songs from the archive stand next to new recordings, and the poetry contests known as aitys, in which singers outdo each other in improvised verse, get their due.",
+    tip: "Wait for a fast dombra piece. It sounds like a horse, and that is usually the intention.",
   },
   {
     slug: "birinchi-radio",
@@ -174,10 +174,10 @@ export const asiaWestSouth: StationNote[] = [
     name: "Birinchi Radio",
     city: "Bishkek",
     languages: ["Kyrgyz"],
-    formats: ["news", "culture", "folk", "public radio"],
+    formats: ["news", "talk", "public radio"],
     about:
-      "Birinchi means “first”, and this is the first program of the Kyrgyz public broadcaster in Bishkek. The schedule is old-fashioned in the best sense: news, radio plays, children’s hours, farming and the songs of the mountains, played on the three-stringed komuz. Recitations from Manas, the Kyrgyz epic that is many times longer than the Iliad, have their place here too.",
-    tip: "Listen for the manaschi, the reciters of the epic. They work without a book and speed up as the battles approach.",
+      "Birinchi means “first”. The station belongs to the state broadcaster in Bishkek, whose history goes back to 1931, and is made for news and information from every region of a country in which mountains get in the way of almost everything else. Its sister station Kyrgyz Radiosu looks after folk music and the national culture. This one keeps the republic up to date, in Kyrgyz.",
+    tip: "If you would rather hear the komuz, the three-stringed lute, or the reciters of Manas, an epic some twenty times longer than the Iliad and the Odyssey together, look for the sister station.",
   },
   {
     slug: "arman-fm",
@@ -188,8 +188,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Dari"],
     formats: ["talk", "entertainment"],
     about:
-      "Arman, which means hope or aspiration, went on the air in Kabul in April 2003 as Afghanistan’s first private station, a year and a half after music had been a crime. Young men and women talked on the air together and played Afghan, Iranian and Indian pop, which made the station adored and denounced in equal measure. Since the Taliban returned in 2021, music has been pushed off Afghan radio and the program is a different one.",
-    tip: "What you hear today is mostly talk, religious programs and voices without instruments. It is worth knowing what used to be there.",
+      "Arman, which means hope or aspiration, went on the air in Kabul in April 2003 as Afghanistan’s first private station, a year and a half after music had been a crime. Young men and women talked on the air together and played the pop of Afghanistan and the world, which made the station adored and denounced in equal measure. When the Taliban returned in August 2021, its own programs stopped for three months. Since then it has had to do without music.",
+    tip: "What you hear today is mostly talk and religious programs. It is worth knowing what used to be there.",
   },
   {
     slug: "radio-pakistan",
@@ -201,7 +201,7 @@ export const asiaWestSouth: StationNote[] = [
     formats: ["news", "culture", "ghazals", "public radio"],
     about:
       "Pakistan announced its own birth on the radio, just as 13 August turned into 14 August 1947, and Radio Pakistan has considered itself the voice of the state ever since. This is the Islamabad station. News in Urdu and English alternates with ghazals, qawwali, drama and programs in regional languages. The archive, with the voices of Noor Jehan and Mehdi Hassan, is among the richest in South Asia.",
-    tip: "The old ghazals come out late in the evening, Islamabad time, when nobody is in a hurry.",
+    tip: "Listen for the old ghazals. They are sung slowly, and nobody is in a hurry.",
   },
   {
     slug: "fm-101-karachi",
@@ -212,8 +212,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Urdu"],
     formats: ["film songs", "pop", "public radio"],
     about:
-      "When private FM stations began to draw away young listeners in the 1990s, Radio Pakistan answered with FM 101, a lighter sister with film songs, pop and live requests. This is the Karachi edition, talkative in the way of the city itself. The presenters read out greetings by the dozen, drop lines of poetry into the traffic news and know their listeners by name.",
-    tip: "Requests run in the evening. Cricket days change everything.",
+      "When private FM stations began to draw away young listeners in the 1990s, Radio Pakistan answered in October 1998 with FM 101, a lighter sister with film songs, pop, news and live requests. It broadcasts in about a dozen cities. This is the edition from Karachi, the largest of them, and it is as talkative as the city itself.",
+    tip: "If you like a song, find out which film it comes from. With Pakistani film songs there is always a story behind it.",
   },
   {
     slug: "city-fm-89",
@@ -224,8 +224,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Urdu", "English"],
     formats: ["pop", "indie", "jazz", "electronic"],
     about:
-      "The station of the Dawn media group has been on the air since 2004 in Karachi, Lahore, Islamabad and Faisalabad, and is where Pakistan’s bands and singer-songwriters hope to be played. Urdu and English mix freely, and so do jazz, indie, electronic music and the new Pakistani pop. The specialist evening shows are often presented by musicians.",
-    tip: "Go for the evening shows. If you know Pakistani music only from Coke Studio, this is the next step.",
+      "The station of the Dawn media group has been on the air since July 2004 in Karachi, Lahore, Islamabad and Faisalabad. It speaks more English than most stations in Pakistan and plays more music from abroad, but it also has a heart for the country’s own rock bands, singer-songwriters and electronic musicians, some of whom have had programs here.",
+    tip: "If you know Pakistani music only from Coke Studio, this is the next step.",
   },
   {
     slug: "bangladesh-betar",
@@ -238,7 +238,7 @@ export const asiaWestSouth: StationNote[] = [
     homepage: "https://betar.gov.bd",
     about:
       "Radio reached Dhaka on 16 December 1939. In the war of 1971 a clandestine station, Swadhin Bangla Betar Kendra, gave the independence movement its songs and its news, and Bangladesh Betar, the state radio, looks back on both with pride. News, farming, health and the songs of Rabindranath Tagore and Kazi Nazrul Islam make up a schedule that reaches villages which other stations do not.",
-    tip: "In December, the month of victory, the songs of 1971 are on the air every day.",
+    tip: "16 December counts twice here. Radio in Dhaka began on that day in 1939, and the war of independence was won on it in 1971. The songs of that war are worth waiting for.",
   },
   {
     slug: "radio-foorti",
@@ -249,8 +249,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Bengali"],
     formats: ["pop", "film songs", "talk"],
     about:
-      "Foorti is Bangla for fun, and in 2006 it was one of the first private FM stations in a country that had known only state radio. Young presenters talk quickly in Dhaka’s everyday Bangla with English words thrown in, a style that annoyed the guardians of the language and pleased everybody under thirty. Bangladeshi bands and film songs dominate, and in the 2010s its late-night ghost stories, sent in by listeners, were a national passion.",
-    tip: "Evenings, Dhaka time, for Bangladeshi rock bands. The country took to them in the 1980s and still sings along with every word.",
+      "Foorti is Bangla for fun, and in September 2006 it was one of the first private FM stations in a country that had known only state radio. Young presenters talk quickly in Dhaka’s everyday Bangla with English words thrown in, and Bangladeshi bands and film songs dominate. From 2010 to 2019 its Friday night program Bhoot FM, with ghost stories sent in by listeners, was a national passion.",
+    tip: "Listen for Bangladeshi rock bands. The country took to them long ago and still sings along with every word.",
   },
   {
     slug: "radio-nepal",
@@ -261,8 +261,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Nepali"],
     formats: ["news", "folk", "culture", "public radio"],
     about:
-      "Radio Nepal began in the spring of 1951, only weeks after the end of the Rana rule that had kept the country closed, and for the next four decades it was the only voice on the air. In the mountains, where roads end long before the villages do, it still matters more than most capitals understand. News in Nepali and other languages of the country, folk songs, farming and lessons fill the day.",
-    tip: "Morning in Kathmandu, with devotional songs before the news. Nepal’s clock runs 5 hours and 45 minutes ahead of UTC.",
+      "Radio Nepal began on 2 April 1951, only weeks after the end of the Rana rule that had kept the country closed, and until 1997 it was the only voice on the air. In the mountains, where roads end long before the villages do, it still matters more than most capitals understand. News in Nepali and other languages of the country, folk songs, farming and lessons fill the day.",
+    tip: "Nepal’s clock runs 5 hours and 45 minutes ahead of UTC, so the news on the hour reaches most of the world at a quarter past.",
   },
   {
     slug: "radio-kantipur",
@@ -273,8 +273,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Nepali"],
     formats: ["news", "talk", "pop", "folk"],
     about:
-      "Kantipur is an old name for Kathmandu. The station, part of the country’s largest private media group, opened in 1998, when Nepal was the first country in South Asia to let independent FM stations on the air. News and political talk in Nepali carry the mornings, and Nepali pop, folk and film songs the rest. When the king seized power in 2005 and banned news on FM, its newsroom did not take it quietly.",
-    tip: "Weekday mornings, Kathmandu time, for politics. The folk duets at the weekend are easier on the nerves.",
+      "Kantipur is an old name for Kathmandu. The station, part of one of the country’s largest private media groups, opened in October 1998, soon after Nepal had let the first independent station in South Asia on the air. News and political talk in Nepali share the day with Nepali pop, folk and film songs. When news was banned from FM radio in 2005, under the king’s rule, the police came at night and took the station’s equipment away. It got it back two months later.",
+    tip: "If the politics get too much, wait for dohori, the folk duets in which men and women answer each other in improvised verse.",
   },
   {
     slug: "hits-fm-kathmandu",
@@ -285,8 +285,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Nepali", "English"],
     formats: ["pop", "rock", "hits"],
     about:
-      "Hits FM has played the music of Kathmandu’s young since 1996. It is also behind the Hits FM Music Awards, the evening of the year for Nepali musicians, and it was early to give local rock and pop bands the same airtime as imported ones. Presenters move between Nepali and English, and the playlist does the same.",
-    tip: "Listen for Nepali rock from the 1990s. The bands of that time filled stadiums that most of the world never heard of.",
+      "Hits FM has played the music of Kathmandu’s young since April 1996. It is also behind the Hits FM Music Awards, which have been given to Nepali musicians since 1998. Nepali pop, rock and film songs share the day with English and Hindi hits, and the presenters move between the languages as easily as the playlist does.",
+    tip: "Listen for Nepali rock. The band 1974 AD, one of the winners of the station’s awards, is a good place to start.",
   },
   {
     slug: "hiru-fm",
@@ -298,7 +298,7 @@ export const asiaWestSouth: StationNote[] = [
     formats: ["pop", "film songs", "news"],
     about:
       "Hiru means sun. The Sinhala station of Asia Broadcasting Corporation started in Colombo in 1998 and is one of the most popular in Sri Lanka, with film songs, new pop, dedications and a news service that breaks in when needed. Its sister channels do the same in Tamil and English, so that three audiences who seldom listen to each other share one building.",
-    tip: "Baila, the dance music that Portuguese sailors and African soldiers left behind, turns up at weekends. Nobody sits it out.",
+    tip: "Listen for baila, the dance music that grew out of the songs of the Portuguese and of African soldiers. Nobody sits it out.",
   },
   {
     slug: "sooriyan-fm",
@@ -310,8 +310,8 @@ export const asiaWestSouth: StationNote[] = [
     formats: ["film songs", "pop"],
     homepage: "https://www.sooriyanfm.lk",
     about:
-      "Sooriyan is Tamil for sun and the Tamil sister of Hiru FM in Colombo. Its listeners live in the north and east of Sri Lanka, in the tea country and in the diaspora from Toronto to London, and the greetings on the air travel accordingly. The music comes largely from the film studios of Chennai, with Sri Lankan Tamil singers and rappers in growing numbers.",
-    tip: "The evening requests, Colombo time, are a map of where Sri Lankan Tamils have settled.",
+      "Sooriyan is Tamil for sun, and the station is the Tamil sister of Hiru FM in Colombo. It started in July 1998 as the first private station in Tamil in Sri Lanka. Its listeners live in the north and east of the island, in the tea country and in the diaspora from Toronto to London, and the greetings on the air travel accordingly. The music comes largely from the film studios of Chennai, with Sri Lankan Tamil singers and rappers in between.",
+    tip: "The greetings are a map of where Sri Lankan Tamils have settled.",
   },
   {
     slug: "slbc-tamil",
@@ -324,7 +324,7 @@ export const asiaWestSouth: StationNote[] = [
     homepage: "https://www.slbc.lk",
     about:
       "Colombo had a radio station in 1925, long before Delhi or Karachi, and as Radio Ceylon it was the station all of South Asia tuned to in the 1950s and 1960s, when India’s own radio kept film songs off the air. The Tamil service of its successor, the Sri Lanka Broadcasting Corporation, was heard across the strait in Tamil Nadu just as eagerly. News, literature, temple music and old film songs continue the line.",
-    tip: "The old film songs are the thing to wait for, and mornings, Colombo time, have the most.",
+    tip: "The old film songs are the thing to wait for. India’s own radio once thought them beneath its dignity.",
   },
   {
     slug: "bbs-bhutan",
@@ -347,8 +347,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Dhivehi"],
     formats: ["news", "religious", "traditional music", "public radio"],
     about:
-      "The name means “Voice of the Maldives”, and since 1962 it has been a service that a country of nearly 1,200 islands could hardly do without. Prayer times, weather for the fishing boats, news and Quran recitation are in Dhivehi, a language with its own script, written from right to left. In between you hear boduberu, the big-drum music that came across the ocean from East Africa.",
-    tip: "Fridays have the religious programs. For boduberu, try a holiday, and give the drummers time to speed up.",
+      "The name means “Voice of the Maldives”, and since December 1962 it has been a service that a country of nearly 1,200 islands could hardly do without. Prayer times, weather for the fishing boats, news and Quran recitation are in Dhivehi, a language with its own script, written from right to left. In between you hear boduberu, the big-drum music whose closest relatives are found in East Africa.",
+    tip: "Listen for boduberu, and give the drummers time to speed up.",
   },
   {
     slug: "vividh-bharati",
@@ -360,7 +360,7 @@ export const asiaWestSouth: StationNote[] = [
     formats: ["bollywood", "oldies", "public radio"],
     about:
       "In the 1950s All India Radio banned film songs as beneath its dignity, and listeners simply moved to Radio Ceylon. On 3 October 1957, the state broadcaster gave in and opened Vividh Bharati, a service devoted to popular song. It has kept its courtly manners. Presenters name the lyricist and composer along with the singer, and soldiers at the border have had their own request program for decades.",
-    tip: "Afternoons and late evenings, Indian time, belong to the film songs of the 1950s to the 1970s, which many people think were the best.",
+    tip: "Look for Bhule Bisre Geet, a program of forgotten songs, and for Jaimala, the one for the soldiers.",
   },
   {
     slug: "akashvani-news",
@@ -372,7 +372,7 @@ export const asiaWestSouth: StationNote[] = [
     formats: ["news", "public radio"],
     about:
       "Akashvani, “voice from the sky”, is the name All India Radio has used at home since the 1950s. This channel carries its news around the clock in Hindi and English, with bulletins from the country’s regions and long discussions in between. The announcers read slowly and pronounce every syllable, a style so well known that generations of Indians learned standard Hindi and English from it.",
-    tip: "The nine o’clock news in the evening, Indian time, is still a fixed point in many homes.",
+    tip: "News at Nine, the evening bulletin in English, is the one to start with.",
   },
   {
     slug: "big-fm",
@@ -383,8 +383,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Hindi"],
     formats: ["bollywood", "storytelling", "talk"],
     about:
-      "BIG FM started in 2006, when India opened its cities to private radio in earnest, and grew into one of the largest networks in the country, with stations in dozens of cities from Srinagar to Trivandrum. Hindi film songs make up most of the music. It is best known for its storytellers, who take time for tales about old films, old songs and small-town love affairs.",
-    tip: "Evenings and nights are for the stories and the songs of the 1970s to the 1990s.",
+      "BIG FM started in September 2006, when India opened its cities to private radio in earnest, and grew into one of the largest networks in the country, with stations in dozens of cities. Hindi film songs make up most of the music. It is best known for its storytellers, who take time for tales about old films, old songs and small-town love affairs.",
+    tip: "Go for the stories. In Yaadon Ka Idiot Box they are all set in one invented small town, and the old songs come with them.",
   },
   {
     slug: "radio-udaan",
@@ -394,8 +394,8 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Hindi", "English"],
     formats: ["talk", "bollywood", "community radio"],
     about:
-      "Udaan means flight. This online station was started in 2014 by a group of blind Indians and is still run mostly by people with visual impairments, who present, edit and organize it from their homes across the country. Programs discuss jobs, technology, law and marriage from experience, and there is plenty of music, quizzing and laughing. It is in the India Book of Records as the first of its kind.",
-    tip: "The live talk shows in Hindi, in the evening Indian time, are the heart of the station.",
+      "Udaan means flight. This online station was started in 2014 by visually impaired people from different parts of India who had found each other on the internet, and it is still run mostly by people who cannot see, or only a little. Programs discuss jobs, technology, law and marriage from experience, and there is plenty of music, quizzing and laughing. It is in the India Book of Records as the first of its kind.",
+    tip: "The live talk shows in Hindi are the heart of the station.",
   },
   {
     slug: "radio-city-chennai",
@@ -406,7 +406,7 @@ export const asiaWestSouth: StationNote[] = [
     languages: ["Tamil"],
     formats: ["film songs", "pop", "comedy"],
     about:
-      "Radio City was the first private FM station in India, starting in Bangalore in July 2001. This is its Chennai station on 91.1, which speaks Tamil and lives on the output of the city’s film studios: the songs of Ilaiyaraaja, A. R. Rahman, Anirudh and the next name you will soon know. Between them come film gossip, comedy and the traffic on Mount Road.",
-    tip: "When a big Tamil film is about to open, the songs are everywhere for weeks. Evenings bring back the Ilaiyaraaja years.",
+      "Radio City was the first private FM station in India, starting in Bangalore on 3 July 2001. This is its Chennai station on 91.1, on the air since July 2006, which speaks Tamil and lives on the output of the city’s film studios: the songs of Ilaiyaraaja, A. R. Rahman, Anirudh and the next name you will soon know. Between them come film gossip, comedy and the traffic on Mount Road.",
+    tip: "When a big Tamil film is about to open, its songs are everywhere for weeks.",
   },
 ];
