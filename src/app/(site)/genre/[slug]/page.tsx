@@ -100,7 +100,7 @@ export default async function GenrePage({ params }: Props) {
         )}
       </div>
 
-      <AdSlot placement="directory" />
+      <AdSlot placement="directory" page={path} />
 
       <section aria-labelledby="places" className="mt-16">
         <h2 id="places" className="display text-2xl sm:text-3xl">

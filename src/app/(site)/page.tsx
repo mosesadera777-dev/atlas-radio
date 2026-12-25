@@ -107,7 +107,7 @@ export default function Home() {
           </ul>
         </section>
 
-        <AdSlot placement="home" />
+        <AdSlot placement="home" page="/" />
 
         <section aria-labelledby="stops" className="mt-24">
           <h2 id="stops" className="display text-3xl sm:text-4xl">

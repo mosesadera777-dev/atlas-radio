@@ -148,7 +148,7 @@ export default async function StationPage({ params }: Props) {
         </div>
       </div>
 
-      <AdSlot placement="station" />
+      <AdSlot placement="station" page={path} />
 
       {sameCountry.length > 0 && (
         <section aria-labelledby="same-country" className="mt-16">

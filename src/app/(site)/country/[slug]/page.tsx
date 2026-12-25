@@ -128,7 +128,7 @@ export default async function CountryPage({ params }: Props) {
         )}
       </div>
 
-      <AdSlot placement="directory" />
+      <AdSlot placement="directory" page={path} />
 
       <section aria-labelledby="times" className="mt-16 max-w-3xl">
         <h2 id="times" className="display text-2xl sm:text-3xl">

@@ -1,4 +1,4 @@
-import { ADSENSE_CLIENT, AD_UNITS, SHOW_AD_SLOTS, type AdPlacement } from "@/config/ads";
+import { ADSENSE_CLIENT, AD_UNITS, READ_PAGES, SHOW_AD_SLOTS, type AdPlacement } from "@/config/ads";
 import AdUnit from "./AdUnit";
 
 /**
@@ -7,10 +7,11 @@ import AdUnit from "./AdUnit";
  * - The height is fixed before the ad loads, so nothing moves (no layout shift).
  * - It has wide margins and only ever sits between blocks of text, never next
  *   to a play button, so nobody presses an ad by accident.
+ * - It stays empty on pages whose texts nobody has read yet, see READ_PAGES.
  * - The label uses the wording Google allows: "Advertisements".
  */
-export default function AdSlot({ placement }: { placement: AdPlacement }) {
-  const unit: string = AD_UNITS[placement];
+export default function AdSlot({ placement, page }: { placement: AdPlacement; page: string }) {
+  const unit: string = page in READ_PAGES ? AD_UNITS[placement] : "";
   if (!unit && !SHOW_AD_SLOTS) return null;
 
   return (

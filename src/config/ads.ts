@@ -19,6 +19,17 @@ export const AD_UNITS = {
   station: "",
 } as const satisfies Record<string, string>;
 
+/**
+ * Pages that may show ads, with the day a person read and approved all of
+ * their texts. Google allows no ads beside texts drafted with AI that nobody
+ * has reviewed, so an ad place on any other page renders nothing. Add a page
+ * only when somebody has really read it. In AdSense, "Auto ads" must stay off,
+ * because it would ignore this list.
+ */
+export const READ_PAGES: Readonly<Record<string, string>> = {
+  "/": "2026-12-25",
+};
+
 export type AdPlacement = keyof typeof AD_UNITS;
 
 export const SHOW_AD_SLOTS = process.env.NEXT_PUBLIC_SHOW_AD_SLOTS === "1";

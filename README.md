@@ -71,7 +71,7 @@ Browsers cannot read the titles inside a radio stream, so the player asks `/api/
 
 ### Advertising
 
-Ad slots stay invisible until they have an ID. Once AdSense has approved the site, create three display units and paste their IDs into `src/config/ads.ts`. The boxes keep their size while an ad loads, and none of them is near the player. To see them before that:
+Ad slots stay invisible until they have an ID. Once AdSense has approved the site, create three display units and paste their IDs into `src/config/ads.ts`. Ads only show on pages whose texts a person has read: add the page and the day to `READ_PAGES` in the same file, and keep Auto ads off. The boxes keep their size while an ad loads, and none of them is near the player. To see them before that:
 
 ```bash
 NEXT_PUBLIC_SHOW_AD_SLOTS=1 npm run build
