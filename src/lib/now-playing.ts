@@ -21,6 +21,7 @@ const ENDPOINT =
 const WITH_TRACK_MS = 20_000;
 const WITHOUT_TRACK_MS = 90_000;
 const FAILED_MS = 120_000;
+const ITUNES_PAUSE_MS = 60 * 60_000; // after a refusal
 const HIDDEN_FACTOR = 3; // titles still update on the lock screen, only less often
 
 let started = false;
@@ -28,29 +29,32 @@ let timer: ReturnType<typeof setTimeout> | null = null;
 let request: AbortController | null = null;
 let lastCheck = 0;
 let lookedUp: { raw: string; details: SongDetails | null } | null = null; // the latest song this browser asked about
+let askAgainAt = 0;
 
 const withDetails = (answer: NowPlaying): NowPlaying =>
   !answer.artwork && lookedUp?.details && lookedUp.raw === answer.raw ? { ...answer, ...lookedUp.details } : answer;
 
 /**
- * Apple often turns away the edge, because thousands of services share its
- * addresses, but it answers browsers. So if a song arrives without a cover,
- * ask once from here, with nothing but the name of the song.
+ * iTunes gave the edge nothing in a live test, probably because so many
+ * services share Cloudflare's addresses, but it answers browsers. So if a song
+ * arrives without a cover, ask once from here, with nothing but its name.
  */
 async function lookUp(answer: NowPlaying) {
   const { raw, artwork } = answer;
-  if (!raw || artwork || lookedUp?.raw === raw) return;
+  if (!raw || artwork || lookedUp?.raw === raw || Date.now() < askAgainAt) return;
   lookedUp = { raw, details: null };
   try {
     const { searchITunes, searchTerms } = await import("@/lib/song-search");
     const terms = searchTerms(answer);
     const details = terms && (await searchITunes(...terms, { credentials: "omit", referrerPolicy: "no-referrer" }));
-    if (!details || lookedUp.raw !== raw) return;
+    if (!details || lookedUp?.raw !== raw) return;
     lookedUp = { raw, details };
     const { track } = useNowPlaying.getState();
     if (track?.raw === raw) useNowPlaying.setState({ track: withDetails(track) });
   } catch {
-    /* blocked or busy: this song stays without a cover */
+    // Blocked or busy. The browser logs every refusal as an error, so don't collect one per song.
+    askAgainAt = Date.now() + ITUNES_PAUSE_MS;
+    if (lookedUp?.raw === raw) lookedUp = null; // a refusal is not an answer
   }
 }
 

@@ -103,13 +103,22 @@ describe("the song in the player", () => {
     expect(shown().track?.artworkSource).toBe("musicbrainz");
   });
 
-  it("keeps the title when Apple is busy, and does not insist", async () => {
+  it("keeps the title when Apple refuses, and leaves it alone for an hour", async () => {
     itunes = () => new Response("busy", { status: 403 });
     const { play, shown } = await start();
     await play("a");
-    await vi.advanceTimersByTimeAsync(45_000);
-    expect(count("itunes.apple.com")).toBe(1);
     expect(shown().track).toMatchObject({ artist: "FELA KUTI", title: "ZOMBIE", artwork: null });
+
+    edge = () => answer({ raw: "Fela Kuti - Lady", artist: "Fela Kuti", title: "Lady" });
+    await vi.advanceTimersByTimeAsync(45_000);
+    expect(shown().track?.title).toBe("Lady");
+    expect(count("itunes.apple.com")).toBe(1);
+
+    edge = () => answer({});
+    itunes = () => Response.json({ results: [ZOMBIE] });
+    await vi.advanceTimersByTimeAsync(60 * 60_000);
+    expect(count("itunes.apple.com")).toBe(2);
+    expect(shown().track?.artworkSource).toBe("itunes");
   });
 
   it("never puts a late cover on another song", async () => {
