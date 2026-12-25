@@ -65,7 +65,7 @@ export function countryQuestions(country: Country, listing: CountryListing, stor
         (good >= 50
           ? `${good}% of the streams with a known bitrate run at 96 kbps or more, so plan for about ${megabytesPerHour(128)} MB an hour. `
           : `Only ${good}% of the streams with a known bitrate reach 96 kbps, so most take less than ${megabytesPerHour(96)} MB an hour. `) +
-        "The bitrate is printed on every card: multiply it by 0.45 to get megabytes per hour.",
+        "Where a station gives its bitrate, the card shows it: multiply it by 0.45 to get megabytes per hour.",
     });
   }
 

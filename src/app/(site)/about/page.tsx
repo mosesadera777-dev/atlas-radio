@@ -63,7 +63,7 @@ export default function AboutPage() {
         Every country and genre page has a guide written for this site: who the public broadcaster is, which languages you
         will hear, how radio arrived there, and what music to listen out for. The figures beside the text, such as the number
         of stations, the most common languages or the share of high-quality streams, are counted from the station snapshot
-        and are dated on each page. Station pages say who runs the station, what it is known for and when to tune in.
+        and are dated on each page. Station pages say who runs the station, what it is known for and what to listen for.
       </p>
       <p>
         We try hard to be accurate, and we would rather leave a fact out than guess it. If something is wrong or out of date,

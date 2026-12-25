@@ -48,14 +48,14 @@ export default function Home() {
               Why there are cities on the dial
             </h2>
             <p>
-              On the big receivers of the 1930s, the glass carried names, not numbers. Hilversum, Luxembourg, Athlone, Beromünster,
-              Droitwich: you turned the needle to a place, waited for the valves to warm up, and heard what people there were hearing.
-              Most listeners never went to any of those cities, but they knew them by their voices.
+              On the big receivers of the late 1930s, the glass carried the names of places. Hilversum, Luxembourg, Athlone, Beromünster,
+              Droitwich: you turned the needle to one of them, waited for the tubes to warm up, and heard what people there were
+              hearing. Most listeners never went to any of those places, but they knew them by their voices.
             </p>
             <p>
               The internet made it possible to hear almost any station from anywhere, and then mostly forgot about it. Streaming
               services sort music by mood and guess what you already like. A radio station does something else. It belongs to a town.
-              It knows about the roadworks, the weather and last night’s match, and it plays what the neighbors asked for.
+              It knows about the road work, the weather and last night’s match, and it plays what the neighbors asked for.
             </p>
             <p>
               Atlas Radio puts the names back on the glass. All {COUNTRIES.length} capitals on the dial above are printed where they lie

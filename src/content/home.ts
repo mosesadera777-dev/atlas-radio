@@ -27,17 +27,17 @@ export const FIRST_STOPS: { code: string; title: string; why: string }[] = [
   {
     code: "KE",
     title: "Breakfast in Nairobi",
-    why: "Hosts switch between English, Swahili and Sheng in one sentence, and the callers are funnier than the presenters. Tune in between six and ten.",
+    why: "The breakfast shows set the talk of the day. On Classic 105 English slides into Swahili without warning, and the callers tell all about their love lives.",
   },
   {
     code: "JM",
-    title: "A Sunday in Kingston",
-    why: "Church in the morning, roots reggae in the afternoon, and oldies that three generations know by heart.",
+    title: "Reggae around the clock",
+    why: "IRIE FM in Ocho Rios plays Jamaica’s own music day and night: roots, ska, dub, lovers rock and dancehall. Before August 1990 the island had no reggae station.",
   },
   {
     code: "IS",
     title: "Midnight in Reykjavík",
-    why: "Fewer than 400,000 people keep a surprising number of stations going, and most of them seem to play in a band.",
+    why: "About 400,000 people keep a surprising number of stations going, and an improbable number of well-known bands.",
   },
   {
     code: "AR",
@@ -47,12 +47,12 @@ export const FIRST_STOPS: { code: string; title: string; why: string }[] = [
   {
     code: "GE",
     title: "Three voices from Tbilisi",
-    why: "Georgian polyphony is older than most countries. Between the songs, one of the liveliest club scenes in Europe.",
+    why: "Georgians sing in three parts, and scholars believe that the custom is older than the country’s Christianity. Tbilisi also has one of the most talked-about techno scenes in Europe.",
   },
   {
     code: "NZ",
     title: "Tomorrow, from Wellington",
-    why: "It is already the next day there. Iwi stations broadcast in Māori, and student radio plays whatever it likes.",
+    why: "Few countries start the day earlier. Iwi stations broadcast for the Māori tribes, and student radio plays whatever it likes.",
   },
 ];
 
@@ -65,12 +65,12 @@ export const HOME_QUESTIONS: Question[] = [
   {
     question: "How does the player know which song is on?",
     answer:
-      "Many stations send the artist and title along with the sound. We read that text every few seconds while you listen and look up the cover. Stations that send nothing are shown as live, without a guess.",
+      "Many stations send the artist and title along with the sound. We read that text about every twenty seconds while you listen and look up the cover. Stations that send nothing are shown as live, without a guess.",
   },
   {
     question: "How much data does radio use?",
     answer:
-      "Less than video by a wide margin. At 64 kbps an hour takes about 29 MB, at 128 kbps about 58 MB. Every card shows the bitrate, so you can pick a lighter stream when you are on the move.",
+      "Less than video by a wide margin. At 64 kbps an hour takes about 29 MB, at 128 kbps about 58 MB. The cards show the bitrate where a station gives it, so you can pick a lighter stream when you are on the move.",
   },
   {
     question: "Why does a station not start?",

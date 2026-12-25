@@ -15,7 +15,7 @@ const groups = COUNTRIES.map((country) => ({ country, stations: STATION_PAGES.fi
   .filter((g) => g.stations.length > 0)
   .sort((a, b) => a.country.name.localeCompare(b.country.name, "en"));
 
-const description = `${STATION_PAGES.length} radio stations from ${groups.length} countries, picked one by one: what each is known for, when to tune in, and a player to hear it live.`;
+const description = `${STATION_PAGES.length} radio stations from ${groups.length} countries, picked one by one: what each is known for, what to listen for, and a player to hear it live.`;
 
 export const metadata: Metadata = pageMetadata({ title: "Radio stations by country, A to Z", description, path });
 
@@ -37,7 +37,7 @@ export default function StationsPage() {
         <h1 className="display text-4xl sm:text-5xl lg:text-6xl">Stations from A to Z</h1>
         <p className="mt-6 text-lg leading-relaxed">
           These {STATION_PAGES.length} stations from {groups.length} countries have a page of their own. Each one says who runs the
-          station, what it is known for and when to tune in, next to the player and the facts about the stream. We pick them one by
+          station, what it is known for and what to listen for, next to the player and the facts about the stream. We pick them one by
           one: national broadcasters, city stations, student radio, a few that exist only online.
         </p>
         <p className="mt-4 leading-relaxed text-muted">
