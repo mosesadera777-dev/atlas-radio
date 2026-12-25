@@ -66,8 +66,9 @@ export default function AboutPage() {
         and are dated on each page. Station pages say who runs the station, what it is known for and what to listen for.
       </p>
       <p>
-        We try hard to be accurate, and we would rather leave a fact out than guess it. If something is wrong or out of date,
-        please <Link href="/contact">tell us</Link> and we will correct it.
+        The texts were drafted with the help of AI and checked against published sources. We try hard to be accurate, and
+        we would rather leave a fact out than guess it. If something is wrong or out of date, please{" "}
+        <Link href="/contact">tell us</Link> and we will correct it.
       </p>
 
       <h2>How song titles work</h2>
