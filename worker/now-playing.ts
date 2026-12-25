@@ -16,6 +16,7 @@ const TRACK_SECONDS = 15;
 const LIVE_SECONDS = 60; // stations without titles rarely start sending them
 const SONG_SECONDS = 7 * 24 * 3600;
 const UNKNOWN_SONG_SECONDS = 24 * 3600;
+const BUSY_SECONDS = 60; // a catalog did not answer and may know more in a minute
 const STATION_TIMEOUT_MS = 7000;
 
 type Context = Pick<ExecutionContext, "waitUntil">;
@@ -41,10 +42,8 @@ async function detailsFor(artist: string, title: string, ctx: Context): Promise<
   if (hit) return ((await hit.json()) as LookUp).details;
 
   const found = await lookUp(artist, title);
-  if (found.details || found.answered) {
-    const seconds = found.details ? SONG_SECONDS : UNKNOWN_SONG_SECONDS;
-    ctx.waitUntil(cache.put(key, Response.json(found, { headers: { "Cache-Control": `public, max-age=${seconds}` } })));
-  }
+  const seconds = !found.answered ? BUSY_SECONDS : found.details ? SONG_SECONDS : UNKNOWN_SONG_SECONDS;
+  ctx.waitUntil(cache.put(key, Response.json(found, { headers: { "Cache-Control": `public, max-age=${seconds}` } })));
   return found.details;
 }
 

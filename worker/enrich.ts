@@ -11,7 +11,7 @@ export type Details = Pick<NowPlaying, "artist" | "title" | "album" | "artwork" 
 
 export interface LookUp {
   details: Details | null;
-  /** False if a catalog failed to answer, in which case "nothing found" must not be remembered. */
+  /** False if a catalog failed to answer, so that a better answer may follow soon. */
   answered: boolean;
 }
 
