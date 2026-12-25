@@ -22,9 +22,9 @@ export const AD_UNITS = {
 /**
  * Pages that may show ads, with the day a person read and approved all of
  * their texts. Google allows no ads beside texts drafted with AI that nobody
- * has reviewed, so an ad place on any other page renders nothing. Add a page
- * only when somebody has really read it. In AdSense, "Auto ads" must stay off,
- * because it would ignore this list.
+ * has reviewed, so an ad place on any other page renders nothing, and the AdSense
+ * code is not loaded there. Add a page only when somebody has really read it.
+ * In AdSense, "Auto ads" must stay off: it chooses its own places on a page.
  */
 export const READ_PAGES: Readonly<Record<string, string>> = {
   "/": "2026-12-25",

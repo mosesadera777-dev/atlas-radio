@@ -35,7 +35,7 @@ describe("advertising", () => {
     const withAds = files("src", /\.tsx$/).filter((file) => /<AdSlot\b/.test(read(file)));
     expect(withAds.length).toBeGreaterThan(0);
     for (const file of withAds) expect(file).toMatch(/^src\/app\/\(site\)\/.*page\.tsx$/);
-    for (const file of ["src/app/embed/page.tsx", "src/app/not-found.tsx", "src/app/layout.tsx"]) expect(read(file)).not.toMatch(/AdSlot|AdSenseScript/);
+    for (const file of ["src/app/embed/page.tsx", "src/app/not-found.tsx", "src/app/layout.tsx", "src/app/(site)/layout.tsx"]) expect(read(file)).not.toMatch(/AdSlot|AdSenseScript/);
   });
   it("reserves a fixed size before anything loads", () => {
     expect(read("src/app/globals.css")).toMatch(/\.ad-box \{\s*width: 300px;\s*height: 250px;/);

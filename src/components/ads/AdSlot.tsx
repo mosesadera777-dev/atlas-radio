@@ -1,8 +1,10 @@
 import { ADSENSE_CLIENT, AD_UNITS, READ_PAGES, SHOW_AD_SLOTS, type AdPlacement } from "@/config/ads";
+import AdSenseScript from "./AdSenseScript";
 import AdUnit from "./AdUnit";
 
 /**
- * A place for one ad.
+ * A place for one ad, and the AdSense code for its page. Google wants the code
+ * on every page where ads should appear, and it loads nowhere else.
  *
  * - The height is fixed before the ad loads, so nothing moves (no layout shift).
  * - It has wide margins and only ever sits between blocks of text, never next
@@ -11,11 +13,14 @@ import AdUnit from "./AdUnit";
  * - The label uses the wording Google allows: "Advertisements".
  */
 export default function AdSlot({ placement, page }: { placement: AdPlacement; page: string }) {
-  const unit: string = page in READ_PAGES ? AD_UNITS[placement] : "";
-  if (!unit && !SHOW_AD_SLOTS) return null;
+  const read = page in READ_PAGES;
+  const unit: string = read ? AD_UNITS[placement] : "";
+  const code = read && <AdSenseScript />;
+  if (!unit && !SHOW_AD_SLOTS) return code || null;
 
   return (
     <aside aria-label="Advertisements" className="my-16 border-y border-line py-5 print:hidden">
+      {code}
       <p className="text-center text-xs text-muted">Advertisements</p>
       <div className="ad-box mx-auto mt-3">
         {unit ? (

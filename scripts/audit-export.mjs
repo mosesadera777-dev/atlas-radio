@@ -84,6 +84,8 @@ if (/^Disallow: \/$/m.test(robots)) report("robots.txt", "blocks the whole site"
 const ads = readFileSync(join(OUT, "ads.txt"), "utf8");
 if (!/^google\.com, pub-\d{16}, DIRECT, f08c47fec0942fa0\s*$/.test(ads)) report("ads.txt", "is not the line AdSense expects");
 const publisher = /pub-\d+/.exec(ads)?.[0] ?? "";
+const readList = /READ_PAGES[^{]*\{([^}]*)\}/.exec(readFileSync("src/config/ads.ts", "utf8"))?.[1] ?? "";
+const readPages = new Set([...readList.matchAll(/"(\/[^"]*)":/g)].map((m) => m[1]));
 
 if (files.length > MAX_FILES) report("out/", `${files.length} files, Cloudflare takes ${MAX_FILES}`);
 for (const f of files) if (statSync(f).size > MAX_BYTES) report(relative(OUT, f), "is larger than Cloudflare allows");
@@ -136,7 +138,7 @@ for (const path of listed) {
   if (!icons.some((i) => i.size > 48)) report(path, "names no icon larger than 48 pixels, which Google recommends");
   for (const { file } of icons) if (!existsSync(join(OUT, file))) report(path, `names an icon that does not exist: ${file}`);
 
-  if (!page.head.includes(`client=ca-${publisher}`)) report(path, "has no AdSense script in the head");
+  if (page.head.includes(`client=ca-${publisher}`) !== readPages.has(path)) report(path, "must load the AdSense code if, and only if, it is in READ_PAGES");
   if (!page.meta("impact-site-verification").length && !/impact-site-verification/.test(page.head)) report(path, "lost the Impact verification tag");
 
   const nodes = [];

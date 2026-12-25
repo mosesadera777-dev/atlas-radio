@@ -1,4 +1,3 @@
-import AdSenseScript from "@/components/ads/AdSenseScript";
 import PlayerBar from "@/components/player/PlayerBar";
 import PwaHost from "@/components/PwaHost";
 import DisplayHost from "@/components/site/DisplayHost";
@@ -15,7 +14,6 @@ import TimersHost from "@/components/TimersHost";
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <AdSenseScript />
       {/* Ownership check for the Impact affiliate network. It reads "value", so keep both attributes. */}
       <meta
         name="impact-site-verification"

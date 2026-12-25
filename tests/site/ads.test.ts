@@ -1,3 +1,5 @@
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 import AdSlot from "@/components/ads/AdSlot";
 import { READ_PAGES } from "@/config/ads";
@@ -19,10 +21,16 @@ const pages = [
   ...STATION_PAGES.map((s) => `/station/${s.slug}`),
 ];
 
+const markup = (page: string) => renderToStaticMarkup(createElement(AdSlot, { placement: "directory", page }));
+
 describe("ads", () => {
-  it("appear only on pages that a person has read", () => {
-    const shown = pages.filter((page) => AdSlot({ placement: "directory", page }) !== null);
-    expect(shown.sort()).toEqual(Object.keys(READ_PAGES).sort());
+  it("appear only on pages that a person has read, and so does the AdSense code", () => {
+    const read = Object.keys(READ_PAGES).sort();
+    expect(pages.filter((page) => markup(page) !== "").sort()).toEqual(read);
+    for (const page of read) {
+      expect(markup(page)).toContain('data-ad-slot="2222222222"');
+      expect(markup(page)).toContain("adsbygoogle.js?client=ca-pub-");
+    }
   });
 
   it("gives the day of the reading for each page", () => {
