@@ -1,14 +1,36 @@
 import type { MetadataRoute } from "next";
-import { SEO_COUNTRIES, SEO_GENRES, SITE_URL } from "@/lib/seo";
+import { PAGES_UPDATED, absoluteUrl } from "@/config/site";
+import { countryStory, storyUpdated } from "@/content/countries";
+import { GENRES_UPDATED } from "@/content/genres";
+import { HOLIDAY_UPDATED } from "@/content/holiday";
+import { NOTES_UPDATED } from "@/content/stations";
+import { COUNTRIES } from "@/lib/countries";
+import { STATION_PAGES, SYNCED_AT, countryListing, genreListing, latest, stationUpdated } from "@/lib/directory";
+import { GENRES } from "@/lib/genres";
+
 export const dynamic = "force-static";
+
+/*
+ * Every indexable page, with the day its content last changed: the later of
+ * its text and its station data. The build time is not used, because Google
+ * stops trusting dates that change without the page changing. "priority" and
+ * "changefreq" are left out, because Google ignores them.
+ */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const page = (path: string, lastModified: string) => ({ url: absoluteUrl(path), lastModified });
   return [
-    { url: SITE_URL, lastModified: now, changeFrequency: "daily", priority: 1.0 },
-    { url: `${SITE_URL}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
-    { url: `${SITE_URL}/privacy`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
-    { url: `${SITE_URL}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
-    ...SEO_GENRES.map((g) => ({ url: `${SITE_URL}/genre/${g.slug}`, lastModified: now, changeFrequency: "daily" as const, priority: 0.85 })),
-    ...SEO_COUNTRIES.map((c) => ({ url: `${SITE_URL}/country/${c.slug}`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.8 })),
+    page("/", SYNCED_AT),
+    page("/countries", SYNCED_AT),
+    page("/genres", latest(GENRES_UPDATED, SYNCED_AT)),
+    page("/stations", latest(NOTES_UPDATED, SYNCED_AT)),
+    page("/holiday-radio", latest(HOLIDAY_UPDATED, SYNCED_AT)),
+    ...COUNTRIES.map((c) => page(`/country/${c.slug}`, latest(storyUpdated(countryStory(c.code)), countryListing(c.code).updated))),
+    ...GENRES.map((g) => page(`/genre/${g.slug}`, latest(GENRES_UPDATED, genreListing(g.slug).updated))),
+    ...STATION_PAGES.map((s) => page(`/station/${s.slug}`, stationUpdated(s))),
+    page("/about", PAGES_UPDATED.about),
+    page("/contact", PAGES_UPDATED.contact),
+    page("/privacy", PAGES_UPDATED.privacy),
+    page("/terms", PAGES_UPDATED.terms),
+    page("/dmca", PAGES_UPDATED.dmca),
   ];
 }

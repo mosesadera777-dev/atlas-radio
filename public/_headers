@@ -1,3 +1,10 @@
+# Response headers for static files on Cloudflare.
+# https://developers.cloudflare.com/workers/static-assets/headers/
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
 /sw.js
   Cache-Control: no-cache
   Service-Worker-Allowed: /
@@ -12,6 +19,43 @@
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
 
-/*
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
+/og/*
+  Cache-Control: public, max-age=86400
+
+# Copies of the site on workers.dev, previews included, stay out of search results.
+https://:worker.mosesadera777.workers.dev/*
+  X-Robots-Tag: noindex
+
+# Next.js writes the data for in-app navigation next to every page as .txt files.
+# They repeat the text of the page, so search engines should skip them. Do not
+# shorten this to /*.txt: ads.txt and robots.txt must stay as they are.
+/:folder/*.txt
+  X-Robots-Tag: noindex
+/__next.*
+  X-Robots-Tag: noindex
+/_not-found.txt
+  X-Robots-Tag: noindex
+/dial.json
+  X-Robots-Tag: noindex
+/index.txt
+  X-Robots-Tag: noindex
+/about.txt
+  X-Robots-Tag: noindex
+/contact.txt
+  X-Robots-Tag: noindex
+/countries.txt
+  X-Robots-Tag: noindex
+/dmca.txt
+  X-Robots-Tag: noindex
+/embed.txt
+  X-Robots-Tag: noindex
+/genres.txt
+  X-Robots-Tag: noindex
+/holiday-radio.txt
+  X-Robots-Tag: noindex
+/privacy.txt
+  X-Robots-Tag: noindex
+/stations.txt
+  X-Robots-Tag: noindex
+/terms.txt
+  X-Robots-Tag: noindex
