@@ -1,0 +1,30 @@
+import { ADSENSE_CLIENT, AD_UNITS, SHOW_AD_SLOTS, type AdPlacement } from "@/config/ads";
+import AdUnit from "./AdUnit";
+
+/**
+ * A place for one ad.
+ *
+ * - The height is fixed before the ad loads, so nothing moves (no layout shift).
+ * - It has wide margins and only ever sits between blocks of text, never next
+ *   to a play button, so nobody presses an ad by accident.
+ * - The label uses the wording Google allows: "Advertisements".
+ */
+export default function AdSlot({ placement }: { placement: AdPlacement }) {
+  const unit: string = AD_UNITS[placement];
+  if (!unit && !SHOW_AD_SLOTS) return null;
+
+  return (
+    <aside aria-label="Advertisements" className="my-16 border-y border-line py-5 print:hidden">
+      <p className="text-center text-xs text-muted">Advertisements</p>
+      <div className="ad-box mx-auto mt-3">
+        {unit ? (
+          <AdUnit client={ADSENSE_CLIENT} slot={unit} />
+        ) : (
+          <div className="grid h-full place-items-center border border-dashed border-line-strong text-sm text-muted">
+            Reserved for the “{placement}” ad
+          </div>
+        )}
+      </div>
+    </aside>
+  );
+}

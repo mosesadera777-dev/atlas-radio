@@ -1,78 +1,71 @@
 "use client";
 
-import { useRef } from "react";
-import { Globe } from "lucide-react";
-import { useTeleportUi, type TeleportPhase } from "@/store/teleport";
-import { flagEmoji } from "@/lib/radio-api";
-import { describeLocalTime, getClock } from "@/lib/cultural-context";
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { SatelliteDish } from "lucide-react";
+import { useTeleportUi } from "@/store/teleport";
+import { getCountry } from "@/lib/countries";
+import { describeLocalTime } from "@/lib/local-time";
+import CountryPlate from "./CountryPlate";
 
+/** Full-screen tuning sweep while a random station is found, then the destination. */
 export default function TeleportOverlay() {
   const phase = useTeleportUi((s) => s.phase);
   const dest = useTeleportUi((s) => s.destination);
+  const arrival = useTeleportUi((s) => s.arrival);
+  const router = useRouter();
 
-  // Remember the last visible phase so the content stays put while fading out.
-  const lastShown = useRef<TeleportPhase>("warping");
-  if (phase !== "idle") lastShown.current = phase;
-  const shown = phase !== "idle" ? phase : lastShown.current;
+  // Land on the destination country's page. The player lives in the layout, so
+  // the radio keeps playing through the navigation.
+  useEffect(() => {
+    const country = getCountry(arrival?.code);
+    if (country) router.push(`/country/${country.slug}`);
+  }, [arrival, router]);
 
-  const clock = dest?.countrycode ? getClock(dest.countrycode) : null;
-  const local = clock ? describeLocalTime(clock.timeZone) : null;
+  if (phase === "idle") return null;
+
+  const country = getCountry(dest?.countrycode);
+  const local = country ? describeLocalTime(country.timeZone) : null;
 
   return (
     <div
       role="status"
       aria-live="polite"
-      aria-hidden={phase === "idle"}
-      className={`fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 px-6 text-center text-white backdrop-blur-md transition-opacity duration-500 ${
-        phase === "idle" ? "pointer-events-none opacity-0" : "opacity-100"
-      }`}
+      className="rise fixed inset-0 z-50 flex flex-col items-center justify-center overflow-hidden bg-bg/95 px-6 text-center"
     >
-      {shown === "warping" && (
-        <div className="flex flex-col items-center">
-          <div className="relative flex h-40 w-40 items-center justify-center">
-            {[0, 0.5, 1].map((delay) => (
-              <span
-                key={delay}
-                className="warp-ring absolute h-24 w-24 rounded-full border-2 border-indigo-400"
-                style={{ animationDelay: `${delay}s` }}
-              />
-            ))}
-            <Globe
-              className="relative h-16 w-16 animate-spin text-indigo-300"
-              style={{ animationDuration: "3s" }}
-            />
+      {phase === "warping" && (
+        <>
+          <div aria-hidden="true" className="relative h-28 w-full">
+            <div className="scale absolute inset-x-0 top-0" />
+            <div className="scale absolute inset-x-0 bottom-0 rotate-180" />
+            <div className="absolute inset-y-0 left-1/2">
+              <div className="sweep h-full w-[3px] bg-needle" />
+            </div>
           </div>
-          <p className="mt-6 text-2xl font-bold">Teleporting…</p>
-          <p className="mt-1 text-sm text-slate-300">Scanning the planet for a signal</p>
-        </div>
+          <p className="display mt-8 text-3xl sm:text-4xl">Looking for a signal</p>
+          <p className="mt-2 text-muted">Sweeping the dial for a station you haven’t heard yet</p>
+        </>
       )}
 
-      {shown === "arrived" && dest && (
-        <div className="flex max-w-md flex-col items-center">
-          <span className="pop-in text-8xl leading-none" aria-hidden="true">
-            {dest.countrycode ? flagEmoji(dest.countrycode) : "🌍"}
-          </span>
-          <p className="mt-6 text-sm uppercase tracking-widest text-indigo-300">Arrived in</p>
-          <p className="mt-1 text-3xl font-bold">{dest.country || "somewhere on Earth"}</p>
-          <p className="mt-3 truncate text-lg text-slate-200">{dest.name.trim()}</p>
-          {clock && local && (
-            <p className="mt-4 text-sm text-slate-300">
-              {local.vibe.emoji} {local.time} in {clock.capital} · {local.vibe.label}
+      {phase === "arrived" && dest && (
+        <div className="rise flex max-w-xl flex-col items-center">
+          {country && <CountryPlate code={country.code} large />}
+          <p className="display mt-5 text-4xl sm:text-5xl">{country?.name ?? (dest.country || "Somewhere on Earth")}</p>
+          <p className="mt-3 max-w-full truncate text-lg">{dest.name.trim()}</p>
+          {country && local && (
+            <p className="mt-2 text-muted">
+              It is <span className="readout text-ink">{local.time}</span> in {country.capital}
             </p>
           )}
         </div>
       )}
 
-      {shown === "failed" && (
-        <div className="flex flex-col items-center">
-          <span className="text-6xl" aria-hidden="true">
-            📡
-          </span>
-          <p className="mt-4 text-2xl font-bold">No signal found</p>
-          <p className="mt-1 text-sm text-slate-300">
-            Check your connection and try teleporting again.
-          </p>
-        </div>
+      {phase === "failed" && (
+        <>
+          <SatelliteDish className="size-12 text-muted" aria-hidden="true" />
+          <p className="display mt-5 text-3xl">No signal found</p>
+          <p className="mt-2 text-muted">Check your connection, then try again.</p>
+        </>
       )}
     </div>
   );

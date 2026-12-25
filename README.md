@@ -1,69 +1,88 @@
-<div align="center">
+# Atlas Radio
 
-# 🌍 Atlas Radio
+![Atlas Radio: live radio from every country, with a tuning dial that carries the names of the world’s capitals](public/og/atlas-radio.png)
 
-**Stream live FM, AM, and internet radio stations from over 200 countries in one click.**
+Live radio from 219 countries and territories in the browser, free and without an account: [atlas-radio.com](https://atlas-radio.com)
 
-[![Live](https://img.shields.io/badge/live-atlas--radio.com-6366f1)](https://atlas-radio.com)
-[![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)](https://nextjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+- A tuning dial with every capital printed where it lies on the map, and a globe that turns with it.
+- A guide to radio in every country, 17 genre guides and more than 350 station pages, each with its own text.
+- The song that is on right now, with its cover, for stations that send titles.
+- Favorites, history, saved songs, sleep timer, alarm, ambience sounds and live captions, all kept in the listener’s own browser.
+- Teleport, which lands on a random station somewhere else.
+- A small player that other websites can embed.
+- Holiday radio, with an optional festive look and snowfall that the listener can switch off.
 
-[Launch the app →](https://atlas-radio.com) · [Sitemap →](https://atlas-radio.com/sitemap.xml)
+## Run it
 
-</div>
-
----
-
-## Overview
-
-**Atlas Radio** is a free, browser-based global radio directory built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**, and deployed on **Cloudflare** with a custom domain. It has no sign-up walls and plays stations instantly. Country and genre pages are pre-rendered at build time (246 pages in total) for fast loading and search visibility.
-
----
-
-## Features
-
-* **🌐 Station explorer:** search and filter live stations by country, genre, and spoken language.
-* **🧭 Teleport:** one click jumps you into a random local station from somewhere else in the world.
-* **🎧 Audio player with sleep timer:** live stream status, volume control, and an auto-stop timer for overnight listening.
-* **❤️ Saved on your device:** favorites, recent listening history, and theme preference are stored locally in your browser (`localStorage`). Nothing is sent to a server.
-* **🔌 Embeddable player (`/embed`):** a small iframe player, plus a **Copy Embed Code** button on every station card, so blogs, churches, and broadcasters can put a stream on their own site.
-* **📈 Static SEO pages:** 219 `/country/[slug]` pages and 17 `/genre/[slug]` pages generated with `generateStaticParams`, plus `sitemap.xml` and `robots.txt`.
-* **📄 Site pages:** About, Privacy Policy, and Contact & Sponsorships.
-
----
-
-## Tech Stack
-
-| Layer | Technology |
-| :--- | :--- |
-| **Framework** | Next.js 16 (App Router) |
-| **Language** | TypeScript |
-| **Styling & icons** | Tailwind CSS, Lucide |
-| **Hosting** | Cloudflare (custom domain with SSL) |
-| **Search indexing** | Static pages, XML sitemap, Google Search Console |
-
----
-
-## Local Development
+Node 22.18 or newer is needed.
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/mosesadera777-dev/atlas-radio.git
-cd atlas-radio
-
-# 2. Install dependencies
 npm install
-
-# 3. Start the development server
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser.
+`npm run dev` has no song titles, because those come from a Cloudflare Worker. To see the whole site as it will be served:
 
----
+```bash
+npm run build
+npm run preview
+```
+
+| Command | What it does |
+| :-- | :-- |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | TypeScript for the site, the Worker and the tests |
+| `npm test` | Unit tests |
+| `npm run audit:site` | Reads the finished site in `out/` like a search engine and lists everything that would keep a page out of the index |
+| `npm run data:sync` | Takes a new snapshot of the station directory |
+| `npm run icons` | Draws the icon files from the logo in `src/components/brand/mark.ts` |
+
+## How it is built
+
+Next.js writes every page as a static file. Cloudflare serves those files, and a Worker answers one address, `/api/now-playing`.
+
+| Path | Contents |
+| :-- | :-- |
+| `src/app` | Pages, sitemap and robots. `(site)` holds everything with a header and footer, `embed` the player for other websites |
+| `src/components` | Interface: `hero` is the dial and the globe, `player` the bar at the bottom, `ads` the advertising slots |
+| `src/content` | Everything written for the site: countries, genres, stations, holidays |
+| `src/data` | Country facts and the station snapshot. `directory.json` and `station-pages.json` are generated, so do not edit them |
+| `src/lib`, `src/store` | Player engine, directory access, page copy, structured data, state |
+| `worker` | The now-playing service |
+| `scripts` | Station sync, site audit, icons |
+
+### Stations
+
+Stations come from [Radio Browser](https://www.radio-browser.info), a database that volunteers keep up to date. The pages are built from a snapshot of it, so search engines get complete lists without running a script. Searches and “Show more stations” ask Radio Browser directly.
+
+Take a new snapshot about once a month:
+
+```bash
+npm run data:sync
+```
+
+The script keeps the date of everything that has not changed, which is what the sitemap reports to Google. Read its warnings: they name the stations whose stream has gone.
+
+To give a station its own page, add a note to `src/content/stations` and run the sync. The rules for notes are in `src/content/stations/types.ts`. To take a station off the site, add its ID to `src/content/left-out.ts`, delete its note if it has one, and run the sync.
+
+### Song titles
+
+Browsers cannot read the titles inside a radio stream, so the player asks `/api/now-playing`. The Worker opens the stream for a moment, reads the title, looks up the song on iTunes and MusicBrainz and keeps the answer at the edge for a few seconds, so a thousand listeners of one station cause one request. iTunes gave the Worker nothing in a live test, probably because so many services share Cloudflare’s addresses. So when the Worker returns without a cover, the browser asks iTunes itself, once per song, and leaves it alone for an hour after a refusal. It stores nothing about listeners and refuses addresses that are not public.
+
+### Advertising
+
+Ad slots stay invisible until they have an ID. Once AdSense has approved the site, create three display units and paste their IDs into `src/config/ads.ts`. The boxes keep their size while an ad loads, and none of them is near the player. To see them before that:
+
+```bash
+NEXT_PUBLIC_SHOW_AD_SLOTS=1 npm run build
+```
+
+`public/ads.txt` must name the same publisher as `src/config/ads.ts`. A test checks it.
+
+## Deployment
+
+Cloudflare Workers, configured in `wrangler.jsonc`. The build command is `npm run build` and the deploy command `npx wrangler deploy`. Other branches get a preview address of their own through `npx wrangler preview`, which search engines are told to skip. Headers for static files are in `public/_headers`.
 
 ## Author
 
 Built by **Moses Adera**.
-Live project: **[atlas-radio.com](https://atlas-radio.com)**

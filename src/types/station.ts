@@ -13,23 +13,9 @@ export interface Station {
   votes: number;
   clickcount: number;
   hls?: number; // 1 when the stream is HLS (.m3u8)
-}
-
-export interface CountryInfo {
-  name: string;
-  iso_3166_1: string;
-  stationcount: number;
-}
-
-export interface TagInfo {
-  name: string;
-  stationcount: number;
-}
-
-export interface LanguageInfo {
-  name: string;
-  iso_639: string | null;
-  stationcount: number;
+  state?: string; // city, region or state, as typed in by the community
+  /** Set when Atlas Radio has a page for the station: /station/{slug} */
+  slug?: string;
 }
 
 export interface StationQuery {

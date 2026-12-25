@@ -1,4 +1,4 @@
-// Live captions: the browser's speech recogniser listens to the radio's own
+// Live captions: the browser's speech recognizer listens to the radio's own
 // audio track (no microphone). Experimental: it needs desktop Chrome, Edge or
 // Opera, and a station that allows its audio to be read.
 
@@ -335,7 +335,7 @@ export function clearCaptions() {
   set({ lines: [], interim: "" });
 }
 
-/** Private mode: recognise on this device instead of a cloud service. */
+/** Private mode: recognize on this device instead of a cloud service. */
 export async function setOnDevice(on: boolean) {
   if (!on) {
     set({ onDevice: false, message: "" });

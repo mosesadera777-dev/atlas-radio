@@ -1,31 +1,35 @@
 /* Atlas Radio service worker.
  *
  * What it does:
- *  - Keeps the app shell and its scripts so the app opens offline.
+ *  - Keeps the front page and its scripts so that the app opens offline.
+ *  - Keeps the last pages the listener visited, each under its own address.
  *  - Remembers the last station lists so browsing still works offline.
  *
  * What it never does:
  *  - Touch audio/video, ranged requests, station logos or live streams.
  *  - Cache the Radio Browser click counter (/json/url/...).
- *  - Cache itself (/sw.js).
+ *  - Cache itself (/sw.js) or the now-playing service (/api/...).
  *
- * Bump VERSION when this file's behaviour changes.
+ * Bump VERSION when this file's behavior changes.
  */
 
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL_CACHE = `atlas-shell-${VERSION}`;
+const PAGE_CACHE = `atlas-pages-${VERSION}`;
 const API_CACHE = `atlas-api-${VERSION}`;
 
 const NETWORK_TIMEOUT_MS = 4000;
 const API_TIMEOUT_MS = 4000;
 const API_MAX_ENTRIES = 80;
+const PAGE_MAX_ENTRIES = 30;
+const SHELL_MAX_ENTRIES = 300; // build files; those of older deployments fall out at the far end
 
 const MANIFEST_KEY = "/__precache-manifest"; // remembers which assets belong to the current version
 const STATIC_FILES = [
   "/manifest.webmanifest",
-  "/icons/icon-192.png",
-  "/icons/icon-512.png",
-  "/icons/apple-touch-icon.png",
+  "/icons/v2-icon-192.png",
+  "/icons/v2-icon-512.png",
+  "/icons/v2-apple-touch-icon.png",
 ];
 
 // ---------------------------------------------------------------- install
@@ -42,9 +46,9 @@ function assetsInHtml(html) {
 async function precache() {
   const cache = await caches.open(SHELL_CACHE);
 
-  // The app is a single page, so its HTML is the shell for every address.
+  // The front page is what the app opens with.
   const shell = await fetch("/", { cache: "reload" });
-  if (!shell.ok) throw new Error("Could not fetch the app shell");
+  if (!shell.ok) throw new Error("Could not fetch the front page");
   const html = await shell.clone().text();
   await cache.put("/", shell);
 
@@ -82,7 +86,7 @@ async function cleanUp() {
   const names = await caches.keys();
   await Promise.all(
     names
-      .filter((n) => n.startsWith("atlas-") && n !== SHELL_CACHE && n !== API_CACHE)
+      .filter((n) => n.startsWith("atlas-") && ![SHELL_CACHE, PAGE_CACHE, API_CACHE].includes(n))
       .map((n) => caches.delete(n))
   );
 
@@ -94,7 +98,7 @@ async function cleanUp() {
   const keep = new Set([...STATIC_FILES, "/", MANIFEST_KEY]);
   for (const req of await cache.keys()) {
     const path = new URL(req.url).pathname;
-    if (path.startsWith("/_next/static/") && !current.has(path) && !keep.has(path)) {
+    if (isBuildFile(path) && !current.has(path) && !keep.has(path)) {
       // Files lazily loaded by an older build are dropped; they re-cache on demand.
       await cache.delete(req);
     }
@@ -129,25 +133,40 @@ function withTimeout(promise, ms) {
 
 const OFFLINE_HTML =
   "<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>" +
-  "<title>Offline</title><body style='font-family:system-ui;background:#020617;color:#e2e8f0;" +
+  "<title>Offline</title><body style='font-family:system-ui;background:#12100e;color:#f1ebe0;" +
   "display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px'>" +
-  "<div><h1>You're offline</h1><p>Atlas Radio needs a connection the first time. " +
-  "Reconnect and reload.</p></div>";
+  "<div><h1>No signal</h1><p>You are offline, and this page is not saved on your device yet. " +
+  "Reload it when you are back.</p><p><a href='/' style='color:inherit'>Go to the front page</a></p></div>";
 
-/** Pages: the network when it answers quickly, otherwise the saved shell. */
+/** Drops the oldest entries above the limit. */
+async function trim(cache, max, counts = () => true) {
+  const keys = (await cache.keys()).filter((req) => counts(new URL(req.url).pathname));
+  for (let i = 0; i < keys.length - max; i++) await cache.delete(keys[i]);
+}
+
+const isBuildFile = (path) => path.startsWith("/_next/static/");
+
+async function keepPage(path, res) {
+  // Error pages (404 and so on) and the embedded player are not kept.
+  if (!res.ok || res.redirected || path === "/embed") return;
+  const copy = res.clone();
+  const cache = await caches.open(path === "/" ? SHELL_CACHE : PAGE_CACHE);
+  await cache.delete(path); // so that the newest visit is last in line
+  await cache.put(path, copy);
+  if (path !== "/") await trim(cache, PAGE_MAX_ENTRIES);
+}
+
+/** Pages: the network, or the saved copy when the network is slow or gone. */
 async function handleNavigation(event) {
-  const cache = await caches.open(SHELL_CACHE);
+  const path = new URL(event.request.url).pathname; // campaign parameters do not make a new page
+  const saved = await caches.match(path);
+  const network = fetch(event.request);
+  event.waitUntil(network.then((res) => keepPage(path, res)).catch(() => {}));
   try {
-    const res = await withTimeout(fetch(event.request), NETWORK_TIMEOUT_MS);
-    // Keep the latest shell. Error pages (404 and so on) are not kept.
-    if (res.ok) event.waitUntil(cache.put("/", res.clone()));
-    return res;
+    // Without a saved copy, a slow answer is still the best one.
+    return await (saved ? withTimeout(network, NETWORK_TIMEOUT_MS) : network);
   } catch {
-    const shell = await cache.match("/");
-    return (
-      shell ||
-      new Response(OFFLINE_HTML, { status: 503, headers: { "Content-Type": "text/html; charset=utf-8" } })
-    );
+    return saved || new Response(OFFLINE_HTML, { status: 503, headers: { "Content-Type": "text/html; charset=utf-8" } });
   }
 }
 
@@ -157,13 +176,12 @@ async function cacheFirst(event) {
   const hit = await cache.match(event.request);
   if (hit) return hit;
   const res = await fetch(event.request);
-  if (res.ok) event.waitUntil(cache.put(event.request, res.clone()));
+  if (res.ok) {
+    const copy = res.clone();
+    // Only build files give way. The front page and the icons are needed offline.
+    event.waitUntil(cache.put(event.request, copy).then(() => trim(cache, SHELL_MAX_ENTRIES, isBuildFile)));
+  }
   return res;
-}
-
-async function trim(cache, max) {
-  const keys = await cache.keys();
-  for (let i = 0; i < keys.length - max; i++) await cache.delete(keys[i]);
 }
 
 /** Station lists: fresh when the network is quick, the last copy when it is not. */
@@ -209,14 +227,14 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
 
   if (url.origin === self.location.origin) {
-    if (url.pathname === "/sw.js") return;
+    if (url.pathname === "/sw.js" || url.pathname.startsWith("/api/")) return;
 
     if (req.mode === "navigate") {
       event.respondWith(handleNavigation(event));
       return;
     }
     if (
-      url.pathname.startsWith("/_next/static/") ||
+      isBuildFile(url.pathname) ||
       url.pathname.startsWith("/icons/") ||
       url.pathname === "/manifest.webmanifest"
     ) {

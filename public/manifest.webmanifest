@@ -2,31 +2,38 @@
   "id": "/",
   "name": "Atlas Radio",
   "short_name": "Atlas Radio",
-  "description": "Live radio from every country: explore, teleport, sleep to rain, wake to your favourite station.",
+  "description": "Live radio from every country, on one dial.",
+  "lang": "en",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#020617",
-  "theme_color": "#020617",
+  "background_color": "#12100e",
+  "theme_color": "#12100e",
   "categories": ["music", "entertainment", "news"],
   "icons": [
-    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "/icons/v2-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/v2-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/v2-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
     {
       "name": "Favorites",
       "short_name": "Favorites",
       "url": "/#favorites",
-      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [{ "src": "/icons/v2-icon-192.png", "sizes": "192x192", "type": "image/png" }]
     },
     {
       "name": "Recently played",
       "short_name": "Recent",
       "url": "/#recent",
-      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [{ "src": "/icons/v2-icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "All countries",
+      "short_name": "Countries",
+      "url": "/countries",
+      "icons": [{ "src": "/icons/v2-icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]
 }

@@ -1,16 +1,15 @@
-import type {
-  Station,
-  CountryInfo,
-  TagInfo,
-  LanguageInfo,
-  StationQuery,
-} from "@/types/station";
+import { LEFT_OUT } from "@/content/left-out";
+import { GENRES, matchesGenre } from "@/lib/genres";
+import { lastingAddress } from "@/lib/stream-address";
+import { LONGEST_NAME, cleanName, isFestive, isLocalStation, isSuitable, stationTags } from "@/lib/tags";
+import type { Station, StationQuery } from "@/types/station";
 
+// The servers listed at /json/servers. "all" leads to whichever of them are up.
 const MIRRORS = [
   "https://de1.api.radio-browser.info",
-  "https://de2.api.radio-browser.info",
   "https://fi1.api.radio-browser.info",
-  "https://at1.api.radio-browser.info",
+  "https://de2.api.radio-browser.info",
+  "https://all.api.radio-browser.info",
 ];
 
 let preferred = 0;
@@ -39,60 +38,56 @@ async function request<T>(path: string, params: Record<string, string> = {}): Pr
   throw new Error(`All Radio Browser mirrors failed: ${String(lastError)}`);
 }
 
-export function searchStations(q: StationQuery = {}): Promise<Station[]> {
+/** UUID to page slug, loaded only when live results need linking to their pages. */
+let pages: Promise<Record<string, string>> | null = null;
+const loadPages = () =>
+  (pages ??= import("@/data/station-pages.json").then(
+    (m) => m.default as Record<string, string>,
+    () => ({}) as Record<string, string>
+  ));
+
+/** Somebody who types a name should find it. A list to browse leaves out what does not belong in it. */
+const isListed = (s: Station) => isLocalStation(s) && !isFestive(s) && cleanName(s.name).length <= LONGEST_NAME;
+
+function belongs(s: Station, { name, tag }: StationQuery): boolean {
+  if (!isSuitable(s) || LEFT_OUT.has(s.stationuuid) || (!name && !isListed(s))) return false;
+  // The directory looks for parts of words, so "reggae" also brings reggaeton.
+  const genre = GENRES.find((g) => g.tag === tag);
+  return !genre || matchesGenre(stationTags(s), genre);
+}
+
+/** One page of the live directory, and whether there is another one after it. */
+export async function findStations(q: StationQuery): Promise<{ stations: Station[]; more: boolean }> {
+  const limit = q.limit ?? 50;
   const params: Record<string, string> = {
     hidebroken: "true",
     is_https: "true",
     order: q.order ?? "clickcount",
     reverse: q.order === "name" ? "false" : "true",
-    limit: String(q.limit ?? 50),
+    limit: String(limit),
     offset: String(q.offset ?? 0),
   };
   if (q.countrycode) params.countrycode = q.countrycode;
   if (q.tag) params.tag = q.tag;
   if (q.language) params.language = q.language.toLowerCase();
   if (q.name) params.name = q.name;
-  return request<Station[]>("stations/search", params);
+  const [found, slugs] = await Promise.all([request<Station[]>("stations/search", params), loadPages()]);
+  return {
+    stations: found
+      .filter((s) => belongs(s, q))
+      .map((s) => ({ ...s, name: cleanName(s.name), url_resolved: lastingAddress(s.url_resolved), slug: slugs[s.stationuuid] })),
+    more: found.length >= limit,
+  };
 }
 
-export async function getCountries(): Promise<CountryInfo[]> {
-  const all = await request<CountryInfo[]>("countries", {
-    hidebroken: "true",
-    order: "stationcount",
-    reverse: "true",
-  });
-  return all.filter((c) => c.iso_3166_1 && c.stationcount > 0);
-}
+export const searchStations = async (q: StationQuery): Promise<Station[]> => (await findStations(q)).stations;
 
-export function getTags(limit = 60): Promise<TagInfo[]> {
-  return request<TagInfo[]>("tags", {
-    hidebroken: "true",
-    order: "stationcount",
-    reverse: "true",
-    limit: String(limit),
-  });
-}
-
-export function getLanguages(limit = 80): Promise<LanguageInfo[]> {
-  return request<LanguageInfo[]>("languages", {
-    hidebroken: "true",
-    order: "stationcount",
-    reverse: "true",
-    limit: String(limit),
-  });
-}
-
+/** Today's address of a stream. Asking for it also counts as a play in the directory. */
 export async function resolveStream(uuid: string, fallback: string): Promise<string> {
   try {
     const r = await request<{ ok: boolean; url: string }>(`url/${uuid}`);
-    return r.ok && r.url ? r.url : fallback;
+    return r.ok && r.url ? lastingAddress(r.url) : fallback;
   } catch {
     return fallback;
   }
-}
-
-export function flagEmoji(code: string): string {
-  return code
-    .toUpperCase()
-    .replace(/./g, (c) => String.fromCodePoint(127397 + c.charCodeAt(0)));
 }
