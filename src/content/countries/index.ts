@@ -13,7 +13,7 @@ import { oceania } from "./oceania";
 export type { CountryStory } from "./types";
 
 /** Day the country guides were last reviewed as a whole. */
-export const STORIES_UPDATED = "2026-12-24";
+export const STORIES_UPDATED = "2026-12-25";
 
 export const COUNTRY_STORIES: Readonly<Record<string, CountryStory>> = {
   ...africaNorthWest,

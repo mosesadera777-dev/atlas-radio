@@ -8,7 +8,7 @@ export interface GenreGuide {
   faq: { question: string; answer: string }[];
 }
 
-export const GENRES_UPDATED = "2026-12-24";
+export const GENRES_UPDATED = "2026-12-25";
 
 export const GENRE_GUIDES: Readonly<Record<string, GenreGuide>> = {
   news: {
