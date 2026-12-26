@@ -190,7 +190,7 @@ describe("GET /api/now-playing", () => {
     expect(asked).toEqual(["itunes.apple.com"]);
   });
 
-  it("asks again after a few minutes when a catalog was busy, and only then", async () => {
+  it("asks again soon when a catalog was busy, and only then", async () => {
     const remembered = () => {
       const [key] = [...stored.keys()].filter((k) => k.includes("/api/song/"));
       return stored.get(key)?.headers.get("Cache-Control");
@@ -199,9 +199,18 @@ describe("GET /api/now-playing", () => {
     const knowsWithoutCover = () =>
       Response.json({ recordings: [{ id: "rec-1", score: 100, title: "Zombie", "artist-credit": [{ name: "Fela Kuti" }], releases: [] }] });
 
+    const album = { title: "Zombie", status: "Official", "release-group": { id: "rg-1", "primary-type": "Album" } };
+    const knowsWithAlbum = () =>
+      Response.json({ recordings: [{ id: "rec-1", score: 100, title: "Zombie", "artist-credit": [{ name: "Fela Kuti" }], releases: [album] }] });
+
     catalogs = { "itunes.apple.com": busy, "musicbrainz.org": busy };
     expect((await ask(`${radio.origin}/icy`)).body).toMatchObject({ status: "track", artist: "FELA KUTI" });
-    expect(remembered()).toBe("public, max-age=300");
+    expect(remembered()).toBe("public, max-age=30");
+
+    stored.clear();
+    catalogs = { "itunes.apple.com": busy, "musicbrainz.org": knowsWithAlbum, "coverartarchive.org": busy };
+    await ask(`${radio.origin}/icy`);
+    expect(remembered()).toBe("public, max-age=30");
 
     stored.clear();
     catalogs = { "itunes.apple.com": busy, "musicbrainz.org": knowsWithoutCover };

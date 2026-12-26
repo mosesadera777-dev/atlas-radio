@@ -22,6 +22,11 @@ describe("parseTrack", () => {
     expect(names("Patti Smith - 'Til Victory")).toEqual(["Patti Smith", "'Til Victory"]);
     expect(names("Guns N' Roses - Knockin' on Heaven's Door")).toEqual(["Guns N' Roses", "Knockin' on Heaven's Door"]);
   });
+  it("reads a sentence", () => {
+    expect(names('"Since I Fell For You" by Lee Morgan on Inflatable Squirrel Carcass on WFMU', "WFMU")).toEqual(["Lee Morgan", "Since I Fell For You"]);
+    expect(names("“Stand by Me” by Ben E. King")).toEqual(["Ben E. King", "Stand by Me"]);
+    expect(names("Ben E. King - Stand by Me")).toEqual(["Ben E. King", "Stand by Me"]);
+  });
   it("keeps text it cannot split as a title", () => {
     expect(names("The Morning Show with Jane")).toEqual([null, "The Morning Show with Jane"]);
   });
@@ -31,7 +36,7 @@ describe("parseTrack", () => {
   });
   it("drops ads", () => {
     expect(names('Brand - text="Spot" song_spot="T" spotInstanceId="123"')).toBeNull();
-    for (const ad of ["Advertisement", "Commercial Break", "SPOT BLOCK", "Werbung", "adContext='x'"]) expect(names(ad)).toBeNull();
+    for (const ad of ["Advertisement", "Commercial Break", "SPOT BLOCK", "Werbung", "adContext='x'", "THIS STATION WILL CONTINUE AFTER THIS BREAK", "We'll be right back after a short break"]) expect(names(ad)).toBeNull();
   });
   it("drops placeholders", () => {
     for (const junk of ["", " - ", "-", "Unknown", "Unknown - Unknown", "N/A", "Airtime - offline", "https://example.com/stream", "Track 01", "...", "Drake - Unknown"]) {
@@ -53,6 +58,7 @@ describe("parseTrack", () => {
     expect(names("Beyoncé - Halo")).toEqual(["Beyoncé", "Halo"]);
     expect(names("Rihanna - Music of the Sun")).toEqual(["Rihanna", "Music of the Sun"]);
     expect(names("Robyn - Break My Heart")).toEqual(["Robyn", "Break My Heart"]);
+    expect(names("Some Band - Back After the Break")).toEqual(["Some Band", "Back After the Break"]);
   });
 });
 

@@ -15,9 +15,6 @@ import { cleanText, parseTrack } from "./track";
  */
 const TRACK_SECONDS = 15;
 const LIVE_SECONDS = 60; // stations without titles rarely start sending them
-const SONG_SECONDS = 7 * 24 * 3600;
-const UNKNOWN_SONG_SECONDS = 24 * 3600;
-const BUSY_SECONDS = 5 * 60; // a catalog did not answer and may know more later
 const STATION_TIMEOUT_MS = 7000;
 
 type Context = Pick<ExecutionContext, "waitUntil">;
@@ -35,7 +32,7 @@ const LIVE = (): NowPlaying => ({
   checkedAt: new Date().toISOString(),
 });
 
-/** Songs repeat, so covers are remembered for a week. */
+/** Songs repeat, so covers are remembered. */
 async function detailsFor(artist: string, title: string, ctx: Context): Promise<SongDetails | null> {
   const cache = caches.default;
   const key = `https://atlas-radio.com/api/song/${encodeURIComponent(fold(artist))}/${encodeURIComponent(fold(title))}`;
@@ -43,8 +40,7 @@ async function detailsFor(artist: string, title: string, ctx: Context): Promise<
   if (hit) return ((await hit.json()) as LookUp).details;
 
   const found = await lookUp(artist, title);
-  const seconds = !found.answered ? BUSY_SECONDS : found.details ? SONG_SECONDS : UNKNOWN_SONG_SECONDS;
-  ctx.waitUntil(cache.put(key, Response.json(found, { headers: { "Cache-Control": `public, max-age=${seconds}` } })));
+  ctx.waitUntil(cache.put(key, Response.json(found, { headers: { "Cache-Control": `public, max-age=${found.seconds}` } })));
   return found.details;
 }
 

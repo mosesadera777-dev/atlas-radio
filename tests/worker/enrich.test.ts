@@ -106,6 +106,10 @@ describe("pickRecording", () => {
       group: null,
     });
   });
+  it("turns round titles that were sent the wrong way", () => {
+    expect(pickRecording([recording("r1", [release("Zombie", "Album")])], "Zombie", "Fela Kuti")).toMatchObject({ artist: "Fela Kuti", title: "Zombie" });
+    expect(pickRecording([recording("r1", [release("Zombie", "Album")])], "Zombie", "The Cranberries")).toBeNull();
+  });
   it("ignores weak matches", () => {
     expect(pickRecording([{ id: "r1", score: 40, title: "Zombie", "artist-credit": [{ name: "Fela Kuti" }] }], "Fela Kuti", "Zombie")).toBeNull();
   });

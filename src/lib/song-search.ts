@@ -57,6 +57,10 @@ export function sameArtist(a: string, b: string): boolean {
   return x === y || x.replaceAll(" ", "") === y.replaceAll(" ", "") || (short.length > 2 && long.startsWith(`${short} `)) || overlap(x, y) >= 0.6;
 }
 
+/** Whether a song in a catalog is the one that a station sent, as "Artist - Title" or as "Title - Artist". */
+export const sameSong = (artist: string, title: string, first: string, second: string): boolean =>
+  (sameArtist(artist, first) && sameTitle(title, second)) || (sameArtist(artist, second) && sameTitle(title, first));
+
 /**
  * What to look for. "Drummer Boy-Titus Andronicus" may be a title and an artist
  * or one name with a hyphen, so that split is good for a search, not for the player.
@@ -77,11 +81,7 @@ export interface ITunesSong {
 }
 
 export function pickSong(songs: ITunesSong[], artist: string, title: string): SongDetails | null {
-  const matches = songs.filter(
-    ({ artistName = "", trackName = "" }) =>
-      (sameArtist(artistName, artist) && sameTitle(trackName, title)) ||
-      (sameArtist(artistName, title) && sameTitle(trackName, artist)) // "Title - Artist"
-  );
+  const matches = songs.filter(({ artistName = "", trackName = "" }) => sameSong(artistName, trackName, artist, title));
   // The cover of "Greatest Hits of 1983" by various artists is the last choice.
   const song = matches.find((s) => !/^various/i.test(s.collectionArtistName ?? "")) ?? matches[0];
   if (!song) return null;

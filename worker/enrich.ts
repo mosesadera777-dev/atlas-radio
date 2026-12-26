@@ -1,4 +1,4 @@
-import { core, mainTitle, sameArtist, sameTitle, searchITunes, type SongDetails } from "../src/lib/song-search";
+import { core, mainTitle, sameSong, searchITunes, type SongDetails } from "../src/lib/song-search";
 
 /*
  * Cover, album and correct spelling for a song, from two free catalogs that
@@ -7,9 +7,19 @@ import { core, mainTitle, sameArtist, sameTitle, searchITunes, type SongDetails 
  */
 export interface LookUp {
   details: SongDetails | null;
-  /** False if a catalog failed to answer, so that a better answer may follow soon. */
-  answered: boolean;
+  /** How long this is worth remembering. */
+  seconds: number;
 }
+
+const FOUND_SECONDS = 7 * 24 * 3600; // songs repeat
+const UNKNOWN_SECONDS = 24 * 3600;
+/*
+ * A catalog that did not answer may know more later. Apple turns away most
+ * requests from Cloudflare, so there is no hurry. MusicBrainz turned away every
+ * second one in a test, and a song is over in a few minutes.
+ */
+const APPLE_SILENT_SECONDS = 5 * 60;
+const MUSICBRAINZ_SILENT_SECONDS = 30;
 
 const USER_AGENT = "AtlasRadio/1.0 (https://atlas-radio.com)"; // MusicBrainz asks for a name and a contact page
 
@@ -39,7 +49,7 @@ function rank(release: Release): number {
 export function pickRecording(recordings: Recording[], artist: string, title: string) {
   const matches = recordings.flatMap((r) => {
     const credit = r["artist-credit"]?.map((c) => c.name).join(", ") ?? "";
-    if ((r.score ?? 0) < 85 || !sameArtist(credit, artist) || !sameTitle(r.title, title)) return [];
+    if ((r.score ?? 0) < 85 || !sameSong(credit, r.title, artist, title)) return [];
     const [release] = (r.releases ?? []).filter((x) => rank(x) < COMPILATION).sort((x, y) => rank(x) - rank(y));
     const found = { id: r.id, artist: credit, title: r.title, album: release?.title ?? null, group: release?.["release-group"]?.id ?? null };
     return [{ found, place: release ? rank(release) : COMPILATION }];
@@ -48,7 +58,11 @@ export function pickRecording(recordings: Recording[], artist: string, title: st
 }
 
 async function askMusicBrainz(artist: string, title: string, signal: AbortSignal): Promise<SongDetails | null> {
-  const query = new URLSearchParams({ query: `recording:"${core(mainTitle(title))}" AND artist:"${core(artist)}"`, fmt: "json", limit: "10" });
+  const [a, t] = [core(artist), core(mainTitle(title))];
+  if (!t) return null;
+  const either = `(recording:"${t}" AND artist:"${a}") OR (recording:"${a}" AND artist:"${t}")`; // some stations send "Title - Artist"
+  // Famous songs have many live recordings: among the first ten, the album is often missing.
+  const query = new URLSearchParams({ query: either, fmt: "json", limit: "25" });
   const headers = { "User-Agent": USER_AGENT, Accept: "application/json" };
   const res = await fetch(`https://musicbrainz.org/ws/2/recording?${query}`, { headers, signal });
   if (!res.ok) throw new Error(`MusicBrainz answered ${res.status}`);
@@ -60,8 +74,9 @@ async function askMusicBrainz(artist: string, title: string, signal: AbortSignal
   if (found.group) {
     // The archive answers with a redirect when it has a cover, and with 404 when it has not.
     const cover = `https://coverartarchive.org/release-group/${found.group}/front-500`;
-    const check = await fetch(cover, { method: "HEAD", redirect: "manual", headers, signal }).catch(() => null);
-    if (check && check.status < 400) artwork = cover;
+    const check = await fetch(cover, { method: "HEAD", redirect: "manual", headers, signal });
+    if (check.status >= 500) throw new Error(`The Cover Art Archive answered ${check.status}`);
+    if (check.status < 400) artwork = cover;
   }
   return {
     artist: found.artist,
@@ -74,18 +89,18 @@ async function askMusicBrainz(artist: string, title: string, signal: AbortSignal
 }
 
 export async function lookUp(artist: string, title: string): Promise<LookUp> {
-  if (!core(artist) || !core(title)) return { details: null, answered: true };
-  let answered = true;
+  if (!core(artist) || !core(title)) return { details: null, seconds: UNKNOWN_SECONDS };
+  const silent: number[] = [];
   let fallback: SongDetails | null = null;
   const askITunes: typeof askMusicBrainz = (a, t, signal) => searchITunes(a, t, { signal, headers: { "User-Agent": USER_AGENT } });
-  for (const ask of [askITunes, askMusicBrainz]) {
+  for (const [ask, pause] of [[askITunes, APPLE_SILENT_SECONDS], [askMusicBrainz, MUSICBRAINZ_SILENT_SECONDS]] as const) {
     try {
       const details = await ask(artist, title, AbortSignal.timeout(2500));
-      if (details?.artwork) return { details, answered: true };
+      if (details?.artwork) return { details, seconds: FOUND_SECONDS };
       fallback ??= details;
     } catch {
-      answered = false; // busy, blocked or slow: try the next one
+      silent.push(pause); // busy, blocked or slow: try the next one
     }
   }
-  return { details: fallback, answered };
+  return { details: fallback, seconds: Math.min(...silent, fallback ? FOUND_SECONDS : UNKNOWN_SECONDS) };
 }

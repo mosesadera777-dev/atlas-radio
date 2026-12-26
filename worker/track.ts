@@ -29,7 +29,7 @@ export function cleanText(text: string): string {
 /** Placeholders of playout software, ad breaks and station idents: anything but a song or a show. */
 const JUNK =
   /^(unknown( artist)?|untitled|no (title|name|data|artist|info(rmation)?|desc(ription)?)|n ?a|null|undefined|none|title|track ?\d*|audio ?\d*|test|live|live stream|stream|on air|onair|now playing|radio|music|offline|airtime offline|autodj|auto dj|default|station id|sweeper|jingle|liner|promo|ident|commercials?|commercial break|ad ?break|adbreak|advert(isement|ising|s)?|ads?|ad|spots?|spot block( end)?|stop ?set|break|werbung|publicit[ea]|pub|reklam[ae]?|pubblicita|publicidad|anuncios?|comerciales?)$/;
-const AD_MARKERS = /spotInstanceId=["\\]*[1-9]|song_spot=["\\]*T|adContext|adw_ad=['"]?true|\bcommercial break\b|\bspot block\b|\badvert:|\bAD_BREAK\b/i;
+const AD_MARKERS = /spotInstanceId=["\\]*[1-9]|song_spot=["\\]*T|adContext|adw_ad=['"]?true|\bcommercial break\b|\bspot block\b|\badvert:|\bAD_BREAK\b|\b(will (continue|return)|right back) after (this|the|a)( short)? break\b/i;
 
 /** iHeart and others put a whole record into the title: Drake - text="One Dance" song_spot="M" ... */
 function fromAttributes(raw: string): { artist: string; title: string } | null {
@@ -38,6 +38,9 @@ function fromAttributes(raw: string): { artist: string; title: string } | null {
   const lead = /^(.*?)\s*-\s*(?:text|title)=/.exec(raw)?.[1].trim() ?? "";
   return { artist: attr("artist") || lead, title: attr("title") || attr("text") };
 }
+
+/** WFMU sends "Song" by Artist on Show on WFMU. */
+const SENTENCE = /^["“]([^"”]+)["”] by (.+?)(?: on .+)?$/i;
 
 const SEPARATORS = [" - ", " – ", " — ", " -- ", " ~ ", " | ", " • ", " * "];
 
@@ -68,7 +71,8 @@ export function parseTrack(input: string, stationNames: string[] = []): Track | 
   const text = attributes ? [artist, title].filter(Boolean).join(" - ") : cleanText(input);
 
   if (!attributes) {
-    [artist, title] = split(text);
+    const [, song, by] = SENTENCE.exec(text) ?? [];
+    [artist, title] = song ? [by, song] : split(text);
     // "Capital FM - Drake - One Dance"
     if (isStation(artist) && split(title)[0]) [artist, title] = split(title);
     // "Drake - One Dance - Drake"
