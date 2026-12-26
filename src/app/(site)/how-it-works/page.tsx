@@ -83,7 +83,8 @@ export default function HowItWorksPage() {
       <header className="mb-10 mt-6 max-w-3xl">
         <h1 className="display text-4xl sm:text-5xl">{title}</h1>
         <p className="mt-4 text-lg leading-relaxed text-muted">
-          Watch it in {FILM.seconds} seconds, or read it step by step. The film has no sound, so the radio can play on.
+          Watch it in {FILM.seconds} seconds, or read it step by step. The film starts without sound, so the radio can play on. Turn on the
+          voice to have every step explained, and the radio waits until it is done.
         </p>
       </header>
 
@@ -103,7 +104,8 @@ export default function HowItWorksPage() {
           little further or <Link href="/stations">pick another station</Link>.
         </p>
         <p className="text-sm text-muted">
-          The film is an animation, made with pictures of the real app. The songs in it are examples and were not on the air at that moment.
+          The film is an animation, made with pictures of the real app, and its voice is made by a computer. The songs in it are examples and
+          were not on the air at that moment.
         </p>
       </section>
     </div>

@@ -1,6 +1,7 @@
-/** The film on the how-to page. It has no sound, so the radio plays on while somebody watches. */
+/** The film on the how-to page. It starts without sound, so the radio plays on. With the voice turned on, the radio waits. */
 export const FILM = {
-  file: "/film/how-atlas-radio-works.mp4",
+  file: "/film/how-atlas-radio-works-voice.mp4",
+  captions: "/film/how-atlas-radio-works.vtt",
   poster: "/film/how-atlas-radio-works.jpg",
   thumb: "/film/new-here.jpg",
   width: 1080,

@@ -2,10 +2,12 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
-import { ArrowRight, Pause, Play } from "lucide-react";
+import { ArrowRight, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import TeleportButton from "@/components/TeleportButton";
 import { FILM, STEPS } from "@/content/how-to";
+import { holdPlayback } from "@/lib/audio-engine";
 import { markKnown } from "@/lib/guest";
+import { usePlayer } from "@/store/player";
 
 const clock = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
 /** The opening belongs to the first step, the ending to the last. */
@@ -28,6 +30,7 @@ export default function HowTo({ texts }: { texts: Record<string, ReactNode> }) {
   const [time, setTime] = useState(0);
   const [running, setRunning] = useState(false);
   const [waiting, setWaiting] = useState(false); // the film has not run yet and needs a press to start
+  const [voice, setVoice] = useState(false);
   const step = Math.max(0, STEPS.findLastIndex((s) => time >= s.at));
 
   function seek(seconds: number) {
@@ -51,6 +54,13 @@ export default function HowTo({ texts }: { texts: Record<string, ReactNode> }) {
     if (!running) return play();
     wanted.current = false;
     video.current?.pause();
+  }
+  function toggleVoice() {
+    const film = video.current!;
+    film.muted = voice;
+    if (voice) return;
+    seek(film.ended ? 0 : from(step)); // so that it does not begin in the middle of a sentence
+    play();
   }
   function show(i: number) {
     seek(STEPS[i].at);
@@ -88,6 +98,19 @@ export default function HowTo({ texts }: { texts: Record<string, ReactNode> }) {
     };
   }, []);
 
+  // The radio waits while the voice speaks. Whoever starts a station meanwhile wants to hear that one, so the voice stops.
+  useEffect(() => {
+    if (!running || !voice) return;
+    const release = holdPlayback();
+    const unsubscribe = usePlayer.subscribe((radio) => {
+      if (radio.status === "loading") video.current!.muted = true;
+    });
+    return () => {
+      unsubscribe();
+      release();
+    };
+  }, [running, voice]);
+
   return (
     <div className="grid gap-x-14 gap-y-10 lg:grid-cols-[26rem_minmax(0,1fr)] xl:grid-cols-[28rem_minmax(0,1fr)]">
       <div className="lg:sticky lg:top-24 lg:self-start">
@@ -111,11 +134,14 @@ export default function HowTo({ texts }: { texts: Record<string, ReactNode> }) {
             onPause={() => setRunning(false)}
             onEnded={() => (wanted.current = false)}
             onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+            onVolumeChange={(e) => setVoice(!e.currentTarget.muted)}
             onLoadedMetadata={(e) => {
               if (target.current !== null) e.currentTarget.currentTime = target.current;
               target.current = null;
             }}
-          />
+          >
+            <track kind="captions" src={FILM.captions} srcLang="en" label="English" />
+          </video>
           {waiting && (
             <button type="button" onClick={play} aria-label="Play the film" className="group absolute inset-0 grid place-items-center">
               <span className="grid size-20 place-items-center rounded-full bg-needle text-on-needle shadow-xl transition-transform group-hover:scale-105">
@@ -123,6 +149,18 @@ export default function HowTo({ texts }: { texts: Record<string, ReactNode> }) {
               </span>
             </button>
           )}
+          {/* On the line of the film's own titles, which leave this corner free. */}
+          <div className="dark absolute right-[5.9%] top-[6.74%] -translate-y-1/2">
+            <button
+              type="button"
+              onClick={toggleVoice}
+              aria-pressed={voice}
+              className="key relative min-h-8 gap-1.5 px-2.5 text-sm before:absolute before:-inset-2"
+            >
+              {voice ? <Volume2 className="size-4" aria-hidden="true" /> : <VolumeX className="size-4" aria-hidden="true" />}
+              <span className="max-[375px]:sr-only">Voice</span>
+            </button>
+          </div>
         </div>
         <div className="mt-3 flex items-center gap-3">
           <button type="button" onClick={toggle} aria-label={running ? "Pause the film" : "Play the film"} className="key key-square shrink-0">

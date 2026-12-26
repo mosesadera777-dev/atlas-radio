@@ -33,6 +33,7 @@ let altUrl: string | null = null; // fresh URL from the Radio Browser lookup
 let ignorePause = false; // true while WE are changing the source
 let token = 0; // identifies the latest "play" request
 let recordedToken = -1; // last play request saved to Recently Played
+let held = false; // the radio was on and waits for somebody to finish speaking
 
 // Visualizer / CORS handling
 const noCors = new Set<string>(); // stations whose server refused CORS
@@ -401,7 +402,19 @@ export function setVolume(v: number) {
 
 /** Pause the radio (used by the sleep timer and alarm snooze). */
 export function pausePlayback() {
+  held = false;
   if (wantPlaying) halt("paused");
+}
+
+/** Let the radio wait while something else speaks. The answer lets it play on, unless somebody has started or stopped it by then. */
+export function holdPlayback(): () => void {
+  if (!wantPlaying) return () => {};
+  halt("paused");
+  held = true;
+  return () => {
+    if (held && !wantPlaying) togglePlay();
+    held = false;
+  };
 }
 
 let fadeSupported: boolean | null = null;

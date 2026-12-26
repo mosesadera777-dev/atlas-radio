@@ -1,4 +1,4 @@
-import { existsSync, statSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import sitemap from "@/app/sitemap";
 import { FILM, STEPS } from "@/content/how-to";
@@ -10,7 +10,7 @@ const file = (path: string) => new URL(`../../public${path}`, import.meta.url);
 
 describe("the how-to film", () => {
   it("has its files, small enough for a phone connection", () => {
-    for (const path of [FILM.file, FILM.poster, FILM.thumb]) expect(existsSync(file(path)), path).toBe(true);
+    for (const path of [FILM.file, FILM.captions, FILM.poster, FILM.thumb]) expect(existsSync(file(path)), path).toBe(true);
     expect(statSync(file(FILM.file)).size).toBeLessThan(10_000_000);
     expect(statSync(file(FILM.poster)).size).toBeLessThan(200_000);
     expect(statSync(file(FILM.thumb)).size).toBeLessThan(20_000);
@@ -19,6 +19,15 @@ describe("the how-to film", () => {
     const ends = [...STEPS.slice(1).map((s) => s.at), FILM.seconds];
     STEPS.forEach((s, i) => expect(ends[i] - s.at, s.title).toBeGreaterThan(5));
     expect(new Set(STEPS.map((s) => s.id)).size).toBe(STEPS.length);
+  });
+  it("has captions that start with every step and end with the film", () => {
+    const cues = [...readFileSync(file(FILM.captions), "utf8").matchAll(/^00:(\d\d\.\d{3}) --> 00:(\d\d\.\d{3})\n\S/gm)].map((m) => [Number(m[1]), Number(m[2])]);
+    cues.forEach(([start, end], i) => {
+      expect(start).toBeGreaterThan(i ? cues[i - 1][1] : 0);
+      expect(end).toBeGreaterThan(start);
+    });
+    for (const { at, title } of STEPS) expect(cues.some(([start]) => start >= at && start < at + 1), title).toBe(true);
+    expect(cues[cues.length - 1][1]).toBeLessThan(FILM.seconds + 1);
   });
   it("leads only to pages that exist", () => {
     const paths = sitemap().map((e) => new URL(e.url).pathname);

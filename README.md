@@ -71,7 +71,7 @@ Browsers cannot read the titles inside a radio stream, so the player asks `/api/
 
 ### How-to film
 
-`/how-it-works` has a short film and the same six steps in words. The film shows the real app, so it has to be made again when the app changes a lot. Its files are in `public/film`, and the title and start of every step are in `src/content/how-to.ts`. iPhones play a video only if the server can send it in parts. Cloudflare’s static files are always sent whole, so `worker/film.ts` cuts them. The hint “New here?” on the front page is for people who have not used the site yet, and `src/lib/guest.ts` says how that is decided.
+`/how-it-works` has a short film and the same six steps in words. The film shows the real app, so it has to be made again when the app changes a lot. Its files are in `public/film`, and the title and start of every step are in `src/content/how-to.ts`. Browsers keep the film for a day, so a changed film needs a new file name there. It starts without sound. While its voice is turned on, the radio waits (`holdPlayback` in `src/lib/audio-engine.ts`), and the `.vtt` file holds the spoken words as captions. iPhones play a video only if the server can send it in parts. Cloudflare’s static files are always sent whole, so `worker/film.ts` cuts them. The hint “New here?” on the front page is for people who have not used the site yet, and `src/lib/guest.ts` says how that is decided.
 
 ### Advertising
 
