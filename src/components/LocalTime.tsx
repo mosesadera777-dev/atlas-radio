@@ -10,7 +10,18 @@ export default function LocalTime({ timeZone, detail = false }: { timeZone: stri
   return (
     <>
       <span className="readout">{local?.time ?? "--:--"}</span>
-      {detail && local && <span className="text-muted">, {local.offsetText.toLowerCase()}</span>}
+      {detail && (
+        <span className="text-muted">
+          <LocalOffset timeZone={timeZone} />
+        </span>
+      )}
     </>
   );
+}
+
+/** The second half of that sentence, such as ", 3h ahead of you". */
+export function LocalOffset({ timeZone }: { timeZone: string }) {
+  const now = useNow(true, MINUTE);
+  const local = now ? describeLocalTime(timeZone, new Date(now)) : null;
+  return local && `, ${local.offsetText.toLowerCase()}`;
 }

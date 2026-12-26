@@ -38,6 +38,14 @@ function nextOccurrence(value: string): number {
   return d.getTime();
 }
 
+/** Time left on the sleep timer. The shared clock lags by up to two seconds, so right after the start this would be more than was set. */
+function useSleepLeft(): string | null {
+  const endsAt = useTimers((s) => s.sleepEndsAt);
+  const total = useTimers((s) => s.sleepTotalMs);
+  const now = useNow(endsAt !== null);
+  return endsAt !== null && total !== null && now > 0 ? formatCountdown(Math.min(total, endsAt - now)) : null;
+}
+
 const noSubscription = () => () => {};
 const title = "font-semibold";
 const note = "mt-2 text-sm leading-snug text-muted";
@@ -45,14 +53,14 @@ const note = "mt-2 text-sm leading-snug text-muted";
 // ---------------------------------------------------------------- sections
 
 function SleepSection() {
-  const endsAt = useTimers((s) => s.sleepEndsAt);
-  const now = useNow(endsAt !== null);
+  const running = useTimers((s) => s.sleepEndsAt !== null);
+  const left = useSleepLeft();
   const fadeOk = useSyncExternalStore(noSubscription, radioFadeSupported, () => true);
 
   return (
     <section>
       <h3 className={title}>Sleep timer</h3>
-      {endsAt === null ? (
+      {!running ? (
         <>
           <div className="mt-2 grid grid-cols-3 gap-1.5">
             {[15, 30, 60].map((min) => (
@@ -70,7 +78,7 @@ function SleepSection() {
       ) : (
         <div className="mt-2 flex items-center justify-between gap-3">
           <p>
-            Stopping in <span className="readout text-base">{now ? formatCountdown(endsAt - now) : "…"}</span>
+            Stopping in <span className="readout text-base">{left ?? "…"}</span>
           </p>
           <button type="button" className="key" onClick={cancelSleepTimer}>
             Cancel
@@ -125,13 +133,13 @@ function AlarmSection() {
         </div>
       ) : (
         <div className="mt-2 space-y-2">
-          <div className="grid grid-cols-[7.5rem_minmax(0,1fr)] gap-1.5">
+          <div className="grid grid-cols-[max-content_minmax(0,1fr)] gap-1.5">
             <input
               type="time"
               value={time}
               onChange={(e) => setTime(e.target.value)}
               aria-label="Alarm time"
-              className="field"
+              className="field w-auto"
             />
             <select
               value={chosen?.stationuuid ?? ""}
@@ -212,11 +220,11 @@ export default function ToolsPopover({ placement }: { placement: "below" | "abov
   const box = useRef<HTMLDivElement>(null);
   useDismiss(open, () => setOpen(false), box);
 
-  const sleepEndsAt = useTimers((s) => s.sleepEndsAt);
+  const asleepSoon = useTimers((s) => s.sleepEndsAt !== null);
+  const left = useSleepLeft();
   const alarm = useTimers((s) => s.alarm);
   const ambienceRunning = useAmbience((s) => s.running);
-  const now = useNow(sleepEndsAt !== null);
-  const anyActive = sleepEndsAt !== null || alarm !== null || ambienceRunning;
+  const anyActive = asleepSoon || alarm !== null || ambienceRunning;
 
   return (
     <div ref={box} className="sm:relative">
@@ -228,14 +236,14 @@ export default function ToolsPopover({ placement }: { placement: "below" | "abov
         aria-label="Sleep timer, alarm and ambience"
         title="Sleep timer, alarm and ambience"
         className={
-          placement === "below" ? `key ${sleepEndsAt === null ? "key-square" : ""}` : `key-flat ${sleepEndsAt === null ? "" : "w-auto gap-1.5 px-2"}`
+          placement === "below" ? `key ${asleepSoon ? "" : "key-square"}` : `key-flat ${asleepSoon ? "w-auto gap-1.5 px-2" : ""}`
         }
       >
         <span className="relative">
           <MoonStar className="size-[1.15rem]" aria-hidden="true" />
           {anyActive && <span className="lamp lamp-on absolute -right-1 -top-1" />}
         </span>
-        {sleepEndsAt !== null && now > 0 && <span className="readout text-xs">{formatCountdown(sleepEndsAt - now)}</span>}
+        {left && <span className="readout text-xs">{left}</span>}
       </button>
 
       {open && (

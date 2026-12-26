@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import {
   Bookmark,
@@ -26,6 +26,7 @@ import { useSavedTracks } from "@/store/saved-tracks";
 import { LIVE_FALLBACK } from "@/types/now-playing";
 import { CaptionsButton, CaptionsPanel } from "@/components/Captions";
 import FavoriteButton from "@/components/FavoriteButton";
+import FitLine from "@/components/FitLine";
 import ToolsPopover from "@/components/ToolsPopover";
 import { SavedTracksButton } from "./SavedTracks";
 import SongLinks from "./SongLinks";
@@ -42,7 +43,9 @@ const LAMP: Record<PlayerStatus, string> = {
   error: "lamp-error",
 };
 
-function statusText(status: PlayerStatus, attempt: number): string {
+const [LIVE, ON_AIR] = LIVE_FALLBACK.split(/(?= — )/);
+
+function statusText(status: PlayerStatus, attempt: number): ReactNode {
   switch (status) {
     case "loading":
       return "Connecting";
@@ -53,7 +56,7 @@ function statusText(status: PlayerStatus, attempt: number): string {
     case "error":
       return "Station offline. Retry, or pick another one.";
     default:
-      return LIVE_FALLBACK;
+      return <FitLine rest={ON_AIR}>{LIVE}</FitLine>;
   }
 }
 
