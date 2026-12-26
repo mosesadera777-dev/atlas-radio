@@ -39,8 +39,8 @@ export default function PrivacyPage() {
       <h2>What we store on your device</h2>
       <p>
         The site uses your browser&rsquo;s local storage to remember favorite stations, recently played stations, saved
-        songs, volume, theme, festive mode, alarm, ambience mix and caption settings. It also keeps copies of its own pages
-        and the last station lists, so that the app opens without a connection. None of this is sent to us. To erase it,
+        songs, volume, theme, festive mode, alarm, ambience mix, caption settings and your answer to the notice about the new
+        app icon. It also keeps copies of its own pages and the last station lists, so that the app opens without a connection. None of this is sent to us. To erase it,
         clear the site data for atlas-radio.com in your browser settings.
       </p>
 

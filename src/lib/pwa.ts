@@ -1,3 +1,4 @@
+import { noticeFor } from "@/lib/new-icon";
 import { usePwa } from "@/store/pwa";
 
 interface BeforeInstallPromptEvent extends Event {
@@ -92,6 +93,14 @@ export function initPwa() {
     isIos: isIosDevice() && !standalone,
     offline: !navigator.onLine,
   });
+
+  if (standalone && isIosDevice()) {
+    try {
+      set({ iconNotice: noticeFor(localStorage) });
+    } catch {
+      /* storage blocked: there is nothing to take along */
+    }
+  }
 
   window.addEventListener("online", () => set({ offline: false }));
   window.addEventListener("offline", () => set({ offline: true }));

@@ -1,13 +1,17 @@
 "use client";
 
 import { useEffect } from "react";
+import dynamic from "next/dynamic";
 import { usePwa } from "@/store/pwa";
 import { applyUpdate, closeIosHint, dismissUpdate, initPwa } from "@/lib/pwa";
+
+const NewIcon = dynamic(() => import("./NewIcon"), { ssr: false });
 
 export default function PwaHost() {
   const offline = usePwa((s) => s.offline);
   const updateReady = usePwa((s) => s.updateReady);
   const iosHintOpen = usePwa((s) => s.iosHintOpen);
+  const iconNotice = usePwa((s) => s.iconNotice);
 
   useEffect(() => {
     initPwa();
@@ -25,7 +29,9 @@ export default function PwaHost() {
         </div>
       )}
 
-      {updateReady && (
+      {iconNotice && <NewIcon notice={iconNotice} />}
+
+      {updateReady && !iconNotice && (
         <div
           role="alertdialog"
           aria-label="Update available"
@@ -56,7 +62,8 @@ export default function PwaHost() {
             <p className="text-lg font-semibold">Install Atlas Radio</p>
             <ol className="mt-3 list-decimal space-y-2 pl-5 text-[0.95rem] marker:text-needle">
               <li>
-                Tap <strong>Share</strong>, the square with an arrow, in your browser’s toolbar.
+                Tap the three dots, then <strong>Share</strong>. On older iPhones, Share is in the toolbar: the square with an
+                arrow.
               </li>
               <li>
                 Scroll down and tap <strong>Add to Home Screen</strong>.

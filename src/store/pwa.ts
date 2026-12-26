@@ -1,4 +1,5 @@
 import { create } from "zustand";
+import type { IconNotice } from "@/lib/new-icon";
 
 interface PwaState {
   canInstall: boolean; // the browser offered an install prompt (Chrome, Edge, Android)
@@ -7,6 +8,7 @@ interface PwaState {
   updateReady: boolean; // a new version is waiting
   offline: boolean;
   iosHintOpen: boolean;
+  iconNotice: IconNotice | null; // only in the installed app on an iPhone or iPad
 }
 
 export const usePwa = create<PwaState>()(() => ({
@@ -16,4 +18,5 @@ export const usePwa = create<PwaState>()(() => ({
   updateReady: false,
   offline: false,
   iosHintOpen: false,
+  iconNotice: null,
 }));

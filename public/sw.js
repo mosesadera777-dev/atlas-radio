@@ -9,11 +9,13 @@
  *  - Touch audio/video, ranged requests, station logos or live streams.
  *  - Cache the Radio Browser click counter (/json/url/...).
  *  - Cache itself (/sw.js) or the now-playing service (/api/...).
+ *  - Answer for the manifest while there is a connection: browsers learn from it
+ *    that an installed app has a new icon.
  *
  * Bump VERSION when this file's behavior changes.
  */
 
-const VERSION = "v2";
+const VERSION = "v3";
 const SHELL_CACHE = `atlas-shell-${VERSION}`;
 const PAGE_CACHE = `atlas-pages-${VERSION}`;
 const API_CACHE = `atlas-api-${VERSION}`;
@@ -233,11 +235,11 @@ self.addEventListener("fetch", (event) => {
       event.respondWith(handleNavigation(event));
       return;
     }
-    if (
-      isBuildFile(url.pathname) ||
-      url.pathname.startsWith("/icons/") ||
-      url.pathname === "/manifest.webmanifest"
-    ) {
+    if (url.pathname === "/manifest.webmanifest") {
+      event.respondWith(fetch(req).catch(() => caches.match(req)));
+      return;
+    }
+    if (isBuildFile(url.pathname) || url.pathname.startsWith("/icons/")) {
       event.respondWith(cacheFirst(event));
     }
     return; // anything else on our own site goes straight to the network
