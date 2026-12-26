@@ -13,13 +13,13 @@ const words = (text: string) => text.split(/\s+/).filter(Boolean);
 const texts = (value: unknown): string[] =>
   typeof value === "string" ? [value] : value && typeof value === "object" ? Object.values(value).flatMap(texts) : [];
 
-/** Share of five-word runs that two texts have in common. */
-function similarity(a: string, b: string): number {
-  const runs = (text: string) => {
-    const w = words(text.toLowerCase());
-    return new Set(w.slice(4).map((_, i) => w.slice(i, i + 5).join(" ")));
-  };
-  const [x, y] = [runs(a), runs(b)];
+/** Every run of five words in a text. */
+function runs(text: string): Set<string> {
+  const w = words(text.toLowerCase());
+  return new Set(w.slice(4).map((_, i) => w.slice(i, i + 5).join(" ")));
+}
+/** Share of these runs that two texts have in common. */
+function similarity(x: Set<string>, y: Set<string>): number {
   return [...x].filter((run) => y.has(run)).length / Math.min(x.size, y.size);
 }
 
@@ -31,9 +31,10 @@ describe("country guides", () => {
   });
   it("are not copies of each other", () => {
     let worst = { share: 0, pair: "" };
+    const sets = guides.map((g) => runs(g.text));
     for (let i = 0; i < guides.length; i++) {
       for (let j = i + 1; j < guides.length; j++) {
-        const share = similarity(guides[i].text, guides[j].text);
+        const share = similarity(sets[i], sets[j]);
         if (share > worst.share) worst = { share, pair: `${guides[i].c.name} / ${guides[j].c.name}` };
       }
     }

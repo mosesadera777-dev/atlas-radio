@@ -10,7 +10,8 @@ export const absoluteUrl = (path = "/") => (path === "/" ? SITE_URL : `${SITE_UR
 
 /** The date the text of these pages was last revised. Shown to readers and used for sitemap dates. */
 export const PAGES_UPDATED = {
-  about: "2026-12-25",
+  howItWorks: "2026-12-26",
+  about: "2026-12-26",
   contact: "2026-12-25",
   privacy: "2026-12-26",
   terms: "2026-12-24",

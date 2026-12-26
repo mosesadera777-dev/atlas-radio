@@ -3,6 +3,7 @@
 /* "dark:" styles apply whenever <html> has the class "dark" */
 @custom-variant dark (&:where(.dark, .dark *));
 @custom-variant festive (&:where([data-season="festive"], [data-season="festive"] *));
+@custom-variant guest (&:where([data-guest], [data-guest] *));
 
 /*
  * Palette: the case of a world receiver.

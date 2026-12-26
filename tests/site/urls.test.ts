@@ -16,7 +16,7 @@ describe("sitemap", () => {
     for (const c of COUNTRIES) expect(paths).toContain(`/country/${c.slug}`);
     for (const g of GENRES) expect(paths).toContain(`/genre/${g.slug}`);
     for (const s of STATION_PAGES) expect(paths).toContain(`/station/${s.slug}`);
-    expect(paths.length).toBe(COUNTRIES.length + GENRES.length + STATION_PAGES.length + 10);
+    expect(paths.length).toBe(COUNTRIES.length + GENRES.length + STATION_PAGES.length + 11);
   });
   it("still has every address that search engines know from before", () => {
     const known = readFileSync(new URL("./known-urls.txt", import.meta.url), "utf8").trim().split("\n");

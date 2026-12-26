@@ -39,7 +39,7 @@ npm run preview
 
 ## How it is built
 
-Next.js writes every page as a static file. Cloudflare serves those files, and a Worker answers one address, `/api/now-playing`.
+Next.js writes every page as a static file. Cloudflare serves those files, and a Worker answers `/api/now-playing` and sends the how-to film.
 
 | Path | Contents |
 | :-- | :-- |
@@ -48,7 +48,7 @@ Next.js writes every page as a static file. Cloudflare serves those files, and a
 | `src/content` | Everything written for the site: countries, genres, stations, holidays |
 | `src/data` | Country facts and the station snapshot. `directory.json` and `station-pages.json` are generated, so do not edit them |
 | `src/lib`, `src/store` | Player engine, directory access, page copy, structured data, state |
-| `worker` | The now-playing service |
+| `worker` | The now-playing service, and the film in the parts a browser asks for |
 | `scripts` | Station sync, site audit, icons |
 
 ### Stations
@@ -68,6 +68,10 @@ To give a station its own page, add a note to `src/content/stations` and run the
 ### Song titles
 
 Browsers cannot read the titles inside a radio stream, so the player asks `/api/now-playing`. The Worker opens the stream for a moment, reads the title, looks up the song on iTunes and MusicBrainz and keeps the answer at the edge for a few seconds, so a thousand listeners of one station cause one request. iTunes gave the Worker nothing in a live test, probably because so many services share Cloudflare’s addresses. So when the Worker returns without a cover, the browser asks iTunes itself, once per song, and leaves it alone for an hour after a refusal. It stores nothing about listeners and refuses addresses that are not public.
+
+### How-to film
+
+`/how-it-works` has a short film and the same six steps in words. The film shows the real app, so it has to be made again when the app changes a lot. Its files are in `public/film`, and the title and start of every step are in `src/content/how-to.ts`. iPhones play a video only if the server can send it in parts. Cloudflare’s static files are always sent whole, so `worker/film.ts` cuts them. The hint “New here?” on the front page is for people who have not used the site yet, and `src/lib/guest.ts` says how that is decided.
 
 ### Advertising
 

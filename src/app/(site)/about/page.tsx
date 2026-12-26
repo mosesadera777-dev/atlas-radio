@@ -89,6 +89,9 @@ export default function AboutPage() {
         <li>Fall asleep to a timer, wake up to an alarm, and mix rain or café noise under the radio.</li>
         <li>Put a small player for any station on your own website.</li>
       </ul>
+      <p>
+        A <Link href="/how-it-works">short film</Link> shows where everything is.
+      </p>
 
       <h2>How the site is paid for</h2>
       <p>

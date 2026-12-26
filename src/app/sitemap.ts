@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...COUNTRIES.map((c) => page(`/country/${c.slug}`, latest(storyUpdated(countryStory(c.code)), countryListing(c.code).updated))),
     ...GENRES.map((g) => page(`/genre/${g.slug}`, latest(GENRES_UPDATED, genreListing(g.slug).updated))),
     ...STATION_PAGES.map((s) => page(`/station/${s.slug}`, stationUpdated(s))),
+    page("/how-it-works", PAGES_UPDATED.howItWorks),
     page("/about", PAGES_UPDATED.about),
     page("/contact", PAGES_UPDATED.contact),
     page("/privacy", PAGES_UPDATED.privacy),

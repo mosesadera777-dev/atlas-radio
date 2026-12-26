@@ -14,7 +14,7 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     // Pages and files are served straight from the edge. Only the
-    // now-playing service runs code.
-    "run_worker_first": ["/api/*"]
+    // now-playing service and the how-to film, which is sent in parts, run code.
+    "run_worker_first": ["/api/*", "/film/*"]
   }
 }

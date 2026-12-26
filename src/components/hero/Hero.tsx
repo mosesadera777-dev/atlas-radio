@@ -1,4 +1,5 @@
 import Link from "next/link";
+import NewHere from "@/components/film/NewHere";
 import TeleportButton from "@/components/TeleportButton";
 import { COUNTRIES } from "@/lib/countries";
 import { countryListing } from "@/lib/directory";
@@ -31,6 +32,7 @@ export default function Hero() {
           </Link>
         </span>
       </div>
+      <NewHere />
     </Receiver>
   );
 }

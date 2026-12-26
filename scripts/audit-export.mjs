@@ -12,6 +12,7 @@ const SITE = "https://atlas-radio.com";
 const MAX_CLICKS = 2;
 const MIN_WORDS = 250;
 const MIN_OWN_WORDS = 80; // that appear in this order on no other page
+const TABS = new Set(["/#favorites", "/#recent"]); // opened by the station list on the front page
 const MAX_FILES = 20_000; // Cloudflare's limits for static files
 const MAX_BYTES = 25 * 1024 * 1024;
 
@@ -179,7 +180,7 @@ for (const [path, page] of pages) {
     if (query) report(path, `links to a parameter address: ${href}`);
     if (clean !== "/" && clean.endsWith("/")) report(path, `links to ${href}, which redirects`);
     if (!exists(clean)) report(path, `links to ${href}, which does not exist`);
-    else if (hash && pages.has(clean) && !pages.get(clean).ids.has(hash)) report(path, `links to ${href}, but there is no such section`);
+    else if (hash && pages.has(clean) && !pages.get(clean).ids.has(hash) && !TABS.has(href)) report(path, `links to ${href}, but there is no such section`);
     if (clean !== path && inbound.has(clean)) inbound.set(clean, inbound.get(clean) + 1);
   }
 }

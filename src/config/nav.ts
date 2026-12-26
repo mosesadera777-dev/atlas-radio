@@ -11,6 +11,7 @@ export const BROWSE_NAV: NavItem[] = [
 ];
 
 export const ABOUT_NAV: NavItem[] = [
+  { href: "/how-it-works", label: "How it works" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

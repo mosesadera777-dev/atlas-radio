@@ -21,6 +21,7 @@ export default function SiteHeader() {
               {item.label}
             </NavLink>
           ))}
+          <NavLink href="/how-it-works">How it works</NavLink>
           <NavLink href="/about">About</NavLink>
         </nav>
         <InstallButton />

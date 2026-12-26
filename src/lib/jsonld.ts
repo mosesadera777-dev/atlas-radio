@@ -1,4 +1,5 @@
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, absoluteUrl } from "@/config/site";
+import { FILM, STEPS } from "@/content/how-to";
 import { getCountry } from "@/lib/countries";
 import { languageCode, stationLanguages } from "@/lib/languages";
 import { stationTags, tagLabel } from "@/lib/tags";
@@ -135,3 +136,24 @@ export const stationCollection = (page: CollectionPage, stations: Station[]): Js
 /** A hub: a list of links to other pages of the site. */
 export const linkCollection = (page: CollectionPage, links: Crumb[]): JsonLdNode =>
   collection(page, links.map((l) => ({ name: l.name, url: absoluteUrl(l.path) })));
+
+/** The how-to film, with its steps as key moments. Google wants an address with a time for each of them. */
+export const howToFilm = ({ path, name, description }: { path: string; name: string; description: string }): JsonLdNode => ({
+  "@type": "VideoObject",
+  "@id": `${absoluteUrl(path)}#film`,
+  name,
+  description,
+  thumbnailUrl: [absoluteUrl(FILM.poster)],
+  contentUrl: absoluteUrl(FILM.file),
+  uploadDate: `${FILM.made}T12:00:00Z`,
+  duration: `PT${FILM.seconds}S`,
+  inLanguage: "en",
+  publisher: { "@id": `${SITE_URL}/#organization` },
+  hasPart: STEPS.map((step, i) => ({
+    "@type": "Clip",
+    name: step.title,
+    startOffset: Math.floor(step.at),
+    endOffset: i + 1 < STEPS.length ? Math.floor(STEPS[i + 1].at) : FILM.seconds,
+    url: `${absoluteUrl(path)}?t=${Math.floor(step.at)}`,
+  })),
+});

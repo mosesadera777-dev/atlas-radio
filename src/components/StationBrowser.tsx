@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, useSyncExternalStore } from "react";
+import Link from "next/link";
 import { Clock, Heart, Loader2, RadioTower, RefreshCw, Search, X, type LucideIcon } from "lucide-react";
 import { FILTER_LANGUAGES } from "@/lib/languages";
 import { GENRES } from "@/lib/genres";
@@ -246,9 +247,16 @@ export default function StationBrowser({ stations: initial, country = "", tag = 
         </>
       ) : library.length === 0 ? (
         <p className="panel p-6 text-muted">
-          {shown === "favorites"
-            ? "No favorites yet. Press the heart on any station to keep it here."
-            : "Nothing played yet. Stations you listen to appear here."}
+          {shown === "favorites" ? (
+            <>
+              No favorites yet. Press the heart on any station to keep it here.{" "}
+              <Link href="/how-it-works#save" className="link">
+                See how
+              </Link>
+            </>
+          ) : (
+            "Nothing played yet. Stations you listen to appear here."
+          )}
         </p>
       ) : (
         <>
