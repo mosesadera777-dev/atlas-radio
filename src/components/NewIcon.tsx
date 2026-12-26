@@ -52,7 +52,7 @@ function Offer() {
     <>
       <Panel title="Atlas Radio has a new logo">
         <p className="mt-1 text-sm text-muted">
-          Your Home Screen may still show the purple one. Swapping it takes a minute, and your favorites come along.
+          Your Home Screen may still show the purple one. Swapping it takes a minute or two, and your favorites come along.
         </p>
         <div className="mt-3 flex flex-wrap gap-2">
           <button type="button" onClick={() => setOpen(true)} className="key key-main">
